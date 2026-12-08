@@ -17,6 +17,9 @@ export const useGetConnectionBotWa = () => {
       const res = await apiGet<BotWaConnection>("/api/whatsapp/bulk/send");
       return res.data;
     },
+    // Samakan dengan interval: remount/navigasi tidak menembak Evolution API
+    // lagi, poll tetap jalan tiap 30s.
+    staleTime: 30_000,
     refetchInterval: 30_000,
   });
 };

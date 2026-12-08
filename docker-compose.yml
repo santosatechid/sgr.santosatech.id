@@ -13,6 +13,8 @@ services:
     image: ${COMPOSE_PROJECT_NAME}-web:latest
     container_name: ${COMPOSE_PROJECT_NAME}-web-app
     restart: unless-stopped
+    # PID 1 reaper: anak yatim dari Next/bun tidak menumpuk sebagai <defunct>.
+    init: true
 
     ports:
       - "${PORT}:${PORT}"
@@ -76,6 +78,8 @@ services:
     image: ${COMPOSE_PROJECT_NAME}-worker:latest
     container_name: ${COMPOSE_PROJECT_NAME}-worker
     restart: unless-stopped
+    # PID 1 reaper: sama seperti service app.
+    init: true
 
     environment:
       - NODE_ENV=production
