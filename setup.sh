@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# `sh setup.sh` (dash di server) mengabaikan shebang dan menolak `set -o pipefail`.
+# Exec ulang ke bash supaya skrip aman dipanggil lewat sh/ash/zsh mana pun.
+[ -n "${BASH_VERSION:-}" ] || exec bash "$0" "$@"
 set -euo pipefail
 
 cd "$(dirname "$0")"

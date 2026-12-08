@@ -1,4 +1,7 @@
 #!/bin/bash
+# Cron memanggil ini lewat /bin/sh (dash): `&>` di bawah bukan POSIX. Exec ulang
+# ke bash supaya aman dipanggil dari cron, sh, ash, maupun zsh.
+[ -n "${BASH_VERSION:-}" ] || exec bash "$0" "$@"
 # ==========================================
 # DOCKER MAINTENANCE SCRIPT
 # Jalankan secara berkala via cron
