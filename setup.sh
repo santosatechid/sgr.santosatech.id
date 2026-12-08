@@ -30,7 +30,6 @@ set +a
 
 echo "📦 Project: ${COMPOSE_PROJECT_NAME} · port ${PORT}"
 
-git pull --ff-only
 git pull
 
 echo "🔨 Building images..."
