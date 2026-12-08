@@ -13,6 +13,11 @@ if [ ! -f "$ENV_FILE" ]; then
   exit 1
 fi
 
+# `docker compose` polos hanya membaca `.env`. Samakan nama defaultnya supaya
+# `docker compose build|ps|logs` manual juga dapat PORT/COMPOSE_PROJECT_NAME,
+# bukan image "-web:latest" dan port kosong.
+[ -e .env ] || ln -s "$ENV_FILE" .env
+
 # Compose butuh variabel ini untuk nama image/container. Shell juga perlu
 # nilai yang sama supaya tidak ada nama image aneh seperti "-web:latest".
 set -a
@@ -26,6 +31,7 @@ set +a
 echo "📦 Project: ${COMPOSE_PROJECT_NAME} · port ${PORT}"
 
 git pull --ff-only
+git pull
 
 echo "🔨 Building images..."
 docker compose --env-file "$ENV_FILE" build
