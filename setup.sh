@@ -25,8 +25,12 @@ set -a
 . "$ENV_FILE"
 set +a
 
-: "${COMPOSE_PROJECT_NAME:?COMPOSE_PROJECT_NAME belum diisi di $ENV_FILE}"
-: "${PORT:?PORT belum diisi di $ENV_FILE}"
+# Nama project dan port tidak wajib ada di $ENV_FILE. Tanpa nilai, image jadi
+# "-web:latest" dan ports kosong. Default di sini meniru konvensi compose
+# (basename direktori, lowercase, hanya a-z 0-9 _ -).
+COMPOSE_PROJECT_NAME="${COMPOSE_PROJECT_NAME:-$(basename "$PWD" | tr '[:upper:]' '[:lower:]' | tr -cd 'a-z0-9_-')}"
+PORT="${PORT:-3000}"
+export COMPOSE_PROJECT_NAME PORT
 
 echo "📦 Project: ${COMPOSE_PROJECT_NAME} · port ${PORT}"
 
