@@ -1,15 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { toast } from "sonner";
 
-import { useGetBranchs } from "@/hooks/branches/useBranches";
-import { useGetRoles } from "@/hooks/roles/useRoles";
-import {
-  useCreateUser,
-  useDeleteUser,
-  useUpdateUser,
-} from "@/hooks/users/useUsers";
-import { getErrorMessage, type UserDataTypes } from "@/types";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -38,29 +31,33 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { toast } from "sonner";
+import { useGetRoles } from "@/hooks/roles/useRoles";
+import {
+  useCreateUser,
+  useDeleteUser,
+  useUpdateUser,
+} from "@/hooks/users/useUsers";
+import { getErrorMessage, type UserDataTypes } from "@/types";
 
 export type UserData = UserDataTypes;
 
 type FormState = {
   name: string;
   email: string;
+  phone: string;
   password: string;
   confirmPassword: string;
   roleId: string;
-  branchId: string;
-  status: string;
   isActive: boolean;
 };
 
 const EMPTY_FORM: FormState = {
   name: "",
   email: "",
+  phone: "",
   password: "",
   confirmPassword: "",
   roleId: "",
-  branchId: "",
-  status: "active",
   isActive: true,
 };
 
@@ -77,49 +74,36 @@ export function UserFormDialog({
 }) {
   const [form, setForm] = useState<FormState>(EMPTY_FORM);
   const { data: roles = [] } = useGetRoles();
-  const { data: branches = [] } = useGetBranchs();
   const createUser = useCreateUser();
   const updateUser = useUpdateUser();
   const isSaving = createUser.isPending || updateUser.isPending;
 
   useEffect(() => {
     if (!open) return;
-
     setForm(
       editData
         ? {
             name: editData.name || "",
             email: editData.email || "",
+            phone: editData.phone || "",
             password: "",
             confirmPassword: "",
             roleId: editData.roleId || "",
-            branchId: editData.branchId || "",
-            status: editData.status || "active",
             isActive: editData.isActive ?? true,
           }
         : EMPTY_FORM,
     );
   }, [open, editData]);
 
-  useEffect(() => {
-    if (!open || editData || form.roleId) return;
-    const kasir = roles.find((role) => role.name.toLowerCase() === "kasir");
-    if (kasir) {
-      setForm((current) => ({ ...current, roleId: kasir.id }));
-    }
-  }, [open, editData, roles, form.roleId]);
-
   const update = (patch: Partial<FormState>) =>
     setForm((current) => ({ ...current, ...patch }));
 
   const handleSubmit = async (event: React.FormEvent) => {
     event.preventDefault();
-
     if (!form.name.trim() || !form.email.trim() || !form.roleId) {
       toast.error("Nama, email, dan role wajib diisi.");
       return;
     }
-
     if (!editData || form.password) {
       if (form.password.length < 8) {
         toast.error("Password minimal 8 karakter.");
@@ -134,9 +118,8 @@ export function UserFormDialog({
     const payload = {
       name: form.name.trim(),
       email: form.email.trim(),
+      phone: form.phone.trim() || null,
       roleId: form.roleId,
-      branchId: form.branchId || null,
-      status: form.status,
       isActive: form.isActive,
       ...(form.password ? { password: form.password } : {}),
     };
@@ -144,14 +127,10 @@ export function UserFormDialog({
     try {
       if (editData) {
         await updateUser.mutateAsync({ id: editData.id, ...payload });
-        toast.success(
-          form.password
-            ? "User dan password berhasil diperbarui."
-            : "User berhasil diperbarui.",
-        );
+        toast.success("Pengguna berhasil diperbarui.");
       } else {
         await createUser.mutateAsync(payload);
-        toast.success("User dibuat. Akun bisa langsung login.");
+        toast.success("Pengguna dibuat. Akun bisa langsung login.");
       }
       onOpenChange(false);
       onSuccess();
@@ -164,12 +143,9 @@ export function UserFormDialog({
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-lg">
         <DialogHeader>
-          <DialogTitle>
-            {editData ? "Edit User" : "Tambah User & Akun Login"}
-          </DialogTitle>
+          <DialogTitle>{editData ? "Edit Pengguna" : "Tambah Pengguna"}</DialogTitle>
           <DialogDescription>
-            Akun login dibuat langsung dari sini. Password bisa diisi atau
-            diganti nanti.
+            Akun login dibuat langsung dari sini oleh Admin.
           </DialogDescription>
         </DialogHeader>
 
@@ -184,16 +160,27 @@ export function UserFormDialog({
             />
           </div>
 
-          <div className="space-y-2">
-            <Label htmlFor="user-email">Email login</Label>
-            <Input
-              id="user-email"
-              type="email"
-              autoComplete="off"
-              value={form.email}
-              onChange={(event) => update({ email: event.target.value })}
-              placeholder="email@example.com"
-            />
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="space-y-2">
+              <Label htmlFor="user-email">Email login</Label>
+              <Input
+                id="user-email"
+                type="email"
+                autoComplete="off"
+                value={form.email}
+                onChange={(event) => update({ email: event.target.value })}
+                placeholder="email@example.com"
+              />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="user-phone">Telepon</Label>
+              <Input
+                id="user-phone"
+                value={form.phone}
+                onChange={(event) => update({ phone: event.target.value })}
+                placeholder="Opsional"
+              />
+            </div>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
@@ -217,18 +204,11 @@ export function UserFormDialog({
                 type="password"
                 autoComplete="new-password"
                 value={form.confirmPassword}
-                onChange={(event) =>
-                  update({ confirmPassword: event.target.value })
-                }
+                onChange={(event) => update({ confirmPassword: event.target.value })}
                 placeholder="Ulangi password"
               />
             </div>
           </div>
-
-          <p className="text-muted-foreground text-xs">
-            Akun login langsung terdaftar. Kasir bisa masuk memakai email dan
-            password ini tanpa halaman BetterAuth.
-          </p>
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="space-y-2">
@@ -252,62 +232,19 @@ export function UserFormDialog({
                 </SelectContent>
               </Select>
             </div>
-
-            <div className="space-y-2">
-              <Label>Branch</Label>
-              <Select
-                value={form.branchId || "none"}
-                onValueChange={(value) =>
-                  update({ branchId: value === "none" ? "" : value })
-                }
-              >
-                <SelectTrigger>
-                  <SelectValue placeholder="Tanpa branch" />
-                </SelectTrigger>
-                <SelectContent>
-                  <SelectItem value="none">Tanpa branch</SelectItem>
-                  {branches.map((branch) => (
-                    <SelectItem key={branch.id} value={branch.id}>
-                      {branch.name}
-                    </SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-            </div>
+            <label className="flex items-end gap-2 pb-2 text-sm">
+              <input
+                type="checkbox"
+                checked={form.isActive}
+                onChange={(event) => update({ isActive: event.target.checked })}
+                className="h-4 w-4 accent-[#1D4ED8]"
+              />
+              Aktif
+            </label>
           </div>
 
-          <div className="space-y-2">
-            <Label>Status</Label>
-            <Select
-              value={form.status}
-              onValueChange={(value) => update({ status: value })}
-            >
-              <SelectTrigger>
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="active">Active</SelectItem>
-                <SelectItem value="inactive">Inactive</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
-
-          <label className="flex items-center gap-2 text-sm">
-            <input
-              type="checkbox"
-              checked={form.isActive}
-              onChange={(event) => update({ isActive: event.target.checked })}
-              className="accent-primary h-4 w-4"
-            />
-            Aktif
-          </label>
-
-          <DialogFooter className="sticky bottom-0 -mx-5 -mb-5 border-t bg-popover px-5 py-4 sm:-mx-6 sm:-mb-6 sm:px-6">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => onOpenChange(false)}
-            >
+          <DialogFooter>
+            <Button type="button" variant="outline" onClick={() => onOpenChange(false)}>
               Batal
             </Button>
             <Button type="submit" disabled={isSaving}>
@@ -337,7 +274,7 @@ export function DeleteUserDialog({
     if (!userData) return;
     try {
       await deleteUser.mutateAsync(userData.id);
-      toast.success("User dan akun login berhasil dihapus.");
+      toast.success("Pengguna dan akun login berhasil dihapus.");
       onOpenChange(false);
       onSuccess();
     } catch (error) {
@@ -349,16 +286,16 @@ export function DeleteUserDialog({
     <AlertDialog open={open} onOpenChange={onOpenChange}>
       <AlertDialogContent>
         <AlertDialogHeader>
-          <AlertDialogTitle>Hapus user?</AlertDialogTitle>
+          <AlertDialogTitle>Hapus pengguna?</AlertDialogTitle>
           <AlertDialogDescription>
             Akun login, profil, dan sesi <strong>{userData?.name}</strong> akan
-            dihapus permanen. User tidak bisa masuk lagi.
+            dihapus permanen.
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>
           <AlertDialogCancel>Batal</AlertDialogCancel>
           <AlertDialogAction
-            onClick={handleDelete}
+            onClick={() => void handleDelete()}
             disabled={deleteUser.isPending}
             className="bg-destructive text-white hover:bg-destructive/90"
           >

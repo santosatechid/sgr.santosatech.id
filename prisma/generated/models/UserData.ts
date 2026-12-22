@@ -27,31 +27,12 @@ export type AggregateUserData = {
 export type UserDataMinAggregateOutputType = {
   id: string | null
   userId: string | null
-  academicYearId: string | null
-  address: string | null
-  avatarUrl: string | null
-  birthDate: Date | null
-  birthPlace: string | null
-  classId: string | null
-  employeeId: string | null
-  endDate: Date | null
-  enrollmentDate: Date | null
-  gender: string | null
-  graduationDate: Date | null
-  branchId: string | null
-  nik: string | null
-  nisn: string | null
-  parentPhone: string | null
-  position: string | null
-  relation: string | null
-  roleId: string | null
-  startDate: Date | null
-  status: string | null
-  email: string | null
-  name: string | null
-  isActive: boolean | null
   clientId: string | null
-  tahfidzGroupId: string | null
+  name: string | null
+  email: string | null
+  phone: string | null
+  roleId: string | null
+  isActive: boolean | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -59,31 +40,12 @@ export type UserDataMinAggregateOutputType = {
 export type UserDataMaxAggregateOutputType = {
   id: string | null
   userId: string | null
-  academicYearId: string | null
-  address: string | null
-  avatarUrl: string | null
-  birthDate: Date | null
-  birthPlace: string | null
-  classId: string | null
-  employeeId: string | null
-  endDate: Date | null
-  enrollmentDate: Date | null
-  gender: string | null
-  graduationDate: Date | null
-  branchId: string | null
-  nik: string | null
-  nisn: string | null
-  parentPhone: string | null
-  position: string | null
-  relation: string | null
-  roleId: string | null
-  startDate: Date | null
-  status: string | null
-  email: string | null
-  name: string | null
-  isActive: boolean | null
   clientId: string | null
-  tahfidzGroupId: string | null
+  name: string | null
+  email: string | null
+  phone: string | null
+  roleId: string | null
+  isActive: boolean | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -91,32 +53,12 @@ export type UserDataMaxAggregateOutputType = {
 export type UserDataCountAggregateOutputType = {
   id: number
   userId: number
-  academicYearId: number
-  address: number
-  avatarUrl: number
-  birthDate: number
-  birthPlace: number
-  classId: number
-  employeeId: number
-  endDate: number
-  enrollmentDate: number
-  gender: number
-  graduationDate: number
-  branchId: number
-  nik: number
-  nisn: number
-  parentPhone: number
-  position: number
-  relation: number
-  roleId: number
-  startDate: number
-  status: number
-  studentIds: number
-  email: number
-  name: number
-  isActive: number
   clientId: number
-  tahfidzGroupId: number
+  name: number
+  email: number
+  phone: number
+  roleId: number
+  isActive: number
   createdAt: number
   updatedAt: number
   _all: number
@@ -126,31 +68,12 @@ export type UserDataCountAggregateOutputType = {
 export type UserDataMinAggregateInputType = {
   id?: true
   userId?: true
-  academicYearId?: true
-  address?: true
-  avatarUrl?: true
-  birthDate?: true
-  birthPlace?: true
-  classId?: true
-  employeeId?: true
-  endDate?: true
-  enrollmentDate?: true
-  gender?: true
-  graduationDate?: true
-  branchId?: true
-  nik?: true
-  nisn?: true
-  parentPhone?: true
-  position?: true
-  relation?: true
-  roleId?: true
-  startDate?: true
-  status?: true
-  email?: true
-  name?: true
-  isActive?: true
   clientId?: true
-  tahfidzGroupId?: true
+  name?: true
+  email?: true
+  phone?: true
+  roleId?: true
+  isActive?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -158,31 +81,12 @@ export type UserDataMinAggregateInputType = {
 export type UserDataMaxAggregateInputType = {
   id?: true
   userId?: true
-  academicYearId?: true
-  address?: true
-  avatarUrl?: true
-  birthDate?: true
-  birthPlace?: true
-  classId?: true
-  employeeId?: true
-  endDate?: true
-  enrollmentDate?: true
-  gender?: true
-  graduationDate?: true
-  branchId?: true
-  nik?: true
-  nisn?: true
-  parentPhone?: true
-  position?: true
-  relation?: true
-  roleId?: true
-  startDate?: true
-  status?: true
-  email?: true
-  name?: true
-  isActive?: true
   clientId?: true
-  tahfidzGroupId?: true
+  name?: true
+  email?: true
+  phone?: true
+  roleId?: true
+  isActive?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -190,32 +94,12 @@ export type UserDataMaxAggregateInputType = {
 export type UserDataCountAggregateInputType = {
   id?: true
   userId?: true
-  academicYearId?: true
-  address?: true
-  avatarUrl?: true
-  birthDate?: true
-  birthPlace?: true
-  classId?: true
-  employeeId?: true
-  endDate?: true
-  enrollmentDate?: true
-  gender?: true
-  graduationDate?: true
-  branchId?: true
-  nik?: true
-  nisn?: true
-  parentPhone?: true
-  position?: true
-  relation?: true
-  roleId?: true
-  startDate?: true
-  status?: true
-  studentIds?: true
-  email?: true
-  name?: true
-  isActive?: true
   clientId?: true
-  tahfidzGroupId?: true
+  name?: true
+  email?: true
+  phone?: true
+  roleId?: true
+  isActive?: true
   createdAt?: true
   updatedAt?: true
   _all?: true
@@ -296,34 +180,14 @@ export type UserDataGroupByArgs<ExtArgs extends runtime.Types.Extensions.Interna
 export type UserDataGroupByOutputType = {
   id: string
   userId: string | null
-  academicYearId: string | null
-  address: string | null
-  avatarUrl: string | null
-  birthDate: Date | null
-  birthPlace: string | null
-  classId: string | null
-  employeeId: string | null
-  endDate: Date | null
-  enrollmentDate: Date | null
-  gender: string | null
-  graduationDate: Date | null
-  branchId: string | null
-  nik: string | null
-  nisn: string | null
-  parentPhone: string | null
-  position: string | null
-  relation: string | null
-  roleId: string | null
-  startDate: Date | null
-  status: string | null
-  studentIds: string[]
-  email: string | null
-  name: string
-  isActive: boolean
   clientId: string | null
-  tahfidzGroupId: string | null
-  createdAt: Date | null
-  updatedAt: Date | null
+  name: string
+  email: string | null
+  phone: string | null
+  roleId: string | null
+  isActive: boolean
+  createdAt: Date
+  updatedAt: Date
   _count: UserDataCountAggregateOutputType | null
   _min: UserDataMinAggregateOutputType | null
   _max: UserDataMaxAggregateOutputType | null
@@ -350,78 +214,32 @@ export type UserDataWhereInput = {
   NOT?: Prisma.UserDataWhereInput | Prisma.UserDataWhereInput[]
   id?: Prisma.StringFilter<"UserData"> | string
   userId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  academicYearId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  address?: Prisma.StringNullableFilter<"UserData"> | string | null
-  avatarUrl?: Prisma.StringNullableFilter<"UserData"> | string | null
-  birthDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  birthPlace?: Prisma.StringNullableFilter<"UserData"> | string | null
-  classId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  employeeId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  endDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  enrollmentDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  gender?: Prisma.StringNullableFilter<"UserData"> | string | null
-  graduationDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  branchId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  nik?: Prisma.StringNullableFilter<"UserData"> | string | null
-  nisn?: Prisma.StringNullableFilter<"UserData"> | string | null
-  parentPhone?: Prisma.StringNullableFilter<"UserData"> | string | null
-  position?: Prisma.StringNullableFilter<"UserData"> | string | null
-  relation?: Prisma.StringNullableFilter<"UserData"> | string | null
-  roleId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  startDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  status?: Prisma.StringNullableFilter<"UserData"> | string | null
-  studentIds?: Prisma.StringNullableListFilter<"UserData">
-  email?: Prisma.StringNullableFilter<"UserData"> | string | null
-  name?: Prisma.StringFilter<"UserData"> | string
-  isActive?: Prisma.BoolFilter<"UserData"> | boolean
   clientId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  tahfidzGroupId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  createdAt?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  updatedAt?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  Announcements?: Prisma.AnnouncementListRelationFilter
-  notifications?: Prisma.NotificationListRelationFilter
-  branch?: Prisma.XOR<Prisma.BranchNullableScalarRelationFilter, Prisma.BranchWhereInput> | null
-  role?: Prisma.XOR<Prisma.RoleNullableScalarRelationFilter, Prisma.RoleWhereInput> | null
+  name?: Prisma.StringFilter<"UserData"> | string
+  email?: Prisma.StringNullableFilter<"UserData"> | string | null
+  phone?: Prisma.StringNullableFilter<"UserData"> | string | null
+  roleId?: Prisma.StringNullableFilter<"UserData"> | string | null
+  isActive?: Prisma.BoolFilter<"UserData"> | boolean
+  createdAt?: Prisma.DateTimeFilter<"UserData"> | Date | string
+  updatedAt?: Prisma.DateTimeFilter<"UserData"> | Date | string
   user?: Prisma.XOR<Prisma.UserNullableScalarRelationFilter, Prisma.UserWhereInput> | null
+  role?: Prisma.XOR<Prisma.RoleNullableScalarRelationFilter, Prisma.RoleWhereInput> | null
   client?: Prisma.XOR<Prisma.ClientNullableScalarRelationFilter, Prisma.ClientWhereInput> | null
 }
 
 export type UserDataOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   userId?: Prisma.SortOrderInput | Prisma.SortOrder
-  academicYearId?: Prisma.SortOrderInput | Prisma.SortOrder
-  address?: Prisma.SortOrderInput | Prisma.SortOrder
-  avatarUrl?: Prisma.SortOrderInput | Prisma.SortOrder
-  birthDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  birthPlace?: Prisma.SortOrderInput | Prisma.SortOrder
-  classId?: Prisma.SortOrderInput | Prisma.SortOrder
-  employeeId?: Prisma.SortOrderInput | Prisma.SortOrder
-  endDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  enrollmentDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  gender?: Prisma.SortOrderInput | Prisma.SortOrder
-  graduationDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  branchId?: Prisma.SortOrderInput | Prisma.SortOrder
-  nik?: Prisma.SortOrderInput | Prisma.SortOrder
-  nisn?: Prisma.SortOrderInput | Prisma.SortOrder
-  parentPhone?: Prisma.SortOrderInput | Prisma.SortOrder
-  position?: Prisma.SortOrderInput | Prisma.SortOrder
-  relation?: Prisma.SortOrderInput | Prisma.SortOrder
-  roleId?: Prisma.SortOrderInput | Prisma.SortOrder
-  startDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  status?: Prisma.SortOrderInput | Prisma.SortOrder
-  studentIds?: Prisma.SortOrder
-  email?: Prisma.SortOrderInput | Prisma.SortOrder
-  name?: Prisma.SortOrder
-  isActive?: Prisma.SortOrder
   clientId?: Prisma.SortOrderInput | Prisma.SortOrder
-  tahfidzGroupId?: Prisma.SortOrderInput | Prisma.SortOrder
-  createdAt?: Prisma.SortOrderInput | Prisma.SortOrder
-  updatedAt?: Prisma.SortOrderInput | Prisma.SortOrder
-  Announcements?: Prisma.AnnouncementOrderByRelationAggregateInput
-  notifications?: Prisma.NotificationOrderByRelationAggregateInput
-  branch?: Prisma.BranchOrderByWithRelationInput
-  role?: Prisma.RoleOrderByWithRelationInput
+  name?: Prisma.SortOrder
+  email?: Prisma.SortOrderInput | Prisma.SortOrder
+  phone?: Prisma.SortOrderInput | Prisma.SortOrder
+  roleId?: Prisma.SortOrderInput | Prisma.SortOrder
+  isActive?: Prisma.SortOrder
+  createdAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   user?: Prisma.UserOrderByWithRelationInput
+  role?: Prisma.RoleOrderByWithRelationInput
   client?: Prisma.ClientOrderByWithRelationInput
 }
 
@@ -431,73 +249,30 @@ export type UserDataWhereUniqueInput = Prisma.AtLeast<{
   AND?: Prisma.UserDataWhereInput | Prisma.UserDataWhereInput[]
   OR?: Prisma.UserDataWhereInput[]
   NOT?: Prisma.UserDataWhereInput | Prisma.UserDataWhereInput[]
-  academicYearId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  address?: Prisma.StringNullableFilter<"UserData"> | string | null
-  avatarUrl?: Prisma.StringNullableFilter<"UserData"> | string | null
-  birthDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  birthPlace?: Prisma.StringNullableFilter<"UserData"> | string | null
-  classId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  employeeId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  endDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  enrollmentDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  gender?: Prisma.StringNullableFilter<"UserData"> | string | null
-  graduationDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  branchId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  nik?: Prisma.StringNullableFilter<"UserData"> | string | null
-  nisn?: Prisma.StringNullableFilter<"UserData"> | string | null
-  parentPhone?: Prisma.StringNullableFilter<"UserData"> | string | null
-  position?: Prisma.StringNullableFilter<"UserData"> | string | null
-  relation?: Prisma.StringNullableFilter<"UserData"> | string | null
-  roleId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  startDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  status?: Prisma.StringNullableFilter<"UserData"> | string | null
-  studentIds?: Prisma.StringNullableListFilter<"UserData">
-  email?: Prisma.StringNullableFilter<"UserData"> | string | null
-  name?: Prisma.StringFilter<"UserData"> | string
-  isActive?: Prisma.BoolFilter<"UserData"> | boolean
   clientId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  tahfidzGroupId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  createdAt?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  updatedAt?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  Announcements?: Prisma.AnnouncementListRelationFilter
-  notifications?: Prisma.NotificationListRelationFilter
-  branch?: Prisma.XOR<Prisma.BranchNullableScalarRelationFilter, Prisma.BranchWhereInput> | null
-  role?: Prisma.XOR<Prisma.RoleNullableScalarRelationFilter, Prisma.RoleWhereInput> | null
+  name?: Prisma.StringFilter<"UserData"> | string
+  email?: Prisma.StringNullableFilter<"UserData"> | string | null
+  phone?: Prisma.StringNullableFilter<"UserData"> | string | null
+  roleId?: Prisma.StringNullableFilter<"UserData"> | string | null
+  isActive?: Prisma.BoolFilter<"UserData"> | boolean
+  createdAt?: Prisma.DateTimeFilter<"UserData"> | Date | string
+  updatedAt?: Prisma.DateTimeFilter<"UserData"> | Date | string
   user?: Prisma.XOR<Prisma.UserNullableScalarRelationFilter, Prisma.UserWhereInput> | null
+  role?: Prisma.XOR<Prisma.RoleNullableScalarRelationFilter, Prisma.RoleWhereInput> | null
   client?: Prisma.XOR<Prisma.ClientNullableScalarRelationFilter, Prisma.ClientWhereInput> | null
-}, "id" | "id" | "userId">
+}, "id" | "userId">
 
 export type UserDataOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   userId?: Prisma.SortOrderInput | Prisma.SortOrder
-  academicYearId?: Prisma.SortOrderInput | Prisma.SortOrder
-  address?: Prisma.SortOrderInput | Prisma.SortOrder
-  avatarUrl?: Prisma.SortOrderInput | Prisma.SortOrder
-  birthDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  birthPlace?: Prisma.SortOrderInput | Prisma.SortOrder
-  classId?: Prisma.SortOrderInput | Prisma.SortOrder
-  employeeId?: Prisma.SortOrderInput | Prisma.SortOrder
-  endDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  enrollmentDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  gender?: Prisma.SortOrderInput | Prisma.SortOrder
-  graduationDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  branchId?: Prisma.SortOrderInput | Prisma.SortOrder
-  nik?: Prisma.SortOrderInput | Prisma.SortOrder
-  nisn?: Prisma.SortOrderInput | Prisma.SortOrder
-  parentPhone?: Prisma.SortOrderInput | Prisma.SortOrder
-  position?: Prisma.SortOrderInput | Prisma.SortOrder
-  relation?: Prisma.SortOrderInput | Prisma.SortOrder
-  roleId?: Prisma.SortOrderInput | Prisma.SortOrder
-  startDate?: Prisma.SortOrderInput | Prisma.SortOrder
-  status?: Prisma.SortOrderInput | Prisma.SortOrder
-  studentIds?: Prisma.SortOrder
-  email?: Prisma.SortOrderInput | Prisma.SortOrder
-  name?: Prisma.SortOrder
-  isActive?: Prisma.SortOrder
   clientId?: Prisma.SortOrderInput | Prisma.SortOrder
-  tahfidzGroupId?: Prisma.SortOrderInput | Prisma.SortOrder
-  createdAt?: Prisma.SortOrderInput | Prisma.SortOrder
-  updatedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  name?: Prisma.SortOrder
+  email?: Prisma.SortOrderInput | Prisma.SortOrder
+  phone?: Prisma.SortOrderInput | Prisma.SortOrder
+  roleId?: Prisma.SortOrderInput | Prisma.SortOrder
+  isActive?: Prisma.SortOrder
+  createdAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
   _count?: Prisma.UserDataCountOrderByAggregateInput
   _max?: Prisma.UserDataMaxOrderByAggregateInput
   _min?: Prisma.UserDataMinOrderByAggregateInput
@@ -509,379 +284,107 @@ export type UserDataScalarWhereWithAggregatesInput = {
   NOT?: Prisma.UserDataScalarWhereWithAggregatesInput | Prisma.UserDataScalarWhereWithAggregatesInput[]
   id?: Prisma.StringWithAggregatesFilter<"UserData"> | string
   userId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  academicYearId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  address?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  avatarUrl?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  birthDate?: Prisma.DateTimeNullableWithAggregatesFilter<"UserData"> | Date | string | null
-  birthPlace?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  classId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  employeeId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  endDate?: Prisma.DateTimeNullableWithAggregatesFilter<"UserData"> | Date | string | null
-  enrollmentDate?: Prisma.DateTimeNullableWithAggregatesFilter<"UserData"> | Date | string | null
-  gender?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  graduationDate?: Prisma.DateTimeNullableWithAggregatesFilter<"UserData"> | Date | string | null
-  branchId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  nik?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  nisn?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  parentPhone?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  position?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  relation?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  roleId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  startDate?: Prisma.DateTimeNullableWithAggregatesFilter<"UserData"> | Date | string | null
-  status?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  studentIds?: Prisma.StringNullableListFilter<"UserData">
-  email?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  name?: Prisma.StringWithAggregatesFilter<"UserData"> | string
-  isActive?: Prisma.BoolWithAggregatesFilter<"UserData"> | boolean
   clientId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  tahfidzGroupId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
-  createdAt?: Prisma.DateTimeNullableWithAggregatesFilter<"UserData"> | Date | string | null
-  updatedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"UserData"> | Date | string | null
+  name?: Prisma.StringWithAggregatesFilter<"UserData"> | string
+  email?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
+  phone?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
+  roleId?: Prisma.StringNullableWithAggregatesFilter<"UserData"> | string | null
+  isActive?: Prisma.BoolWithAggregatesFilter<"UserData"> | boolean
+  createdAt?: Prisma.DateTimeWithAggregatesFilter<"UserData"> | Date | string
+  updatedAt?: Prisma.DateTimeWithAggregatesFilter<"UserData"> | Date | string
 }
 
 export type UserDataCreateInput = {
   id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
   name: string
+  email?: string | null
+  phone?: string | null
   isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationCreateNestedManyWithoutUserInput
-  branch?: Prisma.BranchCreateNestedOneWithoutUsersInput
-  role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
+  createdAt?: Date | string
+  updatedAt?: Date | string
   user?: Prisma.UserCreateNestedOneWithoutUserDataInput
+  role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
   client?: Prisma.ClientCreateNestedOneWithoutUserDataInput
 }
 
 export type UserDataUncheckedCreateInput = {
   id?: string
   userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
   clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationUncheckedCreateNestedManyWithoutUserInput
+  name: string
+  email?: string | null
+  phone?: string | null
+  roleId?: string | null
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
 }
 
 export type UserDataUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUpdateManyWithoutUserNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutUsersNestedInput
-  role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   user?: Prisma.UserUpdateOneWithoutUserDataNestedInput
+  role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
   client?: Prisma.ClientUpdateOneWithoutUserDataNestedInput
 }
 
 export type UserDataUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUncheckedUpdateManyWithoutUserNestedInput
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type UserDataCreateManyInput = {
   id?: string
   userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
   clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
+  name: string
+  email?: string | null
+  phone?: string | null
+  roleId?: string | null
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
 }
 
 export type UserDataUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type UserDataUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type UserDataNullableScalarRelationFilter = {
   is?: Prisma.UserDataWhereInput | null
   isNot?: Prisma.UserDataWhereInput | null
-}
-
-export type StringNullableListFilter<$PrismaModel = never> = {
-  equals?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel> | null
-  has?: string | Prisma.StringFieldRefInput<$PrismaModel> | null
-  hasEvery?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
-  hasSome?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
-  isEmpty?: boolean
-}
-
-export type UserDataCountOrderByAggregateInput = {
-  id?: Prisma.SortOrder
-  userId?: Prisma.SortOrder
-  academicYearId?: Prisma.SortOrder
-  address?: Prisma.SortOrder
-  avatarUrl?: Prisma.SortOrder
-  birthDate?: Prisma.SortOrder
-  birthPlace?: Prisma.SortOrder
-  classId?: Prisma.SortOrder
-  employeeId?: Prisma.SortOrder
-  endDate?: Prisma.SortOrder
-  enrollmentDate?: Prisma.SortOrder
-  gender?: Prisma.SortOrder
-  graduationDate?: Prisma.SortOrder
-  branchId?: Prisma.SortOrder
-  nik?: Prisma.SortOrder
-  nisn?: Prisma.SortOrder
-  parentPhone?: Prisma.SortOrder
-  position?: Prisma.SortOrder
-  relation?: Prisma.SortOrder
-  roleId?: Prisma.SortOrder
-  startDate?: Prisma.SortOrder
-  status?: Prisma.SortOrder
-  studentIds?: Prisma.SortOrder
-  email?: Prisma.SortOrder
-  name?: Prisma.SortOrder
-  isActive?: Prisma.SortOrder
-  clientId?: Prisma.SortOrder
-  tahfidzGroupId?: Prisma.SortOrder
-  createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
-}
-
-export type UserDataMaxOrderByAggregateInput = {
-  id?: Prisma.SortOrder
-  userId?: Prisma.SortOrder
-  academicYearId?: Prisma.SortOrder
-  address?: Prisma.SortOrder
-  avatarUrl?: Prisma.SortOrder
-  birthDate?: Prisma.SortOrder
-  birthPlace?: Prisma.SortOrder
-  classId?: Prisma.SortOrder
-  employeeId?: Prisma.SortOrder
-  endDate?: Prisma.SortOrder
-  enrollmentDate?: Prisma.SortOrder
-  gender?: Prisma.SortOrder
-  graduationDate?: Prisma.SortOrder
-  branchId?: Prisma.SortOrder
-  nik?: Prisma.SortOrder
-  nisn?: Prisma.SortOrder
-  parentPhone?: Prisma.SortOrder
-  position?: Prisma.SortOrder
-  relation?: Prisma.SortOrder
-  roleId?: Prisma.SortOrder
-  startDate?: Prisma.SortOrder
-  status?: Prisma.SortOrder
-  email?: Prisma.SortOrder
-  name?: Prisma.SortOrder
-  isActive?: Prisma.SortOrder
-  clientId?: Prisma.SortOrder
-  tahfidzGroupId?: Prisma.SortOrder
-  createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
-}
-
-export type UserDataMinOrderByAggregateInput = {
-  id?: Prisma.SortOrder
-  userId?: Prisma.SortOrder
-  academicYearId?: Prisma.SortOrder
-  address?: Prisma.SortOrder
-  avatarUrl?: Prisma.SortOrder
-  birthDate?: Prisma.SortOrder
-  birthPlace?: Prisma.SortOrder
-  classId?: Prisma.SortOrder
-  employeeId?: Prisma.SortOrder
-  endDate?: Prisma.SortOrder
-  enrollmentDate?: Prisma.SortOrder
-  gender?: Prisma.SortOrder
-  graduationDate?: Prisma.SortOrder
-  branchId?: Prisma.SortOrder
-  nik?: Prisma.SortOrder
-  nisn?: Prisma.SortOrder
-  parentPhone?: Prisma.SortOrder
-  position?: Prisma.SortOrder
-  relation?: Prisma.SortOrder
-  roleId?: Prisma.SortOrder
-  startDate?: Prisma.SortOrder
-  status?: Prisma.SortOrder
-  email?: Prisma.SortOrder
-  name?: Prisma.SortOrder
-  isActive?: Prisma.SortOrder
-  clientId?: Prisma.SortOrder
-  tahfidzGroupId?: Prisma.SortOrder
-  createdAt?: Prisma.SortOrder
-  updatedAt?: Prisma.SortOrder
 }
 
 export type UserDataListRelationFilter = {
@@ -894,9 +397,43 @@ export type UserDataOrderByRelationAggregateInput = {
   _count?: Prisma.SortOrder
 }
 
-export type UserDataScalarRelationFilter = {
-  is?: Prisma.UserDataWhereInput
-  isNot?: Prisma.UserDataWhereInput
+export type UserDataCountOrderByAggregateInput = {
+  id?: Prisma.SortOrder
+  userId?: Prisma.SortOrder
+  clientId?: Prisma.SortOrder
+  name?: Prisma.SortOrder
+  email?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
+  roleId?: Prisma.SortOrder
+  isActive?: Prisma.SortOrder
+  createdAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
+}
+
+export type UserDataMaxOrderByAggregateInput = {
+  id?: Prisma.SortOrder
+  userId?: Prisma.SortOrder
+  clientId?: Prisma.SortOrder
+  name?: Prisma.SortOrder
+  email?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
+  roleId?: Prisma.SortOrder
+  isActive?: Prisma.SortOrder
+  createdAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
+}
+
+export type UserDataMinOrderByAggregateInput = {
+  id?: Prisma.SortOrder
+  userId?: Prisma.SortOrder
+  clientId?: Prisma.SortOrder
+  name?: Prisma.SortOrder
+  email?: Prisma.SortOrder
+  phone?: Prisma.SortOrder
+  roleId?: Prisma.SortOrder
+  isActive?: Prisma.SortOrder
+  createdAt?: Prisma.SortOrder
+  updatedAt?: Prisma.SortOrder
 }
 
 export type UserDataCreateNestedOneWithoutUserInput = {
@@ -929,129 +466,6 @@ export type UserDataUncheckedUpdateOneWithoutUserNestedInput = {
   delete?: Prisma.UserDataWhereInput | boolean
   connect?: Prisma.UserDataWhereUniqueInput
   update?: Prisma.XOR<Prisma.XOR<Prisma.UserDataUpdateToOneWithWhereWithoutUserInput, Prisma.UserDataUpdateWithoutUserInput>, Prisma.UserDataUncheckedUpdateWithoutUserInput>
-}
-
-export type UserDataCreatestudentIdsInput = {
-  set: string[]
-}
-
-export type UserDataUpdatestudentIdsInput = {
-  set?: string[]
-  push?: string | string[]
-}
-
-export type UserDataCreateNestedManyWithoutRoleInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
-  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-}
-
-export type UserDataUncheckedCreateNestedManyWithoutRoleInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
-  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-}
-
-export type UserDataUpdateManyWithoutRoleNestedInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
-  upsert?: Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput[]
-  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
-  set?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  disconnect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  delete?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  update?: Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput[]
-  updateMany?: Prisma.UserDataUpdateManyWithWhereWithoutRoleInput | Prisma.UserDataUpdateManyWithWhereWithoutRoleInput[]
-  deleteMany?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
-}
-
-export type UserDataUncheckedUpdateManyWithoutRoleNestedInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
-  upsert?: Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput[]
-  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
-  set?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  disconnect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  delete?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  update?: Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput[]
-  updateMany?: Prisma.UserDataUpdateManyWithWhereWithoutRoleInput | Prisma.UserDataUpdateManyWithWhereWithoutRoleInput[]
-  deleteMany?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
-}
-
-export type UserDataCreateNestedManyWithoutBranchInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutBranchInput, Prisma.UserDataUncheckedCreateWithoutBranchInput> | Prisma.UserDataCreateWithoutBranchInput[] | Prisma.UserDataUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutBranchInput | Prisma.UserDataCreateOrConnectWithoutBranchInput[]
-  createMany?: Prisma.UserDataCreateManyBranchInputEnvelope
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-}
-
-export type UserDataUncheckedCreateNestedManyWithoutBranchInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutBranchInput, Prisma.UserDataUncheckedCreateWithoutBranchInput> | Prisma.UserDataCreateWithoutBranchInput[] | Prisma.UserDataUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutBranchInput | Prisma.UserDataCreateOrConnectWithoutBranchInput[]
-  createMany?: Prisma.UserDataCreateManyBranchInputEnvelope
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-}
-
-export type UserDataUpdateManyWithoutBranchNestedInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutBranchInput, Prisma.UserDataUncheckedCreateWithoutBranchInput> | Prisma.UserDataCreateWithoutBranchInput[] | Prisma.UserDataUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutBranchInput | Prisma.UserDataCreateOrConnectWithoutBranchInput[]
-  upsert?: Prisma.UserDataUpsertWithWhereUniqueWithoutBranchInput | Prisma.UserDataUpsertWithWhereUniqueWithoutBranchInput[]
-  createMany?: Prisma.UserDataCreateManyBranchInputEnvelope
-  set?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  disconnect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  delete?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  update?: Prisma.UserDataUpdateWithWhereUniqueWithoutBranchInput | Prisma.UserDataUpdateWithWhereUniqueWithoutBranchInput[]
-  updateMany?: Prisma.UserDataUpdateManyWithWhereWithoutBranchInput | Prisma.UserDataUpdateManyWithWhereWithoutBranchInput[]
-  deleteMany?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
-}
-
-export type UserDataUncheckedUpdateManyWithoutBranchNestedInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutBranchInput, Prisma.UserDataUncheckedCreateWithoutBranchInput> | Prisma.UserDataCreateWithoutBranchInput[] | Prisma.UserDataUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutBranchInput | Prisma.UserDataCreateOrConnectWithoutBranchInput[]
-  upsert?: Prisma.UserDataUpsertWithWhereUniqueWithoutBranchInput | Prisma.UserDataUpsertWithWhereUniqueWithoutBranchInput[]
-  createMany?: Prisma.UserDataCreateManyBranchInputEnvelope
-  set?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  disconnect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  delete?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
-  update?: Prisma.UserDataUpdateWithWhereUniqueWithoutBranchInput | Prisma.UserDataUpdateWithWhereUniqueWithoutBranchInput[]
-  updateMany?: Prisma.UserDataUpdateManyWithWhereWithoutBranchInput | Prisma.UserDataUpdateManyWithWhereWithoutBranchInput[]
-  deleteMany?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
-}
-
-export type UserDataCreateNestedOneWithoutNotificationsInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutNotificationsInput, Prisma.UserDataUncheckedCreateWithoutNotificationsInput>
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutNotificationsInput
-  connect?: Prisma.UserDataWhereUniqueInput
-}
-
-export type UserDataUpdateOneRequiredWithoutNotificationsNestedInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutNotificationsInput, Prisma.UserDataUncheckedCreateWithoutNotificationsInput>
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutNotificationsInput
-  upsert?: Prisma.UserDataUpsertWithoutNotificationsInput
-  connect?: Prisma.UserDataWhereUniqueInput
-  update?: Prisma.XOR<Prisma.XOR<Prisma.UserDataUpdateToOneWithWhereWithoutNotificationsInput, Prisma.UserDataUpdateWithoutNotificationsInput>, Prisma.UserDataUncheckedUpdateWithoutNotificationsInput>
-}
-
-export type UserDataCreateNestedOneWithoutAnnouncementsInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutAnnouncementsInput, Prisma.UserDataUncheckedCreateWithoutAnnouncementsInput>
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutAnnouncementsInput
-  connect?: Prisma.UserDataWhereUniqueInput
-}
-
-export type UserDataUpdateOneWithoutAnnouncementsNestedInput = {
-  create?: Prisma.XOR<Prisma.UserDataCreateWithoutAnnouncementsInput, Prisma.UserDataUncheckedCreateWithoutAnnouncementsInput>
-  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutAnnouncementsInput
-  upsert?: Prisma.UserDataUpsertWithoutAnnouncementsInput
-  disconnect?: Prisma.UserDataWhereInput | boolean
-  delete?: Prisma.UserDataWhereInput | boolean
-  connect?: Prisma.UserDataWhereUniqueInput
-  update?: Prisma.XOR<Prisma.XOR<Prisma.UserDataUpdateToOneWithWhereWithoutAnnouncementsInput, Prisma.UserDataUpdateWithoutAnnouncementsInput>, Prisma.UserDataUncheckedUpdateWithoutAnnouncementsInput>
 }
 
 export type UserDataCreateNestedManyWithoutClientInput = {
@@ -1096,72 +510,70 @@ export type UserDataUncheckedUpdateManyWithoutClientNestedInput = {
   deleteMany?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
 }
 
+export type UserDataCreateNestedManyWithoutRoleInput = {
+  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
+  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
+  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
+  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+}
+
+export type UserDataUncheckedCreateNestedManyWithoutRoleInput = {
+  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
+  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
+  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
+  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+}
+
+export type UserDataUpdateManyWithoutRoleNestedInput = {
+  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
+  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
+  upsert?: Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput[]
+  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
+  set?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  disconnect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  delete?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  update?: Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput[]
+  updateMany?: Prisma.UserDataUpdateManyWithWhereWithoutRoleInput | Prisma.UserDataUpdateManyWithWhereWithoutRoleInput[]
+  deleteMany?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
+}
+
+export type UserDataUncheckedUpdateManyWithoutRoleNestedInput = {
+  create?: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput> | Prisma.UserDataCreateWithoutRoleInput[] | Prisma.UserDataUncheckedCreateWithoutRoleInput[]
+  connectOrCreate?: Prisma.UserDataCreateOrConnectWithoutRoleInput | Prisma.UserDataCreateOrConnectWithoutRoleInput[]
+  upsert?: Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpsertWithWhereUniqueWithoutRoleInput[]
+  createMany?: Prisma.UserDataCreateManyRoleInputEnvelope
+  set?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  disconnect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  delete?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  connect?: Prisma.UserDataWhereUniqueInput | Prisma.UserDataWhereUniqueInput[]
+  update?: Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput | Prisma.UserDataUpdateWithWhereUniqueWithoutRoleInput[]
+  updateMany?: Prisma.UserDataUpdateManyWithWhereWithoutRoleInput | Prisma.UserDataUpdateManyWithWhereWithoutRoleInput[]
+  deleteMany?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
+}
+
 export type UserDataCreateWithoutUserInput = {
   id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
   name: string
+  email?: string | null
+  phone?: string | null
   isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationCreateNestedManyWithoutUserInput
-  branch?: Prisma.BranchCreateNestedOneWithoutUsersInput
+  createdAt?: Date | string
+  updatedAt?: Date | string
   role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
   client?: Prisma.ClientCreateNestedOneWithoutUserDataInput
 }
 
 export type UserDataUncheckedCreateWithoutUserInput = {
   id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
   clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationUncheckedCreateNestedManyWithoutUserInput
+  name: string
+  email?: string | null
+  phone?: string | null
+  roleId?: string | null
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
 }
 
 export type UserDataCreateOrConnectWithoutUserInput = {
@@ -1182,666 +594,50 @@ export type UserDataUpdateToOneWithWhereWithoutUserInput = {
 
 export type UserDataUpdateWithoutUserInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUpdateManyWithoutUserNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutUsersNestedInput
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
   client?: Prisma.ClientUpdateOneWithoutUserDataNestedInput
 }
 
 export type UserDataUncheckedUpdateWithoutUserInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUncheckedUpdateManyWithoutUserNestedInput
-}
-
-export type UserDataCreateWithoutRoleInput = {
-  id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationCreateNestedManyWithoutUserInput
-  branch?: Prisma.BranchCreateNestedOneWithoutUsersInput
-  user?: Prisma.UserCreateNestedOneWithoutUserDataInput
-  client?: Prisma.ClientCreateNestedOneWithoutUserDataInput
-}
-
-export type UserDataUncheckedCreateWithoutRoleInput = {
-  id?: string
-  userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationUncheckedCreateNestedManyWithoutUserInput
-}
-
-export type UserDataCreateOrConnectWithoutRoleInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput>
-}
-
-export type UserDataCreateManyRoleInputEnvelope = {
-  data: Prisma.UserDataCreateManyRoleInput | Prisma.UserDataCreateManyRoleInput[]
-  skipDuplicates?: boolean
-}
-
-export type UserDataUpsertWithWhereUniqueWithoutRoleInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  update: Prisma.XOR<Prisma.UserDataUpdateWithoutRoleInput, Prisma.UserDataUncheckedUpdateWithoutRoleInput>
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput>
-}
-
-export type UserDataUpdateWithWhereUniqueWithoutRoleInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  data: Prisma.XOR<Prisma.UserDataUpdateWithoutRoleInput, Prisma.UserDataUncheckedUpdateWithoutRoleInput>
-}
-
-export type UserDataUpdateManyWithWhereWithoutRoleInput = {
-  where: Prisma.UserDataScalarWhereInput
-  data: Prisma.XOR<Prisma.UserDataUpdateManyMutationInput, Prisma.UserDataUncheckedUpdateManyWithoutRoleInput>
-}
-
-export type UserDataScalarWhereInput = {
-  AND?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
-  OR?: Prisma.UserDataScalarWhereInput[]
-  NOT?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
-  id?: Prisma.StringFilter<"UserData"> | string
-  userId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  academicYearId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  address?: Prisma.StringNullableFilter<"UserData"> | string | null
-  avatarUrl?: Prisma.StringNullableFilter<"UserData"> | string | null
-  birthDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  birthPlace?: Prisma.StringNullableFilter<"UserData"> | string | null
-  classId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  employeeId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  endDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  enrollmentDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  gender?: Prisma.StringNullableFilter<"UserData"> | string | null
-  graduationDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  branchId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  nik?: Prisma.StringNullableFilter<"UserData"> | string | null
-  nisn?: Prisma.StringNullableFilter<"UserData"> | string | null
-  parentPhone?: Prisma.StringNullableFilter<"UserData"> | string | null
-  position?: Prisma.StringNullableFilter<"UserData"> | string | null
-  relation?: Prisma.StringNullableFilter<"UserData"> | string | null
-  roleId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  startDate?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  status?: Prisma.StringNullableFilter<"UserData"> | string | null
-  studentIds?: Prisma.StringNullableListFilter<"UserData">
-  email?: Prisma.StringNullableFilter<"UserData"> | string | null
-  name?: Prisma.StringFilter<"UserData"> | string
-  isActive?: Prisma.BoolFilter<"UserData"> | boolean
-  clientId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  tahfidzGroupId?: Prisma.StringNullableFilter<"UserData"> | string | null
-  createdAt?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-  updatedAt?: Prisma.DateTimeNullableFilter<"UserData"> | Date | string | null
-}
-
-export type UserDataCreateWithoutBranchInput = {
-  id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationCreateNestedManyWithoutUserInput
-  role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
-  user?: Prisma.UserCreateNestedOneWithoutUserDataInput
-  client?: Prisma.ClientCreateNestedOneWithoutUserDataInput
-}
-
-export type UserDataUncheckedCreateWithoutBranchInput = {
-  id?: string
-  userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationUncheckedCreateNestedManyWithoutUserInput
-}
-
-export type UserDataCreateOrConnectWithoutBranchInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutBranchInput, Prisma.UserDataUncheckedCreateWithoutBranchInput>
-}
-
-export type UserDataCreateManyBranchInputEnvelope = {
-  data: Prisma.UserDataCreateManyBranchInput | Prisma.UserDataCreateManyBranchInput[]
-  skipDuplicates?: boolean
-}
-
-export type UserDataUpsertWithWhereUniqueWithoutBranchInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  update: Prisma.XOR<Prisma.UserDataUpdateWithoutBranchInput, Prisma.UserDataUncheckedUpdateWithoutBranchInput>
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutBranchInput, Prisma.UserDataUncheckedCreateWithoutBranchInput>
-}
-
-export type UserDataUpdateWithWhereUniqueWithoutBranchInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  data: Prisma.XOR<Prisma.UserDataUpdateWithoutBranchInput, Prisma.UserDataUncheckedUpdateWithoutBranchInput>
-}
-
-export type UserDataUpdateManyWithWhereWithoutBranchInput = {
-  where: Prisma.UserDataScalarWhereInput
-  data: Prisma.XOR<Prisma.UserDataUpdateManyMutationInput, Prisma.UserDataUncheckedUpdateManyWithoutBranchInput>
-}
-
-export type UserDataCreateWithoutNotificationsInput = {
-  id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementCreateNestedManyWithoutUserInput
-  branch?: Prisma.BranchCreateNestedOneWithoutUsersInput
-  role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
-  user?: Prisma.UserCreateNestedOneWithoutUserDataInput
-  client?: Prisma.ClientCreateNestedOneWithoutUserDataInput
-}
-
-export type UserDataUncheckedCreateWithoutNotificationsInput = {
-  id?: string
-  userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutUserInput
-}
-
-export type UserDataCreateOrConnectWithoutNotificationsInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutNotificationsInput, Prisma.UserDataUncheckedCreateWithoutNotificationsInput>
-}
-
-export type UserDataUpsertWithoutNotificationsInput = {
-  update: Prisma.XOR<Prisma.UserDataUpdateWithoutNotificationsInput, Prisma.UserDataUncheckedUpdateWithoutNotificationsInput>
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutNotificationsInput, Prisma.UserDataUncheckedCreateWithoutNotificationsInput>
-  where?: Prisma.UserDataWhereInput
-}
-
-export type UserDataUpdateToOneWithWhereWithoutNotificationsInput = {
-  where?: Prisma.UserDataWhereInput
-  data: Prisma.XOR<Prisma.UserDataUpdateWithoutNotificationsInput, Prisma.UserDataUncheckedUpdateWithoutNotificationsInput>
-}
-
-export type UserDataUpdateWithoutNotificationsInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUpdateManyWithoutUserNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutUsersNestedInput
-  role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
-  user?: Prisma.UserUpdateOneWithoutUserDataNestedInput
-  client?: Prisma.ClientUpdateOneWithoutUserDataNestedInput
-}
-
-export type UserDataUncheckedUpdateWithoutNotificationsInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutUserNestedInput
-}
-
-export type UserDataCreateWithoutAnnouncementsInput = {
-  id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  notifications?: Prisma.NotificationCreateNestedManyWithoutUserInput
-  branch?: Prisma.BranchCreateNestedOneWithoutUsersInput
-  role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
-  user?: Prisma.UserCreateNestedOneWithoutUserDataInput
-  client?: Prisma.ClientCreateNestedOneWithoutUserDataInput
-}
-
-export type UserDataUncheckedCreateWithoutAnnouncementsInput = {
-  id?: string
-  userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  notifications?: Prisma.NotificationUncheckedCreateNestedManyWithoutUserInput
-}
-
-export type UserDataCreateOrConnectWithoutAnnouncementsInput = {
-  where: Prisma.UserDataWhereUniqueInput
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutAnnouncementsInput, Prisma.UserDataUncheckedCreateWithoutAnnouncementsInput>
-}
-
-export type UserDataUpsertWithoutAnnouncementsInput = {
-  update: Prisma.XOR<Prisma.UserDataUpdateWithoutAnnouncementsInput, Prisma.UserDataUncheckedUpdateWithoutAnnouncementsInput>
-  create: Prisma.XOR<Prisma.UserDataCreateWithoutAnnouncementsInput, Prisma.UserDataUncheckedCreateWithoutAnnouncementsInput>
-  where?: Prisma.UserDataWhereInput
-}
-
-export type UserDataUpdateToOneWithWhereWithoutAnnouncementsInput = {
-  where?: Prisma.UserDataWhereInput
-  data: Prisma.XOR<Prisma.UserDataUpdateWithoutAnnouncementsInput, Prisma.UserDataUncheckedUpdateWithoutAnnouncementsInput>
-}
-
-export type UserDataUpdateWithoutAnnouncementsInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  notifications?: Prisma.NotificationUpdateManyWithoutUserNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutUsersNestedInput
-  role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
-  user?: Prisma.UserUpdateOneWithoutUserDataNestedInput
-  client?: Prisma.ClientUpdateOneWithoutUserDataNestedInput
-}
-
-export type UserDataUncheckedUpdateWithoutAnnouncementsInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  notifications?: Prisma.NotificationUncheckedUpdateManyWithoutUserNestedInput
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type UserDataCreateWithoutClientInput = {
   id?: string
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
   name: string
+  email?: string | null
+  phone?: string | null
   isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationCreateNestedManyWithoutUserInput
-  branch?: Prisma.BranchCreateNestedOneWithoutUsersInput
-  role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
+  createdAt?: Date | string
+  updatedAt?: Date | string
   user?: Prisma.UserCreateNestedOneWithoutUserDataInput
+  role?: Prisma.RoleCreateNestedOneWithoutUserDataInput
 }
 
 export type UserDataUncheckedCreateWithoutClientInput = {
   id?: string
   userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
   name: string
+  email?: string | null
+  phone?: string | null
+  roleId?: string | null
   isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedCreateNestedManyWithoutUserInput
-  notifications?: Prisma.NotificationUncheckedCreateNestedManyWithoutUserInput
+  createdAt?: Date | string
+  updatedAt?: Date | string
 }
 
 export type UserDataCreateOrConnectWithoutClientInput = {
@@ -1870,68 +666,140 @@ export type UserDataUpdateManyWithWhereWithoutClientInput = {
   data: Prisma.XOR<Prisma.UserDataUpdateManyMutationInput, Prisma.UserDataUncheckedUpdateManyWithoutClientInput>
 }
 
+export type UserDataScalarWhereInput = {
+  AND?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
+  OR?: Prisma.UserDataScalarWhereInput[]
+  NOT?: Prisma.UserDataScalarWhereInput | Prisma.UserDataScalarWhereInput[]
+  id?: Prisma.StringFilter<"UserData"> | string
+  userId?: Prisma.StringNullableFilter<"UserData"> | string | null
+  clientId?: Prisma.StringNullableFilter<"UserData"> | string | null
+  name?: Prisma.StringFilter<"UserData"> | string
+  email?: Prisma.StringNullableFilter<"UserData"> | string | null
+  phone?: Prisma.StringNullableFilter<"UserData"> | string | null
+  roleId?: Prisma.StringNullableFilter<"UserData"> | string | null
+  isActive?: Prisma.BoolFilter<"UserData"> | boolean
+  createdAt?: Prisma.DateTimeFilter<"UserData"> | Date | string
+  updatedAt?: Prisma.DateTimeFilter<"UserData"> | Date | string
+}
+
+export type UserDataCreateWithoutRoleInput = {
+  id?: string
+  name: string
+  email?: string | null
+  phone?: string | null
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user?: Prisma.UserCreateNestedOneWithoutUserDataInput
+  client?: Prisma.ClientCreateNestedOneWithoutUserDataInput
+}
+
+export type UserDataUncheckedCreateWithoutRoleInput = {
+  id?: string
+  userId?: string | null
+  clientId?: string | null
+  name: string
+  email?: string | null
+  phone?: string | null
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type UserDataCreateOrConnectWithoutRoleInput = {
+  where: Prisma.UserDataWhereUniqueInput
+  create: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput>
+}
+
+export type UserDataCreateManyRoleInputEnvelope = {
+  data: Prisma.UserDataCreateManyRoleInput | Prisma.UserDataCreateManyRoleInput[]
+  skipDuplicates?: boolean
+}
+
+export type UserDataUpsertWithWhereUniqueWithoutRoleInput = {
+  where: Prisma.UserDataWhereUniqueInput
+  update: Prisma.XOR<Prisma.UserDataUpdateWithoutRoleInput, Prisma.UserDataUncheckedUpdateWithoutRoleInput>
+  create: Prisma.XOR<Prisma.UserDataCreateWithoutRoleInput, Prisma.UserDataUncheckedCreateWithoutRoleInput>
+}
+
+export type UserDataUpdateWithWhereUniqueWithoutRoleInput = {
+  where: Prisma.UserDataWhereUniqueInput
+  data: Prisma.XOR<Prisma.UserDataUpdateWithoutRoleInput, Prisma.UserDataUncheckedUpdateWithoutRoleInput>
+}
+
+export type UserDataUpdateManyWithWhereWithoutRoleInput = {
+  where: Prisma.UserDataScalarWhereInput
+  data: Prisma.XOR<Prisma.UserDataUpdateManyMutationInput, Prisma.UserDataUncheckedUpdateManyWithoutRoleInput>
+}
+
+export type UserDataCreateManyClientInput = {
+  id?: string
+  userId?: string | null
+  name: string
+  email?: string | null
+  phone?: string | null
+  roleId?: string | null
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type UserDataUpdateWithoutClientInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneWithoutUserDataNestedInput
+  role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
+}
+
+export type UserDataUncheckedUpdateWithoutClientInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type UserDataUncheckedUpdateManyWithoutClientInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
 export type UserDataCreateManyRoleInput = {
   id?: string
   userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
   clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
+  name: string
+  email?: string | null
+  phone?: string | null
+  isActive?: boolean
+  createdAt?: Date | string
+  updatedAt?: Date | string
 }
 
 export type UserDataUpdateWithoutRoleInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUpdateManyWithoutUserNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutUsersNestedInput
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   user?: Prisma.UserUpdateOneWithoutUserDataNestedInput
   client?: Prisma.ClientUpdateOneWithoutUserDataNestedInput
 }
@@ -1939,584 +807,125 @@ export type UserDataUpdateWithoutRoleInput = {
 export type UserDataUncheckedUpdateWithoutRoleInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUncheckedUpdateManyWithoutUserNestedInput
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type UserDataUncheckedUpdateManyWithoutRoleInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-}
-
-export type UserDataCreateManyBranchInput = {
-  id?: string
-  userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  clientId?: string | null
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-}
-
-export type UserDataUpdateWithoutBranchInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUpdateManyWithoutUserNestedInput
-  role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
-  user?: Prisma.UserUpdateOneWithoutUserDataNestedInput
-  client?: Prisma.ClientUpdateOneWithoutUserDataNestedInput
-}
-
-export type UserDataUncheckedUpdateWithoutBranchInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
   email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUncheckedUpdateManyWithoutUserNestedInput
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
-export type UserDataUncheckedUpdateManyWithoutBranchInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-}
-
-export type UserDataCreateManyClientInput = {
-  id?: string
-  userId?: string | null
-  academicYearId?: string | null
-  address?: string | null
-  avatarUrl?: string | null
-  birthDate?: Date | string | null
-  birthPlace?: string | null
-  classId?: string | null
-  employeeId?: string | null
-  endDate?: Date | string | null
-  enrollmentDate?: Date | string | null
-  gender?: string | null
-  graduationDate?: Date | string | null
-  branchId?: string | null
-  nik?: string | null
-  nisn?: string | null
-  parentPhone?: string | null
-  position?: string | null
-  relation?: string | null
-  roleId?: string | null
-  startDate?: Date | string | null
-  status?: string | null
-  studentIds?: Prisma.UserDataCreatestudentIdsInput | string[]
-  email?: string | null
-  name: string
-  isActive?: boolean
-  tahfidzGroupId?: string | null
-  createdAt?: Date | string | null
-  updatedAt?: Date | string | null
-}
-
-export type UserDataUpdateWithoutClientInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUpdateManyWithoutUserNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutUsersNestedInput
-  role?: Prisma.RoleUpdateOneWithoutUserDataNestedInput
-  user?: Prisma.UserUpdateOneWithoutUserDataNestedInput
-}
-
-export type UserDataUncheckedUpdateWithoutClientInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  Announcements?: Prisma.AnnouncementUncheckedUpdateManyWithoutUserNestedInput
-  notifications?: Prisma.NotificationUncheckedUpdateManyWithoutUserNestedInput
-}
-
-export type UserDataUncheckedUpdateManyWithoutClientInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  userId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  academicYearId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  address?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  avatarUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  birthDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  birthPlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  classId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  employeeId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  endDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  enrollmentDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  gender?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  graduationDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nik?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  nisn?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  parentPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  position?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  relation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  roleId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  startDate?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  status?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  studentIds?: Prisma.UserDataUpdatestudentIdsInput | string[]
-  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  tahfidzGroupId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-  updatedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
-}
-
-
-/**
- * Count Type UserDataCountOutputType
- */
-
-export type UserDataCountOutputType = {
-  Announcements: number
-  notifications: number
-}
-
-export type UserDataCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  Announcements?: boolean | UserDataCountOutputTypeCountAnnouncementsArgs
-  notifications?: boolean | UserDataCountOutputTypeCountNotificationsArgs
-}
-
-/**
- * UserDataCountOutputType without action
- */
-export type UserDataCountOutputTypeDefaultArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  /**
-   * Select specific fields to fetch from the UserDataCountOutputType
-   */
-  select?: Prisma.UserDataCountOutputTypeSelect<ExtArgs> | null
-}
-
-/**
- * UserDataCountOutputType without action
- */
-export type UserDataCountOutputTypeCountAnnouncementsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  where?: Prisma.AnnouncementWhereInput
-}
-
-/**
- * UserDataCountOutputType without action
- */
-export type UserDataCountOutputTypeCountNotificationsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  where?: Prisma.NotificationWhereInput
-}
 
 
 export type UserDataSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   userId?: boolean
-  academicYearId?: boolean
-  address?: boolean
-  avatarUrl?: boolean
-  birthDate?: boolean
-  birthPlace?: boolean
-  classId?: boolean
-  employeeId?: boolean
-  endDate?: boolean
-  enrollmentDate?: boolean
-  gender?: boolean
-  graduationDate?: boolean
-  branchId?: boolean
-  nik?: boolean
-  nisn?: boolean
-  parentPhone?: boolean
-  position?: boolean
-  relation?: boolean
-  roleId?: boolean
-  startDate?: boolean
-  status?: boolean
-  studentIds?: boolean
-  email?: boolean
-  name?: boolean
-  isActive?: boolean
   clientId?: boolean
-  tahfidzGroupId?: boolean
+  name?: boolean
+  email?: boolean
+  phone?: boolean
+  roleId?: boolean
+  isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
-  Announcements?: boolean | Prisma.UserData$AnnouncementsArgs<ExtArgs>
-  notifications?: boolean | Prisma.UserData$notificationsArgs<ExtArgs>
-  branch?: boolean | Prisma.UserData$branchArgs<ExtArgs>
-  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   user?: boolean | Prisma.UserData$userArgs<ExtArgs>
+  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   client?: boolean | Prisma.UserData$clientArgs<ExtArgs>
-  _count?: boolean | Prisma.UserDataCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["userData"]>
 
 export type UserDataSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   userId?: boolean
-  academicYearId?: boolean
-  address?: boolean
-  avatarUrl?: boolean
-  birthDate?: boolean
-  birthPlace?: boolean
-  classId?: boolean
-  employeeId?: boolean
-  endDate?: boolean
-  enrollmentDate?: boolean
-  gender?: boolean
-  graduationDate?: boolean
-  branchId?: boolean
-  nik?: boolean
-  nisn?: boolean
-  parentPhone?: boolean
-  position?: boolean
-  relation?: boolean
-  roleId?: boolean
-  startDate?: boolean
-  status?: boolean
-  studentIds?: boolean
-  email?: boolean
-  name?: boolean
-  isActive?: boolean
   clientId?: boolean
-  tahfidzGroupId?: boolean
+  name?: boolean
+  email?: boolean
+  phone?: boolean
+  roleId?: boolean
+  isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
-  branch?: boolean | Prisma.UserData$branchArgs<ExtArgs>
-  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   user?: boolean | Prisma.UserData$userArgs<ExtArgs>
+  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   client?: boolean | Prisma.UserData$clientArgs<ExtArgs>
 }, ExtArgs["result"]["userData"]>
 
 export type UserDataSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   userId?: boolean
-  academicYearId?: boolean
-  address?: boolean
-  avatarUrl?: boolean
-  birthDate?: boolean
-  birthPlace?: boolean
-  classId?: boolean
-  employeeId?: boolean
-  endDate?: boolean
-  enrollmentDate?: boolean
-  gender?: boolean
-  graduationDate?: boolean
-  branchId?: boolean
-  nik?: boolean
-  nisn?: boolean
-  parentPhone?: boolean
-  position?: boolean
-  relation?: boolean
-  roleId?: boolean
-  startDate?: boolean
-  status?: boolean
-  studentIds?: boolean
-  email?: boolean
-  name?: boolean
-  isActive?: boolean
   clientId?: boolean
-  tahfidzGroupId?: boolean
+  name?: boolean
+  email?: boolean
+  phone?: boolean
+  roleId?: boolean
+  isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
-  branch?: boolean | Prisma.UserData$branchArgs<ExtArgs>
-  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   user?: boolean | Prisma.UserData$userArgs<ExtArgs>
+  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   client?: boolean | Prisma.UserData$clientArgs<ExtArgs>
 }, ExtArgs["result"]["userData"]>
 
 export type UserDataSelectScalar = {
   id?: boolean
   userId?: boolean
-  academicYearId?: boolean
-  address?: boolean
-  avatarUrl?: boolean
-  birthDate?: boolean
-  birthPlace?: boolean
-  classId?: boolean
-  employeeId?: boolean
-  endDate?: boolean
-  enrollmentDate?: boolean
-  gender?: boolean
-  graduationDate?: boolean
-  branchId?: boolean
-  nik?: boolean
-  nisn?: boolean
-  parentPhone?: boolean
-  position?: boolean
-  relation?: boolean
-  roleId?: boolean
-  startDate?: boolean
-  status?: boolean
-  studentIds?: boolean
-  email?: boolean
-  name?: boolean
-  isActive?: boolean
   clientId?: boolean
-  tahfidzGroupId?: boolean
+  name?: boolean
+  email?: boolean
+  phone?: boolean
+  roleId?: boolean
+  isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type UserDataOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "userId" | "academicYearId" | "address" | "avatarUrl" | "birthDate" | "birthPlace" | "classId" | "employeeId" | "endDate" | "enrollmentDate" | "gender" | "graduationDate" | "branchId" | "nik" | "nisn" | "parentPhone" | "position" | "relation" | "roleId" | "startDate" | "status" | "studentIds" | "email" | "name" | "isActive" | "clientId" | "tahfidzGroupId" | "createdAt" | "updatedAt", ExtArgs["result"]["userData"]>
+export type UserDataOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "userId" | "clientId" | "name" | "email" | "phone" | "roleId" | "isActive" | "createdAt" | "updatedAt", ExtArgs["result"]["userData"]>
 export type UserDataInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  Announcements?: boolean | Prisma.UserData$AnnouncementsArgs<ExtArgs>
-  notifications?: boolean | Prisma.UserData$notificationsArgs<ExtArgs>
-  branch?: boolean | Prisma.UserData$branchArgs<ExtArgs>
-  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   user?: boolean | Prisma.UserData$userArgs<ExtArgs>
+  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   client?: boolean | Prisma.UserData$clientArgs<ExtArgs>
-  _count?: boolean | Prisma.UserDataCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type UserDataIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  branch?: boolean | Prisma.UserData$branchArgs<ExtArgs>
-  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   user?: boolean | Prisma.UserData$userArgs<ExtArgs>
+  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   client?: boolean | Prisma.UserData$clientArgs<ExtArgs>
 }
 export type UserDataIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  branch?: boolean | Prisma.UserData$branchArgs<ExtArgs>
-  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   user?: boolean | Prisma.UserData$userArgs<ExtArgs>
+  role?: boolean | Prisma.UserData$roleArgs<ExtArgs>
   client?: boolean | Prisma.UserData$clientArgs<ExtArgs>
 }
 
 export type $UserDataPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "UserData"
   objects: {
-    Announcements: Prisma.$AnnouncementPayload<ExtArgs>[]
-    notifications: Prisma.$NotificationPayload<ExtArgs>[]
-    branch: Prisma.$BranchPayload<ExtArgs> | null
-    role: Prisma.$RolePayload<ExtArgs> | null
     user: Prisma.$UserPayload<ExtArgs> | null
+    role: Prisma.$RolePayload<ExtArgs> | null
     client: Prisma.$ClientPayload<ExtArgs> | null
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
     userId: string | null
-    academicYearId: string | null
-    address: string | null
-    avatarUrl: string | null
-    birthDate: Date | null
-    birthPlace: string | null
-    classId: string | null
-    employeeId: string | null
-    endDate: Date | null
-    enrollmentDate: Date | null
-    gender: string | null
-    graduationDate: Date | null
-    branchId: string | null
-    nik: string | null
-    nisn: string | null
-    parentPhone: string | null
-    position: string | null
-    relation: string | null
-    roleId: string | null
-    startDate: Date | null
-    status: string | null
-    studentIds: string[]
-    email: string | null
-    name: string
-    isActive: boolean
     clientId: string | null
-    tahfidzGroupId: string | null
-    createdAt: Date | null
-    updatedAt: Date | null
+    name: string
+    email: string | null
+    phone: string | null
+    roleId: string | null
+    isActive: boolean
+    createdAt: Date
+    updatedAt: Date
   }, ExtArgs["result"]["userData"]>
   composites: {}
 }
@@ -2911,11 +1320,8 @@ readonly fields: UserDataFieldRefs;
  */
 export interface Prisma__UserDataClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
-  Announcements<T extends Prisma.UserData$AnnouncementsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserData$AnnouncementsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$AnnouncementPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
-  notifications<T extends Prisma.UserData$notificationsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserData$notificationsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$NotificationPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
-  branch<T extends Prisma.UserData$branchArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserData$branchArgs<ExtArgs>>): Prisma.Prisma__BranchClient<runtime.Types.Result.GetResult<Prisma.$BranchPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
-  role<T extends Prisma.UserData$roleArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserData$roleArgs<ExtArgs>>): Prisma.Prisma__RoleClient<runtime.Types.Result.GetResult<Prisma.$RolePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   user<T extends Prisma.UserData$userArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserData$userArgs<ExtArgs>>): Prisma.Prisma__UserClient<runtime.Types.Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  role<T extends Prisma.UserData$roleArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserData$roleArgs<ExtArgs>>): Prisma.Prisma__RoleClient<runtime.Types.Result.GetResult<Prisma.$RolePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   client<T extends Prisma.UserData$clientArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserData$clientArgs<ExtArgs>>): Prisma.Prisma__ClientClient<runtime.Types.Result.GetResult<Prisma.$ClientPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
@@ -2948,32 +1354,12 @@ export interface Prisma__UserDataClient<T, Null = never, ExtArgs extends runtime
 export interface UserDataFieldRefs {
   readonly id: Prisma.FieldRef<"UserData", 'String'>
   readonly userId: Prisma.FieldRef<"UserData", 'String'>
-  readonly academicYearId: Prisma.FieldRef<"UserData", 'String'>
-  readonly address: Prisma.FieldRef<"UserData", 'String'>
-  readonly avatarUrl: Prisma.FieldRef<"UserData", 'String'>
-  readonly birthDate: Prisma.FieldRef<"UserData", 'DateTime'>
-  readonly birthPlace: Prisma.FieldRef<"UserData", 'String'>
-  readonly classId: Prisma.FieldRef<"UserData", 'String'>
-  readonly employeeId: Prisma.FieldRef<"UserData", 'String'>
-  readonly endDate: Prisma.FieldRef<"UserData", 'DateTime'>
-  readonly enrollmentDate: Prisma.FieldRef<"UserData", 'DateTime'>
-  readonly gender: Prisma.FieldRef<"UserData", 'String'>
-  readonly graduationDate: Prisma.FieldRef<"UserData", 'DateTime'>
-  readonly branchId: Prisma.FieldRef<"UserData", 'String'>
-  readonly nik: Prisma.FieldRef<"UserData", 'String'>
-  readonly nisn: Prisma.FieldRef<"UserData", 'String'>
-  readonly parentPhone: Prisma.FieldRef<"UserData", 'String'>
-  readonly position: Prisma.FieldRef<"UserData", 'String'>
-  readonly relation: Prisma.FieldRef<"UserData", 'String'>
-  readonly roleId: Prisma.FieldRef<"UserData", 'String'>
-  readonly startDate: Prisma.FieldRef<"UserData", 'DateTime'>
-  readonly status: Prisma.FieldRef<"UserData", 'String'>
-  readonly studentIds: Prisma.FieldRef<"UserData", 'String[]'>
-  readonly email: Prisma.FieldRef<"UserData", 'String'>
-  readonly name: Prisma.FieldRef<"UserData", 'String'>
-  readonly isActive: Prisma.FieldRef<"UserData", 'Boolean'>
   readonly clientId: Prisma.FieldRef<"UserData", 'String'>
-  readonly tahfidzGroupId: Prisma.FieldRef<"UserData", 'String'>
+  readonly name: Prisma.FieldRef<"UserData", 'String'>
+  readonly email: Prisma.FieldRef<"UserData", 'String'>
+  readonly phone: Prisma.FieldRef<"UserData", 'String'>
+  readonly roleId: Prisma.FieldRef<"UserData", 'String'>
+  readonly isActive: Prisma.FieldRef<"UserData", 'Boolean'>
   readonly createdAt: Prisma.FieldRef<"UserData", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"UserData", 'DateTime'>
 }
@@ -3377,70 +1763,22 @@ export type UserDataDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.Inte
 }
 
 /**
- * UserData.Announcements
+ * UserData.user
  */
-export type UserData$AnnouncementsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+export type UserData$userArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   /**
-   * Select specific fields to fetch from the Announcement
+   * Select specific fields to fetch from the User
    */
-  select?: Prisma.AnnouncementSelect<ExtArgs> | null
+  select?: Prisma.UserSelect<ExtArgs> | null
   /**
-   * Omit specific fields from the Announcement
+   * Omit specific fields from the User
    */
-  omit?: Prisma.AnnouncementOmit<ExtArgs> | null
+  omit?: Prisma.UserOmit<ExtArgs> | null
   /**
    * Choose, which related nodes to fetch as well
    */
-  include?: Prisma.AnnouncementInclude<ExtArgs> | null
-  where?: Prisma.AnnouncementWhereInput
-  orderBy?: Prisma.AnnouncementOrderByWithRelationInput | Prisma.AnnouncementOrderByWithRelationInput[]
-  cursor?: Prisma.AnnouncementWhereUniqueInput
-  take?: number
-  skip?: number
-  distinct?: Prisma.AnnouncementScalarFieldEnum | Prisma.AnnouncementScalarFieldEnum[]
-}
-
-/**
- * UserData.notifications
- */
-export type UserData$notificationsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  /**
-   * Select specific fields to fetch from the Notification
-   */
-  select?: Prisma.NotificationSelect<ExtArgs> | null
-  /**
-   * Omit specific fields from the Notification
-   */
-  omit?: Prisma.NotificationOmit<ExtArgs> | null
-  /**
-   * Choose, which related nodes to fetch as well
-   */
-  include?: Prisma.NotificationInclude<ExtArgs> | null
-  where?: Prisma.NotificationWhereInput
-  orderBy?: Prisma.NotificationOrderByWithRelationInput | Prisma.NotificationOrderByWithRelationInput[]
-  cursor?: Prisma.NotificationWhereUniqueInput
-  take?: number
-  skip?: number
-  distinct?: Prisma.NotificationScalarFieldEnum | Prisma.NotificationScalarFieldEnum[]
-}
-
-/**
- * UserData.branch
- */
-export type UserData$branchArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  /**
-   * Select specific fields to fetch from the Branch
-   */
-  select?: Prisma.BranchSelect<ExtArgs> | null
-  /**
-   * Omit specific fields from the Branch
-   */
-  omit?: Prisma.BranchOmit<ExtArgs> | null
-  /**
-   * Choose, which related nodes to fetch as well
-   */
-  include?: Prisma.BranchInclude<ExtArgs> | null
-  where?: Prisma.BranchWhereInput
+  include?: Prisma.UserInclude<ExtArgs> | null
+  where?: Prisma.UserWhereInput
 }
 
 /**
@@ -3460,25 +1798,6 @@ export type UserData$roleArgs<ExtArgs extends runtime.Types.Extensions.InternalA
    */
   include?: Prisma.RoleInclude<ExtArgs> | null
   where?: Prisma.RoleWhereInput
-}
-
-/**
- * UserData.user
- */
-export type UserData$userArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  /**
-   * Select specific fields to fetch from the User
-   */
-  select?: Prisma.UserSelect<ExtArgs> | null
-  /**
-   * Omit specific fields from the User
-   */
-  omit?: Prisma.UserOmit<ExtArgs> | null
-  /**
-   * Choose, which related nodes to fetch as well
-   */
-  include?: Prisma.UserInclude<ExtArgs> | null
-  where?: Prisma.UserWhereInput
 }
 
 /**

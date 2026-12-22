@@ -27,25 +27,45 @@ export type AggregateOrder = {
 }
 
 export type OrderAvgAggregateOutputType = {
+  subtotal: number | null
+  discount: number | null
+  tax: number | null
   total: number | null
+  paidAmount: number | null
+  changeAmount: number | null
 }
 
 export type OrderSumAggregateOutputType = {
+  subtotal: number | null
+  discount: number | null
+  tax: number | null
   total: number | null
+  paidAmount: number | null
+  changeAmount: number | null
 }
 
 export type OrderMinAggregateOutputType = {
   id: string | null
   clientId: string | null
-  tableId: string | null
-  branchId: string | null
+  invoiceNumber: string | null
+  customerId: string | null
   customerName: string | null
+  customerPhone: string | null
+  customerAddress: string | null
   note: string | null
   status: string | null
-  orderType: string | null
+  paymentStatus: string | null
   paymentMethod: string | null
+  subtotal: number | null
+  discount: number | null
+  tax: number | null
   total: number | null
-  qrisTransactionId: string | null
+  paidAmount: number | null
+  changeAmount: number | null
+  createdBy: string | null
+  createdByName: string | null
+  cancelledAt: Date | null
+  cancelledBy: string | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -53,15 +73,25 @@ export type OrderMinAggregateOutputType = {
 export type OrderMaxAggregateOutputType = {
   id: string | null
   clientId: string | null
-  tableId: string | null
-  branchId: string | null
+  invoiceNumber: string | null
+  customerId: string | null
   customerName: string | null
+  customerPhone: string | null
+  customerAddress: string | null
   note: string | null
   status: string | null
-  orderType: string | null
+  paymentStatus: string | null
   paymentMethod: string | null
+  subtotal: number | null
+  discount: number | null
+  tax: number | null
   total: number | null
-  qrisTransactionId: string | null
+  paidAmount: number | null
+  changeAmount: number | null
+  createdBy: string | null
+  createdByName: string | null
+  cancelledAt: Date | null
+  cancelledBy: string | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -69,15 +99,25 @@ export type OrderMaxAggregateOutputType = {
 export type OrderCountAggregateOutputType = {
   id: number
   clientId: number
-  tableId: number
-  branchId: number
+  invoiceNumber: number
+  customerId: number
   customerName: number
+  customerPhone: number
+  customerAddress: number
   note: number
   status: number
-  orderType: number
+  paymentStatus: number
   paymentMethod: number
+  subtotal: number
+  discount: number
+  tax: number
   total: number
-  qrisTransactionId: number
+  paidAmount: number
+  changeAmount: number
+  createdBy: number
+  createdByName: number
+  cancelledAt: number
+  cancelledBy: number
   createdAt: number
   updatedAt: number
   _all: number
@@ -85,25 +125,45 @@ export type OrderCountAggregateOutputType = {
 
 
 export type OrderAvgAggregateInputType = {
+  subtotal?: true
+  discount?: true
+  tax?: true
   total?: true
+  paidAmount?: true
+  changeAmount?: true
 }
 
 export type OrderSumAggregateInputType = {
+  subtotal?: true
+  discount?: true
+  tax?: true
   total?: true
+  paidAmount?: true
+  changeAmount?: true
 }
 
 export type OrderMinAggregateInputType = {
   id?: true
   clientId?: true
-  tableId?: true
-  branchId?: true
+  invoiceNumber?: true
+  customerId?: true
   customerName?: true
+  customerPhone?: true
+  customerAddress?: true
   note?: true
   status?: true
-  orderType?: true
+  paymentStatus?: true
   paymentMethod?: true
+  subtotal?: true
+  discount?: true
+  tax?: true
   total?: true
-  qrisTransactionId?: true
+  paidAmount?: true
+  changeAmount?: true
+  createdBy?: true
+  createdByName?: true
+  cancelledAt?: true
+  cancelledBy?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -111,15 +171,25 @@ export type OrderMinAggregateInputType = {
 export type OrderMaxAggregateInputType = {
   id?: true
   clientId?: true
-  tableId?: true
-  branchId?: true
+  invoiceNumber?: true
+  customerId?: true
   customerName?: true
+  customerPhone?: true
+  customerAddress?: true
   note?: true
   status?: true
-  orderType?: true
+  paymentStatus?: true
   paymentMethod?: true
+  subtotal?: true
+  discount?: true
+  tax?: true
   total?: true
-  qrisTransactionId?: true
+  paidAmount?: true
+  changeAmount?: true
+  createdBy?: true
+  createdByName?: true
+  cancelledAt?: true
+  cancelledBy?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -127,15 +197,25 @@ export type OrderMaxAggregateInputType = {
 export type OrderCountAggregateInputType = {
   id?: true
   clientId?: true
-  tableId?: true
-  branchId?: true
+  invoiceNumber?: true
+  customerId?: true
   customerName?: true
+  customerPhone?: true
+  customerAddress?: true
   note?: true
   status?: true
-  orderType?: true
+  paymentStatus?: true
   paymentMethod?: true
+  subtotal?: true
+  discount?: true
+  tax?: true
   total?: true
-  qrisTransactionId?: true
+  paidAmount?: true
+  changeAmount?: true
+  createdBy?: true
+  createdByName?: true
+  cancelledAt?: true
+  cancelledBy?: true
   createdAt?: true
   updatedAt?: true
   _all?: true
@@ -230,15 +310,25 @@ export type OrderGroupByArgs<ExtArgs extends runtime.Types.Extensions.InternalAr
 export type OrderGroupByOutputType = {
   id: string
   clientId: string
-  tableId: string | null
-  branchId: string | null
+  invoiceNumber: string
+  customerId: string | null
   customerName: string | null
+  customerPhone: string | null
+  customerAddress: string | null
   note: string | null
   status: string
-  orderType: string
+  paymentStatus: string
   paymentMethod: string
+  subtotal: number
+  discount: number
+  tax: number
   total: number
-  qrisTransactionId: string | null
+  paidAmount: number
+  changeAmount: number
+  createdBy: string | null
+  createdByName: string | null
+  cancelledAt: Date | null
+  cancelledBy: string | null
   createdAt: Date
   updatedAt: Date
   _count: OrderCountAggregateOutputType | null
@@ -269,81 +359,116 @@ export type OrderWhereInput = {
   NOT?: Prisma.OrderWhereInput | Prisma.OrderWhereInput[]
   id?: Prisma.StringFilter<"Order"> | string
   clientId?: Prisma.StringFilter<"Order"> | string
-  tableId?: Prisma.StringNullableFilter<"Order"> | string | null
-  branchId?: Prisma.StringNullableFilter<"Order"> | string | null
+  invoiceNumber?: Prisma.StringFilter<"Order"> | string
+  customerId?: Prisma.StringNullableFilter<"Order"> | string | null
   customerName?: Prisma.StringNullableFilter<"Order"> | string | null
+  customerPhone?: Prisma.StringNullableFilter<"Order"> | string | null
+  customerAddress?: Prisma.StringNullableFilter<"Order"> | string | null
   note?: Prisma.StringNullableFilter<"Order"> | string | null
   status?: Prisma.StringFilter<"Order"> | string
-  orderType?: Prisma.StringFilter<"Order"> | string
+  paymentStatus?: Prisma.StringFilter<"Order"> | string
   paymentMethod?: Prisma.StringFilter<"Order"> | string
+  subtotal?: Prisma.IntFilter<"Order"> | number
+  discount?: Prisma.IntFilter<"Order"> | number
+  tax?: Prisma.IntFilter<"Order"> | number
   total?: Prisma.IntFilter<"Order"> | number
-  qrisTransactionId?: Prisma.StringNullableFilter<"Order"> | string | null
+  paidAmount?: Prisma.IntFilter<"Order"> | number
+  changeAmount?: Prisma.IntFilter<"Order"> | number
+  createdBy?: Prisma.StringNullableFilter<"Order"> | string | null
+  createdByName?: Prisma.StringNullableFilter<"Order"> | string | null
+  cancelledAt?: Prisma.DateTimeNullableFilter<"Order"> | Date | string | null
+  cancelledBy?: Prisma.StringNullableFilter<"Order"> | string | null
   createdAt?: Prisma.DateTimeFilter<"Order"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Order"> | Date | string
   client?: Prisma.XOR<Prisma.ClientScalarRelationFilter, Prisma.ClientWhereInput>
-  table?: Prisma.XOR<Prisma.DiningTableNullableScalarRelationFilter, Prisma.DiningTableWhereInput> | null
-  branch?: Prisma.XOR<Prisma.BranchNullableScalarRelationFilter, Prisma.BranchWhereInput> | null
+  customer?: Prisma.XOR<Prisma.CustomerNullableScalarRelationFilter, Prisma.CustomerWhereInput> | null
   items?: Prisma.OrderItemListRelationFilter
-  qrisTransaction?: Prisma.XOR<Prisma.QrisTransactionNullableScalarRelationFilter, Prisma.QrisTransactionWhereInput> | null
 }
 
 export type OrderOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
-  tableId?: Prisma.SortOrderInput | Prisma.SortOrder
-  branchId?: Prisma.SortOrderInput | Prisma.SortOrder
+  invoiceNumber?: Prisma.SortOrder
+  customerId?: Prisma.SortOrderInput | Prisma.SortOrder
   customerName?: Prisma.SortOrderInput | Prisma.SortOrder
+  customerPhone?: Prisma.SortOrderInput | Prisma.SortOrder
+  customerAddress?: Prisma.SortOrderInput | Prisma.SortOrder
   note?: Prisma.SortOrderInput | Prisma.SortOrder
   status?: Prisma.SortOrder
-  orderType?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
   paymentMethod?: Prisma.SortOrder
+  subtotal?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  tax?: Prisma.SortOrder
   total?: Prisma.SortOrder
-  qrisTransactionId?: Prisma.SortOrderInput | Prisma.SortOrder
+  paidAmount?: Prisma.SortOrder
+  changeAmount?: Prisma.SortOrder
+  createdBy?: Prisma.SortOrderInput | Prisma.SortOrder
+  createdByName?: Prisma.SortOrderInput | Prisma.SortOrder
+  cancelledAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  cancelledBy?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
   client?: Prisma.ClientOrderByWithRelationInput
-  table?: Prisma.DiningTableOrderByWithRelationInput
-  branch?: Prisma.BranchOrderByWithRelationInput
+  customer?: Prisma.CustomerOrderByWithRelationInput
   items?: Prisma.OrderItemOrderByRelationAggregateInput
-  qrisTransaction?: Prisma.QrisTransactionOrderByWithRelationInput
 }
 
 export type OrderWhereUniqueInput = Prisma.AtLeast<{
   id?: string
-  qrisTransactionId?: string
+  clientId_invoiceNumber?: Prisma.OrderClientIdInvoiceNumberCompoundUniqueInput
   AND?: Prisma.OrderWhereInput | Prisma.OrderWhereInput[]
   OR?: Prisma.OrderWhereInput[]
   NOT?: Prisma.OrderWhereInput | Prisma.OrderWhereInput[]
   clientId?: Prisma.StringFilter<"Order"> | string
-  tableId?: Prisma.StringNullableFilter<"Order"> | string | null
-  branchId?: Prisma.StringNullableFilter<"Order"> | string | null
+  invoiceNumber?: Prisma.StringFilter<"Order"> | string
+  customerId?: Prisma.StringNullableFilter<"Order"> | string | null
   customerName?: Prisma.StringNullableFilter<"Order"> | string | null
+  customerPhone?: Prisma.StringNullableFilter<"Order"> | string | null
+  customerAddress?: Prisma.StringNullableFilter<"Order"> | string | null
   note?: Prisma.StringNullableFilter<"Order"> | string | null
   status?: Prisma.StringFilter<"Order"> | string
-  orderType?: Prisma.StringFilter<"Order"> | string
+  paymentStatus?: Prisma.StringFilter<"Order"> | string
   paymentMethod?: Prisma.StringFilter<"Order"> | string
+  subtotal?: Prisma.IntFilter<"Order"> | number
+  discount?: Prisma.IntFilter<"Order"> | number
+  tax?: Prisma.IntFilter<"Order"> | number
   total?: Prisma.IntFilter<"Order"> | number
+  paidAmount?: Prisma.IntFilter<"Order"> | number
+  changeAmount?: Prisma.IntFilter<"Order"> | number
+  createdBy?: Prisma.StringNullableFilter<"Order"> | string | null
+  createdByName?: Prisma.StringNullableFilter<"Order"> | string | null
+  cancelledAt?: Prisma.DateTimeNullableFilter<"Order"> | Date | string | null
+  cancelledBy?: Prisma.StringNullableFilter<"Order"> | string | null
   createdAt?: Prisma.DateTimeFilter<"Order"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Order"> | Date | string
   client?: Prisma.XOR<Prisma.ClientScalarRelationFilter, Prisma.ClientWhereInput>
-  table?: Prisma.XOR<Prisma.DiningTableNullableScalarRelationFilter, Prisma.DiningTableWhereInput> | null
-  branch?: Prisma.XOR<Prisma.BranchNullableScalarRelationFilter, Prisma.BranchWhereInput> | null
+  customer?: Prisma.XOR<Prisma.CustomerNullableScalarRelationFilter, Prisma.CustomerWhereInput> | null
   items?: Prisma.OrderItemListRelationFilter
-  qrisTransaction?: Prisma.XOR<Prisma.QrisTransactionNullableScalarRelationFilter, Prisma.QrisTransactionWhereInput> | null
-}, "id" | "qrisTransactionId">
+}, "id" | "clientId_invoiceNumber">
 
 export type OrderOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
-  tableId?: Prisma.SortOrderInput | Prisma.SortOrder
-  branchId?: Prisma.SortOrderInput | Prisma.SortOrder
+  invoiceNumber?: Prisma.SortOrder
+  customerId?: Prisma.SortOrderInput | Prisma.SortOrder
   customerName?: Prisma.SortOrderInput | Prisma.SortOrder
+  customerPhone?: Prisma.SortOrderInput | Prisma.SortOrder
+  customerAddress?: Prisma.SortOrderInput | Prisma.SortOrder
   note?: Prisma.SortOrderInput | Prisma.SortOrder
   status?: Prisma.SortOrder
-  orderType?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
   paymentMethod?: Prisma.SortOrder
+  subtotal?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  tax?: Prisma.SortOrder
   total?: Prisma.SortOrder
-  qrisTransactionId?: Prisma.SortOrderInput | Prisma.SortOrder
+  paidAmount?: Prisma.SortOrder
+  changeAmount?: Prisma.SortOrder
+  createdBy?: Prisma.SortOrderInput | Prisma.SortOrder
+  createdByName?: Prisma.SortOrderInput | Prisma.SortOrder
+  cancelledAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  cancelledBy?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
   _count?: Prisma.OrderCountOrderByAggregateInput
@@ -359,48 +484,78 @@ export type OrderScalarWhereWithAggregatesInput = {
   NOT?: Prisma.OrderScalarWhereWithAggregatesInput | Prisma.OrderScalarWhereWithAggregatesInput[]
   id?: Prisma.StringWithAggregatesFilter<"Order"> | string
   clientId?: Prisma.StringWithAggregatesFilter<"Order"> | string
-  tableId?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
-  branchId?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
+  invoiceNumber?: Prisma.StringWithAggregatesFilter<"Order"> | string
+  customerId?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
   customerName?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
+  customerPhone?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
+  customerAddress?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
   note?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
   status?: Prisma.StringWithAggregatesFilter<"Order"> | string
-  orderType?: Prisma.StringWithAggregatesFilter<"Order"> | string
+  paymentStatus?: Prisma.StringWithAggregatesFilter<"Order"> | string
   paymentMethod?: Prisma.StringWithAggregatesFilter<"Order"> | string
+  subtotal?: Prisma.IntWithAggregatesFilter<"Order"> | number
+  discount?: Prisma.IntWithAggregatesFilter<"Order"> | number
+  tax?: Prisma.IntWithAggregatesFilter<"Order"> | number
   total?: Prisma.IntWithAggregatesFilter<"Order"> | number
-  qrisTransactionId?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
+  paidAmount?: Prisma.IntWithAggregatesFilter<"Order"> | number
+  changeAmount?: Prisma.IntWithAggregatesFilter<"Order"> | number
+  createdBy?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
+  createdByName?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
+  cancelledAt?: Prisma.DateTimeNullableWithAggregatesFilter<"Order"> | Date | string | null
+  cancelledBy?: Prisma.StringNullableWithAggregatesFilter<"Order"> | string | null
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Order"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Order"> | Date | string
 }
 
 export type OrderCreateInput = {
   id?: string
+  invoiceNumber: string
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   client: Prisma.ClientCreateNestedOneWithoutOrdersInput
-  table?: Prisma.DiningTableCreateNestedOneWithoutOrdersInput
-  branch?: Prisma.BranchCreateNestedOneWithoutOrdersInput
+  customer?: Prisma.CustomerCreateNestedOneWithoutOrdersInput
   items?: Prisma.OrderItemCreateNestedManyWithoutOrderInput
-  qrisTransaction?: Prisma.QrisTransactionCreateNestedOneWithoutOrderInput
 }
 
 export type OrderUncheckedCreateInput = {
   id?: string
   clientId: string
-  tableId?: string | null
-  branchId?: string | null
+  invoiceNumber: string
+  customerId?: string | null
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   items?: Prisma.OrderItemUncheckedCreateNestedManyWithoutOrderInput
@@ -408,33 +563,53 @@ export type OrderUncheckedCreateInput = {
 
 export type OrderUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   client?: Prisma.ClientUpdateOneRequiredWithoutOrdersNestedInput
-  table?: Prisma.DiningTableUpdateOneWithoutOrdersNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutOrdersNestedInput
+  customer?: Prisma.CustomerUpdateOneWithoutOrdersNestedInput
   items?: Prisma.OrderItemUpdateManyWithoutOrderNestedInput
-  qrisTransaction?: Prisma.QrisTransactionUpdateOneWithoutOrderNestedInput
 }
 
 export type OrderUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
+  customerId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   items?: Prisma.OrderItemUncheckedUpdateManyWithoutOrderNestedInput
@@ -443,27 +618,49 @@ export type OrderUncheckedUpdateInput = {
 export type OrderCreateManyInput = {
   id?: string
   clientId: string
-  tableId?: string | null
-  branchId?: string | null
+  invoiceNumber: string
+  customerId?: string | null
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
 }
 
 export type OrderUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -471,15 +668,25 @@ export type OrderUpdateManyMutationInput = {
 export type OrderUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
+  customerId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -494,43 +701,68 @@ export type OrderOrderByRelationAggregateInput = {
   _count?: Prisma.SortOrder
 }
 
-export type OrderNullableScalarRelationFilter = {
-  is?: Prisma.OrderWhereInput | null
-  isNot?: Prisma.OrderWhereInput | null
+export type OrderClientIdInvoiceNumberCompoundUniqueInput = {
+  clientId: string
+  invoiceNumber: string
 }
 
 export type OrderCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
-  tableId?: Prisma.SortOrder
-  branchId?: Prisma.SortOrder
+  invoiceNumber?: Prisma.SortOrder
+  customerId?: Prisma.SortOrder
   customerName?: Prisma.SortOrder
+  customerPhone?: Prisma.SortOrder
+  customerAddress?: Prisma.SortOrder
   note?: Prisma.SortOrder
   status?: Prisma.SortOrder
-  orderType?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
   paymentMethod?: Prisma.SortOrder
+  subtotal?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  tax?: Prisma.SortOrder
   total?: Prisma.SortOrder
-  qrisTransactionId?: Prisma.SortOrder
+  paidAmount?: Prisma.SortOrder
+  changeAmount?: Prisma.SortOrder
+  createdBy?: Prisma.SortOrder
+  createdByName?: Prisma.SortOrder
+  cancelledAt?: Prisma.SortOrder
+  cancelledBy?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
 
 export type OrderAvgOrderByAggregateInput = {
+  subtotal?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  tax?: Prisma.SortOrder
   total?: Prisma.SortOrder
+  paidAmount?: Prisma.SortOrder
+  changeAmount?: Prisma.SortOrder
 }
 
 export type OrderMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
-  tableId?: Prisma.SortOrder
-  branchId?: Prisma.SortOrder
+  invoiceNumber?: Prisma.SortOrder
+  customerId?: Prisma.SortOrder
   customerName?: Prisma.SortOrder
+  customerPhone?: Prisma.SortOrder
+  customerAddress?: Prisma.SortOrder
   note?: Prisma.SortOrder
   status?: Prisma.SortOrder
-  orderType?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
   paymentMethod?: Prisma.SortOrder
+  subtotal?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  tax?: Prisma.SortOrder
   total?: Prisma.SortOrder
-  qrisTransactionId?: Prisma.SortOrder
+  paidAmount?: Prisma.SortOrder
+  changeAmount?: Prisma.SortOrder
+  createdBy?: Prisma.SortOrder
+  createdByName?: Prisma.SortOrder
+  cancelledAt?: Prisma.SortOrder
+  cancelledBy?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -538,68 +770,41 @@ export type OrderMaxOrderByAggregateInput = {
 export type OrderMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
-  tableId?: Prisma.SortOrder
-  branchId?: Prisma.SortOrder
+  invoiceNumber?: Prisma.SortOrder
+  customerId?: Prisma.SortOrder
   customerName?: Prisma.SortOrder
+  customerPhone?: Prisma.SortOrder
+  customerAddress?: Prisma.SortOrder
   note?: Prisma.SortOrder
   status?: Prisma.SortOrder
-  orderType?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
   paymentMethod?: Prisma.SortOrder
+  subtotal?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  tax?: Prisma.SortOrder
   total?: Prisma.SortOrder
-  qrisTransactionId?: Prisma.SortOrder
+  paidAmount?: Prisma.SortOrder
+  changeAmount?: Prisma.SortOrder
+  createdBy?: Prisma.SortOrder
+  createdByName?: Prisma.SortOrder
+  cancelledAt?: Prisma.SortOrder
+  cancelledBy?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
 
 export type OrderSumOrderByAggregateInput = {
+  subtotal?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  tax?: Prisma.SortOrder
   total?: Prisma.SortOrder
+  paidAmount?: Prisma.SortOrder
+  changeAmount?: Prisma.SortOrder
 }
 
 export type OrderScalarRelationFilter = {
   is?: Prisma.OrderWhereInput
   isNot?: Prisma.OrderWhereInput
-}
-
-export type OrderCreateNestedManyWithoutBranchInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutBranchInput, Prisma.OrderUncheckedCreateWithoutBranchInput> | Prisma.OrderCreateWithoutBranchInput[] | Prisma.OrderUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutBranchInput | Prisma.OrderCreateOrConnectWithoutBranchInput[]
-  createMany?: Prisma.OrderCreateManyBranchInputEnvelope
-  connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-}
-
-export type OrderUncheckedCreateNestedManyWithoutBranchInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutBranchInput, Prisma.OrderUncheckedCreateWithoutBranchInput> | Prisma.OrderCreateWithoutBranchInput[] | Prisma.OrderUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutBranchInput | Prisma.OrderCreateOrConnectWithoutBranchInput[]
-  createMany?: Prisma.OrderCreateManyBranchInputEnvelope
-  connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-}
-
-export type OrderUpdateManyWithoutBranchNestedInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutBranchInput, Prisma.OrderUncheckedCreateWithoutBranchInput> | Prisma.OrderCreateWithoutBranchInput[] | Prisma.OrderUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutBranchInput | Prisma.OrderCreateOrConnectWithoutBranchInput[]
-  upsert?: Prisma.OrderUpsertWithWhereUniqueWithoutBranchInput | Prisma.OrderUpsertWithWhereUniqueWithoutBranchInput[]
-  createMany?: Prisma.OrderCreateManyBranchInputEnvelope
-  set?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  disconnect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  delete?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  update?: Prisma.OrderUpdateWithWhereUniqueWithoutBranchInput | Prisma.OrderUpdateWithWhereUniqueWithoutBranchInput[]
-  updateMany?: Prisma.OrderUpdateManyWithWhereWithoutBranchInput | Prisma.OrderUpdateManyWithWhereWithoutBranchInput[]
-  deleteMany?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
-}
-
-export type OrderUncheckedUpdateManyWithoutBranchNestedInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutBranchInput, Prisma.OrderUncheckedCreateWithoutBranchInput> | Prisma.OrderCreateWithoutBranchInput[] | Prisma.OrderUncheckedCreateWithoutBranchInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutBranchInput | Prisma.OrderCreateOrConnectWithoutBranchInput[]
-  upsert?: Prisma.OrderUpsertWithWhereUniqueWithoutBranchInput | Prisma.OrderUpsertWithWhereUniqueWithoutBranchInput[]
-  createMany?: Prisma.OrderCreateManyBranchInputEnvelope
-  set?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  disconnect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  delete?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  update?: Prisma.OrderUpdateWithWhereUniqueWithoutBranchInput | Prisma.OrderUpdateWithWhereUniqueWithoutBranchInput[]
-  updateMany?: Prisma.OrderUpdateManyWithWhereWithoutBranchInput | Prisma.OrderUpdateManyWithWhereWithoutBranchInput[]
-  deleteMany?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
 }
 
 export type OrderCreateNestedManyWithoutClientInput = {
@@ -644,77 +849,45 @@ export type OrderUncheckedUpdateManyWithoutClientNestedInput = {
   deleteMany?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
 }
 
-export type OrderCreateNestedOneWithoutQrisTransactionInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutQrisTransactionInput, Prisma.OrderUncheckedCreateWithoutQrisTransactionInput>
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutQrisTransactionInput
-  connect?: Prisma.OrderWhereUniqueInput
-}
-
-export type OrderUncheckedCreateNestedOneWithoutQrisTransactionInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutQrisTransactionInput, Prisma.OrderUncheckedCreateWithoutQrisTransactionInput>
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutQrisTransactionInput
-  connect?: Prisma.OrderWhereUniqueInput
-}
-
-export type OrderUpdateOneWithoutQrisTransactionNestedInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutQrisTransactionInput, Prisma.OrderUncheckedCreateWithoutQrisTransactionInput>
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutQrisTransactionInput
-  upsert?: Prisma.OrderUpsertWithoutQrisTransactionInput
-  disconnect?: Prisma.OrderWhereInput | boolean
-  delete?: Prisma.OrderWhereInput | boolean
-  connect?: Prisma.OrderWhereUniqueInput
-  update?: Prisma.XOR<Prisma.XOR<Prisma.OrderUpdateToOneWithWhereWithoutQrisTransactionInput, Prisma.OrderUpdateWithoutQrisTransactionInput>, Prisma.OrderUncheckedUpdateWithoutQrisTransactionInput>
-}
-
-export type OrderUncheckedUpdateOneWithoutQrisTransactionNestedInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutQrisTransactionInput, Prisma.OrderUncheckedCreateWithoutQrisTransactionInput>
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutQrisTransactionInput
-  upsert?: Prisma.OrderUpsertWithoutQrisTransactionInput
-  disconnect?: Prisma.OrderWhereInput | boolean
-  delete?: Prisma.OrderWhereInput | boolean
-  connect?: Prisma.OrderWhereUniqueInput
-  update?: Prisma.XOR<Prisma.XOR<Prisma.OrderUpdateToOneWithWhereWithoutQrisTransactionInput, Prisma.OrderUpdateWithoutQrisTransactionInput>, Prisma.OrderUncheckedUpdateWithoutQrisTransactionInput>
-}
-
-export type OrderCreateNestedManyWithoutTableInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutTableInput, Prisma.OrderUncheckedCreateWithoutTableInput> | Prisma.OrderCreateWithoutTableInput[] | Prisma.OrderUncheckedCreateWithoutTableInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutTableInput | Prisma.OrderCreateOrConnectWithoutTableInput[]
-  createMany?: Prisma.OrderCreateManyTableInputEnvelope
+export type OrderCreateNestedManyWithoutCustomerInput = {
+  create?: Prisma.XOR<Prisma.OrderCreateWithoutCustomerInput, Prisma.OrderUncheckedCreateWithoutCustomerInput> | Prisma.OrderCreateWithoutCustomerInput[] | Prisma.OrderUncheckedCreateWithoutCustomerInput[]
+  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutCustomerInput | Prisma.OrderCreateOrConnectWithoutCustomerInput[]
+  createMany?: Prisma.OrderCreateManyCustomerInputEnvelope
   connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
 }
 
-export type OrderUncheckedCreateNestedManyWithoutTableInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutTableInput, Prisma.OrderUncheckedCreateWithoutTableInput> | Prisma.OrderCreateWithoutTableInput[] | Prisma.OrderUncheckedCreateWithoutTableInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutTableInput | Prisma.OrderCreateOrConnectWithoutTableInput[]
-  createMany?: Prisma.OrderCreateManyTableInputEnvelope
+export type OrderUncheckedCreateNestedManyWithoutCustomerInput = {
+  create?: Prisma.XOR<Prisma.OrderCreateWithoutCustomerInput, Prisma.OrderUncheckedCreateWithoutCustomerInput> | Prisma.OrderCreateWithoutCustomerInput[] | Prisma.OrderUncheckedCreateWithoutCustomerInput[]
+  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutCustomerInput | Prisma.OrderCreateOrConnectWithoutCustomerInput[]
+  createMany?: Prisma.OrderCreateManyCustomerInputEnvelope
   connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
 }
 
-export type OrderUpdateManyWithoutTableNestedInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutTableInput, Prisma.OrderUncheckedCreateWithoutTableInput> | Prisma.OrderCreateWithoutTableInput[] | Prisma.OrderUncheckedCreateWithoutTableInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutTableInput | Prisma.OrderCreateOrConnectWithoutTableInput[]
-  upsert?: Prisma.OrderUpsertWithWhereUniqueWithoutTableInput | Prisma.OrderUpsertWithWhereUniqueWithoutTableInput[]
-  createMany?: Prisma.OrderCreateManyTableInputEnvelope
+export type OrderUpdateManyWithoutCustomerNestedInput = {
+  create?: Prisma.XOR<Prisma.OrderCreateWithoutCustomerInput, Prisma.OrderUncheckedCreateWithoutCustomerInput> | Prisma.OrderCreateWithoutCustomerInput[] | Prisma.OrderUncheckedCreateWithoutCustomerInput[]
+  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutCustomerInput | Prisma.OrderCreateOrConnectWithoutCustomerInput[]
+  upsert?: Prisma.OrderUpsertWithWhereUniqueWithoutCustomerInput | Prisma.OrderUpsertWithWhereUniqueWithoutCustomerInput[]
+  createMany?: Prisma.OrderCreateManyCustomerInputEnvelope
   set?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
   disconnect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
   delete?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
   connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  update?: Prisma.OrderUpdateWithWhereUniqueWithoutTableInput | Prisma.OrderUpdateWithWhereUniqueWithoutTableInput[]
-  updateMany?: Prisma.OrderUpdateManyWithWhereWithoutTableInput | Prisma.OrderUpdateManyWithWhereWithoutTableInput[]
+  update?: Prisma.OrderUpdateWithWhereUniqueWithoutCustomerInput | Prisma.OrderUpdateWithWhereUniqueWithoutCustomerInput[]
+  updateMany?: Prisma.OrderUpdateManyWithWhereWithoutCustomerInput | Prisma.OrderUpdateManyWithWhereWithoutCustomerInput[]
   deleteMany?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
 }
 
-export type OrderUncheckedUpdateManyWithoutTableNestedInput = {
-  create?: Prisma.XOR<Prisma.OrderCreateWithoutTableInput, Prisma.OrderUncheckedCreateWithoutTableInput> | Prisma.OrderCreateWithoutTableInput[] | Prisma.OrderUncheckedCreateWithoutTableInput[]
-  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutTableInput | Prisma.OrderCreateOrConnectWithoutTableInput[]
-  upsert?: Prisma.OrderUpsertWithWhereUniqueWithoutTableInput | Prisma.OrderUpsertWithWhereUniqueWithoutTableInput[]
-  createMany?: Prisma.OrderCreateManyTableInputEnvelope
+export type OrderUncheckedUpdateManyWithoutCustomerNestedInput = {
+  create?: Prisma.XOR<Prisma.OrderCreateWithoutCustomerInput, Prisma.OrderUncheckedCreateWithoutCustomerInput> | Prisma.OrderCreateWithoutCustomerInput[] | Prisma.OrderUncheckedCreateWithoutCustomerInput[]
+  connectOrCreate?: Prisma.OrderCreateOrConnectWithoutCustomerInput | Prisma.OrderCreateOrConnectWithoutCustomerInput[]
+  upsert?: Prisma.OrderUpsertWithWhereUniqueWithoutCustomerInput | Prisma.OrderUpsertWithWhereUniqueWithoutCustomerInput[]
+  createMany?: Prisma.OrderCreateManyCustomerInputEnvelope
   set?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
   disconnect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
   delete?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
   connect?: Prisma.OrderWhereUniqueInput | Prisma.OrderWhereUniqueInput[]
-  update?: Prisma.OrderUpdateWithWhereUniqueWithoutTableInput | Prisma.OrderUpdateWithWhereUniqueWithoutTableInput[]
-  updateMany?: Prisma.OrderUpdateManyWithWhereWithoutTableInput | Prisma.OrderUpdateManyWithWhereWithoutTableInput[]
+  update?: Prisma.OrderUpdateWithWhereUniqueWithoutCustomerInput | Prisma.OrderUpdateWithWhereUniqueWithoutCustomerInput[]
+  updateMany?: Prisma.OrderUpdateManyWithWhereWithoutCustomerInput | Prisma.OrderUpdateManyWithWhereWithoutCustomerInput[]
   deleteMany?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
 }
 
@@ -732,110 +905,53 @@ export type OrderUpdateOneRequiredWithoutItemsNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.OrderUpdateToOneWithWhereWithoutItemsInput, Prisma.OrderUpdateWithoutItemsInput>, Prisma.OrderUncheckedUpdateWithoutItemsInput>
 }
 
-export type OrderCreateWithoutBranchInput = {
-  id?: string
-  customerName?: string | null
-  note?: string | null
-  status?: string
-  orderType?: string
-  paymentMethod?: string
-  total: number
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  client: Prisma.ClientCreateNestedOneWithoutOrdersInput
-  table?: Prisma.DiningTableCreateNestedOneWithoutOrdersInput
-  items?: Prisma.OrderItemCreateNestedManyWithoutOrderInput
-  qrisTransaction?: Prisma.QrisTransactionCreateNestedOneWithoutOrderInput
-}
-
-export type OrderUncheckedCreateWithoutBranchInput = {
-  id?: string
-  clientId: string
-  tableId?: string | null
-  customerName?: string | null
-  note?: string | null
-  status?: string
-  orderType?: string
-  paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  items?: Prisma.OrderItemUncheckedCreateNestedManyWithoutOrderInput
-}
-
-export type OrderCreateOrConnectWithoutBranchInput = {
-  where: Prisma.OrderWhereUniqueInput
-  create: Prisma.XOR<Prisma.OrderCreateWithoutBranchInput, Prisma.OrderUncheckedCreateWithoutBranchInput>
-}
-
-export type OrderCreateManyBranchInputEnvelope = {
-  data: Prisma.OrderCreateManyBranchInput | Prisma.OrderCreateManyBranchInput[]
-  skipDuplicates?: boolean
-}
-
-export type OrderUpsertWithWhereUniqueWithoutBranchInput = {
-  where: Prisma.OrderWhereUniqueInput
-  update: Prisma.XOR<Prisma.OrderUpdateWithoutBranchInput, Prisma.OrderUncheckedUpdateWithoutBranchInput>
-  create: Prisma.XOR<Prisma.OrderCreateWithoutBranchInput, Prisma.OrderUncheckedCreateWithoutBranchInput>
-}
-
-export type OrderUpdateWithWhereUniqueWithoutBranchInput = {
-  where: Prisma.OrderWhereUniqueInput
-  data: Prisma.XOR<Prisma.OrderUpdateWithoutBranchInput, Prisma.OrderUncheckedUpdateWithoutBranchInput>
-}
-
-export type OrderUpdateManyWithWhereWithoutBranchInput = {
-  where: Prisma.OrderScalarWhereInput
-  data: Prisma.XOR<Prisma.OrderUpdateManyMutationInput, Prisma.OrderUncheckedUpdateManyWithoutBranchInput>
-}
-
-export type OrderScalarWhereInput = {
-  AND?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
-  OR?: Prisma.OrderScalarWhereInput[]
-  NOT?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
-  id?: Prisma.StringFilter<"Order"> | string
-  clientId?: Prisma.StringFilter<"Order"> | string
-  tableId?: Prisma.StringNullableFilter<"Order"> | string | null
-  branchId?: Prisma.StringNullableFilter<"Order"> | string | null
-  customerName?: Prisma.StringNullableFilter<"Order"> | string | null
-  note?: Prisma.StringNullableFilter<"Order"> | string | null
-  status?: Prisma.StringFilter<"Order"> | string
-  orderType?: Prisma.StringFilter<"Order"> | string
-  paymentMethod?: Prisma.StringFilter<"Order"> | string
-  total?: Prisma.IntFilter<"Order"> | number
-  qrisTransactionId?: Prisma.StringNullableFilter<"Order"> | string | null
-  createdAt?: Prisma.DateTimeFilter<"Order"> | Date | string
-  updatedAt?: Prisma.DateTimeFilter<"Order"> | Date | string
-}
-
 export type OrderCreateWithoutClientInput = {
   id?: string
+  invoiceNumber: string
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
-  table?: Prisma.DiningTableCreateNestedOneWithoutOrdersInput
-  branch?: Prisma.BranchCreateNestedOneWithoutOrdersInput
+  customer?: Prisma.CustomerCreateNestedOneWithoutOrdersInput
   items?: Prisma.OrderItemCreateNestedManyWithoutOrderInput
-  qrisTransaction?: Prisma.QrisTransactionCreateNestedOneWithoutOrderInput
 }
 
 export type OrderUncheckedCreateWithoutClientInput = {
   id?: string
-  tableId?: string | null
-  branchId?: string | null
+  invoiceNumber: string
+  customerId?: string | null
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   items?: Prisma.OrderItemUncheckedCreateNestedManyWithoutOrderInput
@@ -867,172 +983,161 @@ export type OrderUpdateManyWithWhereWithoutClientInput = {
   data: Prisma.XOR<Prisma.OrderUpdateManyMutationInput, Prisma.OrderUncheckedUpdateManyWithoutClientInput>
 }
 
-export type OrderCreateWithoutQrisTransactionInput = {
+export type OrderScalarWhereInput = {
+  AND?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
+  OR?: Prisma.OrderScalarWhereInput[]
+  NOT?: Prisma.OrderScalarWhereInput | Prisma.OrderScalarWhereInput[]
+  id?: Prisma.StringFilter<"Order"> | string
+  clientId?: Prisma.StringFilter<"Order"> | string
+  invoiceNumber?: Prisma.StringFilter<"Order"> | string
+  customerId?: Prisma.StringNullableFilter<"Order"> | string | null
+  customerName?: Prisma.StringNullableFilter<"Order"> | string | null
+  customerPhone?: Prisma.StringNullableFilter<"Order"> | string | null
+  customerAddress?: Prisma.StringNullableFilter<"Order"> | string | null
+  note?: Prisma.StringNullableFilter<"Order"> | string | null
+  status?: Prisma.StringFilter<"Order"> | string
+  paymentStatus?: Prisma.StringFilter<"Order"> | string
+  paymentMethod?: Prisma.StringFilter<"Order"> | string
+  subtotal?: Prisma.IntFilter<"Order"> | number
+  discount?: Prisma.IntFilter<"Order"> | number
+  tax?: Prisma.IntFilter<"Order"> | number
+  total?: Prisma.IntFilter<"Order"> | number
+  paidAmount?: Prisma.IntFilter<"Order"> | number
+  changeAmount?: Prisma.IntFilter<"Order"> | number
+  createdBy?: Prisma.StringNullableFilter<"Order"> | string | null
+  createdByName?: Prisma.StringNullableFilter<"Order"> | string | null
+  cancelledAt?: Prisma.DateTimeNullableFilter<"Order"> | Date | string | null
+  cancelledBy?: Prisma.StringNullableFilter<"Order"> | string | null
+  createdAt?: Prisma.DateTimeFilter<"Order"> | Date | string
+  updatedAt?: Prisma.DateTimeFilter<"Order"> | Date | string
+}
+
+export type OrderCreateWithoutCustomerInput = {
   id?: string
+  invoiceNumber: string
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   client: Prisma.ClientCreateNestedOneWithoutOrdersInput
-  table?: Prisma.DiningTableCreateNestedOneWithoutOrdersInput
-  branch?: Prisma.BranchCreateNestedOneWithoutOrdersInput
   items?: Prisma.OrderItemCreateNestedManyWithoutOrderInput
 }
 
-export type OrderUncheckedCreateWithoutQrisTransactionInput = {
+export type OrderUncheckedCreateWithoutCustomerInput = {
   id?: string
   clientId: string
-  tableId?: string | null
-  branchId?: string | null
+  invoiceNumber: string
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   items?: Prisma.OrderItemUncheckedCreateNestedManyWithoutOrderInput
 }
 
-export type OrderCreateOrConnectWithoutQrisTransactionInput = {
+export type OrderCreateOrConnectWithoutCustomerInput = {
   where: Prisma.OrderWhereUniqueInput
-  create: Prisma.XOR<Prisma.OrderCreateWithoutQrisTransactionInput, Prisma.OrderUncheckedCreateWithoutQrisTransactionInput>
+  create: Prisma.XOR<Prisma.OrderCreateWithoutCustomerInput, Prisma.OrderUncheckedCreateWithoutCustomerInput>
 }
 
-export type OrderUpsertWithoutQrisTransactionInput = {
-  update: Prisma.XOR<Prisma.OrderUpdateWithoutQrisTransactionInput, Prisma.OrderUncheckedUpdateWithoutQrisTransactionInput>
-  create: Prisma.XOR<Prisma.OrderCreateWithoutQrisTransactionInput, Prisma.OrderUncheckedCreateWithoutQrisTransactionInput>
-  where?: Prisma.OrderWhereInput
-}
-
-export type OrderUpdateToOneWithWhereWithoutQrisTransactionInput = {
-  where?: Prisma.OrderWhereInput
-  data: Prisma.XOR<Prisma.OrderUpdateWithoutQrisTransactionInput, Prisma.OrderUncheckedUpdateWithoutQrisTransactionInput>
-}
-
-export type OrderUpdateWithoutQrisTransactionInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
-  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
-  total?: Prisma.IntFieldUpdateOperationsInput | number
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  client?: Prisma.ClientUpdateOneRequiredWithoutOrdersNestedInput
-  table?: Prisma.DiningTableUpdateOneWithoutOrdersNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutOrdersNestedInput
-  items?: Prisma.OrderItemUpdateManyWithoutOrderNestedInput
-}
-
-export type OrderUncheckedUpdateWithoutQrisTransactionInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
-  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
-  total?: Prisma.IntFieldUpdateOperationsInput | number
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  items?: Prisma.OrderItemUncheckedUpdateManyWithoutOrderNestedInput
-}
-
-export type OrderCreateWithoutTableInput = {
-  id?: string
-  customerName?: string | null
-  note?: string | null
-  status?: string
-  orderType?: string
-  paymentMethod?: string
-  total: number
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  client: Prisma.ClientCreateNestedOneWithoutOrdersInput
-  branch?: Prisma.BranchCreateNestedOneWithoutOrdersInput
-  items?: Prisma.OrderItemCreateNestedManyWithoutOrderInput
-  qrisTransaction?: Prisma.QrisTransactionCreateNestedOneWithoutOrderInput
-}
-
-export type OrderUncheckedCreateWithoutTableInput = {
-  id?: string
-  clientId: string
-  branchId?: string | null
-  customerName?: string | null
-  note?: string | null
-  status?: string
-  orderType?: string
-  paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
-  createdAt?: Date | string
-  updatedAt?: Date | string
-  items?: Prisma.OrderItemUncheckedCreateNestedManyWithoutOrderInput
-}
-
-export type OrderCreateOrConnectWithoutTableInput = {
-  where: Prisma.OrderWhereUniqueInput
-  create: Prisma.XOR<Prisma.OrderCreateWithoutTableInput, Prisma.OrderUncheckedCreateWithoutTableInput>
-}
-
-export type OrderCreateManyTableInputEnvelope = {
-  data: Prisma.OrderCreateManyTableInput | Prisma.OrderCreateManyTableInput[]
+export type OrderCreateManyCustomerInputEnvelope = {
+  data: Prisma.OrderCreateManyCustomerInput | Prisma.OrderCreateManyCustomerInput[]
   skipDuplicates?: boolean
 }
 
-export type OrderUpsertWithWhereUniqueWithoutTableInput = {
+export type OrderUpsertWithWhereUniqueWithoutCustomerInput = {
   where: Prisma.OrderWhereUniqueInput
-  update: Prisma.XOR<Prisma.OrderUpdateWithoutTableInput, Prisma.OrderUncheckedUpdateWithoutTableInput>
-  create: Prisma.XOR<Prisma.OrderCreateWithoutTableInput, Prisma.OrderUncheckedCreateWithoutTableInput>
+  update: Prisma.XOR<Prisma.OrderUpdateWithoutCustomerInput, Prisma.OrderUncheckedUpdateWithoutCustomerInput>
+  create: Prisma.XOR<Prisma.OrderCreateWithoutCustomerInput, Prisma.OrderUncheckedCreateWithoutCustomerInput>
 }
 
-export type OrderUpdateWithWhereUniqueWithoutTableInput = {
+export type OrderUpdateWithWhereUniqueWithoutCustomerInput = {
   where: Prisma.OrderWhereUniqueInput
-  data: Prisma.XOR<Prisma.OrderUpdateWithoutTableInput, Prisma.OrderUncheckedUpdateWithoutTableInput>
+  data: Prisma.XOR<Prisma.OrderUpdateWithoutCustomerInput, Prisma.OrderUncheckedUpdateWithoutCustomerInput>
 }
 
-export type OrderUpdateManyWithWhereWithoutTableInput = {
+export type OrderUpdateManyWithWhereWithoutCustomerInput = {
   where: Prisma.OrderScalarWhereInput
-  data: Prisma.XOR<Prisma.OrderUpdateManyMutationInput, Prisma.OrderUncheckedUpdateManyWithoutTableInput>
+  data: Prisma.XOR<Prisma.OrderUpdateManyMutationInput, Prisma.OrderUncheckedUpdateManyWithoutCustomerInput>
 }
 
 export type OrderCreateWithoutItemsInput = {
   id?: string
+  invoiceNumber: string
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   client: Prisma.ClientCreateNestedOneWithoutOrdersInput
-  table?: Prisma.DiningTableCreateNestedOneWithoutOrdersInput
-  branch?: Prisma.BranchCreateNestedOneWithoutOrdersInput
-  qrisTransaction?: Prisma.QrisTransactionCreateNestedOneWithoutOrderInput
+  customer?: Prisma.CustomerCreateNestedOneWithoutOrdersInput
 }
 
 export type OrderUncheckedCreateWithoutItemsInput = {
   id?: string
   clientId: string
-  tableId?: string | null
-  branchId?: string | null
+  invoiceNumber: string
+  customerId?: string | null
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -1055,140 +1160,128 @@ export type OrderUpdateToOneWithWhereWithoutItemsInput = {
 
 export type OrderUpdateWithoutItemsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   client?: Prisma.ClientUpdateOneRequiredWithoutOrdersNestedInput
-  table?: Prisma.DiningTableUpdateOneWithoutOrdersNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutOrdersNestedInput
-  qrisTransaction?: Prisma.QrisTransactionUpdateOneWithoutOrderNestedInput
+  customer?: Prisma.CustomerUpdateOneWithoutOrdersNestedInput
 }
 
 export type OrderUncheckedUpdateWithoutItemsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
+  customerId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-}
-
-export type OrderCreateManyBranchInput = {
-  id?: string
-  clientId: string
-  tableId?: string | null
-  customerName?: string | null
-  note?: string | null
-  status?: string
-  orderType?: string
-  paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
-  createdAt?: Date | string
-  updatedAt?: Date | string
-}
-
-export type OrderUpdateWithoutBranchInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
-  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
-  total?: Prisma.IntFieldUpdateOperationsInput | number
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  client?: Prisma.ClientUpdateOneRequiredWithoutOrdersNestedInput
-  table?: Prisma.DiningTableUpdateOneWithoutOrdersNestedInput
-  items?: Prisma.OrderItemUpdateManyWithoutOrderNestedInput
-  qrisTransaction?: Prisma.QrisTransactionUpdateOneWithoutOrderNestedInput
-}
-
-export type OrderUncheckedUpdateWithoutBranchInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
-  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
-  total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  items?: Prisma.OrderItemUncheckedUpdateManyWithoutOrderNestedInput
-}
-
-export type OrderUncheckedUpdateManyWithoutBranchInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
-  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
-  total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type OrderCreateManyClientInput = {
   id?: string
-  tableId?: string | null
-  branchId?: string | null
+  invoiceNumber: string
+  customerId?: string | null
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
 }
 
 export type OrderUpdateWithoutClientInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
-  table?: Prisma.DiningTableUpdateOneWithoutOrdersNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutOrdersNestedInput
+  customer?: Prisma.CustomerUpdateOneWithoutOrdersNestedInput
   items?: Prisma.OrderItemUpdateManyWithoutOrderNestedInput
-  qrisTransaction?: Prisma.QrisTransactionUpdateOneWithoutOrderNestedInput
 }
 
 export type OrderUncheckedUpdateWithoutClientInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
+  customerId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   items?: Prisma.OrderItemUncheckedUpdateManyWithoutOrderNestedInput
@@ -1196,77 +1289,127 @@ export type OrderUncheckedUpdateWithoutClientInput = {
 
 export type OrderUncheckedUpdateManyWithoutClientInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  tableId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
+  customerId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
-export type OrderCreateManyTableInput = {
+export type OrderCreateManyCustomerInput = {
   id?: string
   clientId: string
-  branchId?: string | null
+  invoiceNumber: string
   customerName?: string | null
+  customerPhone?: string | null
+  customerAddress?: string | null
   note?: string | null
   status?: string
-  orderType?: string
+  paymentStatus?: string
   paymentMethod?: string
-  total: number
-  qrisTransactionId?: string | null
+  subtotal?: number
+  discount?: number
+  tax?: number
+  total?: number
+  paidAmount?: number
+  changeAmount?: number
+  createdBy?: string | null
+  createdByName?: string | null
+  cancelledAt?: Date | string | null
+  cancelledBy?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
 }
 
-export type OrderUpdateWithoutTableInput = {
+export type OrderUpdateWithoutCustomerInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   client?: Prisma.ClientUpdateOneRequiredWithoutOrdersNestedInput
-  branch?: Prisma.BranchUpdateOneWithoutOrdersNestedInput
   items?: Prisma.OrderItemUpdateManyWithoutOrderNestedInput
-  qrisTransaction?: Prisma.QrisTransactionUpdateOneWithoutOrderNestedInput
 }
 
-export type OrderUncheckedUpdateWithoutTableInput = {
+export type OrderUncheckedUpdateWithoutCustomerInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   items?: Prisma.OrderItemUncheckedUpdateManyWithoutOrderNestedInput
 }
 
-export type OrderUncheckedUpdateManyWithoutTableInput = {
+export type OrderUncheckedUpdateManyWithoutCustomerInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
-  branchId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  invoiceNumber?: Prisma.StringFieldUpdateOperationsInput | string
   customerName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerPhone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  customerAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   status?: Prisma.StringFieldUpdateOperationsInput | string
-  orderType?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
   paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  subtotal?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  tax?: Prisma.IntFieldUpdateOperationsInput | number
   total?: Prisma.IntFieldUpdateOperationsInput | number
-  qrisTransactionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  paidAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  changeAmount?: Prisma.IntFieldUpdateOperationsInput | number
+  createdBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdByName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  cancelledAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  cancelledBy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -1305,124 +1448,160 @@ export type OrderCountOutputTypeCountItemsArgs<ExtArgs extends runtime.Types.Ext
 export type OrderSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   clientId?: boolean
-  tableId?: boolean
-  branchId?: boolean
+  invoiceNumber?: boolean
+  customerId?: boolean
   customerName?: boolean
+  customerPhone?: boolean
+  customerAddress?: boolean
   note?: boolean
   status?: boolean
-  orderType?: boolean
+  paymentStatus?: boolean
   paymentMethod?: boolean
+  subtotal?: boolean
+  discount?: boolean
+  tax?: boolean
   total?: boolean
-  qrisTransactionId?: boolean
+  paidAmount?: boolean
+  changeAmount?: boolean
+  createdBy?: boolean
+  createdByName?: boolean
+  cancelledAt?: boolean
+  cancelledBy?: boolean
   createdAt?: boolean
   updatedAt?: boolean
   client?: boolean | Prisma.ClientDefaultArgs<ExtArgs>
-  table?: boolean | Prisma.Order$tableArgs<ExtArgs>
-  branch?: boolean | Prisma.Order$branchArgs<ExtArgs>
+  customer?: boolean | Prisma.Order$customerArgs<ExtArgs>
   items?: boolean | Prisma.Order$itemsArgs<ExtArgs>
-  qrisTransaction?: boolean | Prisma.Order$qrisTransactionArgs<ExtArgs>
   _count?: boolean | Prisma.OrderCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["order"]>
 
 export type OrderSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   clientId?: boolean
-  tableId?: boolean
-  branchId?: boolean
+  invoiceNumber?: boolean
+  customerId?: boolean
   customerName?: boolean
+  customerPhone?: boolean
+  customerAddress?: boolean
   note?: boolean
   status?: boolean
-  orderType?: boolean
+  paymentStatus?: boolean
   paymentMethod?: boolean
+  subtotal?: boolean
+  discount?: boolean
+  tax?: boolean
   total?: boolean
-  qrisTransactionId?: boolean
+  paidAmount?: boolean
+  changeAmount?: boolean
+  createdBy?: boolean
+  createdByName?: boolean
+  cancelledAt?: boolean
+  cancelledBy?: boolean
   createdAt?: boolean
   updatedAt?: boolean
   client?: boolean | Prisma.ClientDefaultArgs<ExtArgs>
-  table?: boolean | Prisma.Order$tableArgs<ExtArgs>
-  branch?: boolean | Prisma.Order$branchArgs<ExtArgs>
-  qrisTransaction?: boolean | Prisma.Order$qrisTransactionArgs<ExtArgs>
+  customer?: boolean | Prisma.Order$customerArgs<ExtArgs>
 }, ExtArgs["result"]["order"]>
 
 export type OrderSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   clientId?: boolean
-  tableId?: boolean
-  branchId?: boolean
+  invoiceNumber?: boolean
+  customerId?: boolean
   customerName?: boolean
+  customerPhone?: boolean
+  customerAddress?: boolean
   note?: boolean
   status?: boolean
-  orderType?: boolean
+  paymentStatus?: boolean
   paymentMethod?: boolean
+  subtotal?: boolean
+  discount?: boolean
+  tax?: boolean
   total?: boolean
-  qrisTransactionId?: boolean
+  paidAmount?: boolean
+  changeAmount?: boolean
+  createdBy?: boolean
+  createdByName?: boolean
+  cancelledAt?: boolean
+  cancelledBy?: boolean
   createdAt?: boolean
   updatedAt?: boolean
   client?: boolean | Prisma.ClientDefaultArgs<ExtArgs>
-  table?: boolean | Prisma.Order$tableArgs<ExtArgs>
-  branch?: boolean | Prisma.Order$branchArgs<ExtArgs>
-  qrisTransaction?: boolean | Prisma.Order$qrisTransactionArgs<ExtArgs>
+  customer?: boolean | Prisma.Order$customerArgs<ExtArgs>
 }, ExtArgs["result"]["order"]>
 
 export type OrderSelectScalar = {
   id?: boolean
   clientId?: boolean
-  tableId?: boolean
-  branchId?: boolean
+  invoiceNumber?: boolean
+  customerId?: boolean
   customerName?: boolean
+  customerPhone?: boolean
+  customerAddress?: boolean
   note?: boolean
   status?: boolean
-  orderType?: boolean
+  paymentStatus?: boolean
   paymentMethod?: boolean
+  subtotal?: boolean
+  discount?: boolean
+  tax?: boolean
   total?: boolean
-  qrisTransactionId?: boolean
+  paidAmount?: boolean
+  changeAmount?: boolean
+  createdBy?: boolean
+  createdByName?: boolean
+  cancelledAt?: boolean
+  cancelledBy?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type OrderOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "clientId" | "tableId" | "branchId" | "customerName" | "note" | "status" | "orderType" | "paymentMethod" | "total" | "qrisTransactionId" | "createdAt" | "updatedAt", ExtArgs["result"]["order"]>
+export type OrderOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "clientId" | "invoiceNumber" | "customerId" | "customerName" | "customerPhone" | "customerAddress" | "note" | "status" | "paymentStatus" | "paymentMethod" | "subtotal" | "discount" | "tax" | "total" | "paidAmount" | "changeAmount" | "createdBy" | "createdByName" | "cancelledAt" | "cancelledBy" | "createdAt" | "updatedAt", ExtArgs["result"]["order"]>
 export type OrderInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   client?: boolean | Prisma.ClientDefaultArgs<ExtArgs>
-  table?: boolean | Prisma.Order$tableArgs<ExtArgs>
-  branch?: boolean | Prisma.Order$branchArgs<ExtArgs>
+  customer?: boolean | Prisma.Order$customerArgs<ExtArgs>
   items?: boolean | Prisma.Order$itemsArgs<ExtArgs>
-  qrisTransaction?: boolean | Prisma.Order$qrisTransactionArgs<ExtArgs>
   _count?: boolean | Prisma.OrderCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type OrderIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   client?: boolean | Prisma.ClientDefaultArgs<ExtArgs>
-  table?: boolean | Prisma.Order$tableArgs<ExtArgs>
-  branch?: boolean | Prisma.Order$branchArgs<ExtArgs>
-  qrisTransaction?: boolean | Prisma.Order$qrisTransactionArgs<ExtArgs>
+  customer?: boolean | Prisma.Order$customerArgs<ExtArgs>
 }
 export type OrderIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   client?: boolean | Prisma.ClientDefaultArgs<ExtArgs>
-  table?: boolean | Prisma.Order$tableArgs<ExtArgs>
-  branch?: boolean | Prisma.Order$branchArgs<ExtArgs>
-  qrisTransaction?: boolean | Prisma.Order$qrisTransactionArgs<ExtArgs>
+  customer?: boolean | Prisma.Order$customerArgs<ExtArgs>
 }
 
 export type $OrderPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "Order"
   objects: {
     client: Prisma.$ClientPayload<ExtArgs>
-    table: Prisma.$DiningTablePayload<ExtArgs> | null
-    branch: Prisma.$BranchPayload<ExtArgs> | null
+    customer: Prisma.$CustomerPayload<ExtArgs> | null
     items: Prisma.$OrderItemPayload<ExtArgs>[]
-    qrisTransaction: Prisma.$QrisTransactionPayload<ExtArgs> | null
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
     clientId: string
-    tableId: string | null
-    branchId: string | null
+    invoiceNumber: string
+    customerId: string | null
     customerName: string | null
+    customerPhone: string | null
+    customerAddress: string | null
     note: string | null
     status: string
-    orderType: string
+    paymentStatus: string
     paymentMethod: string
+    subtotal: number
+    discount: number
+    tax: number
     total: number
-    qrisTransactionId: string | null
+    paidAmount: number
+    changeAmount: number
+    createdBy: string | null
+    createdByName: string | null
+    cancelledAt: Date | null
+    cancelledBy: string | null
     createdAt: Date
     updatedAt: Date
   }, ExtArgs["result"]["order"]>
@@ -1820,10 +1999,8 @@ readonly fields: OrderFieldRefs;
 export interface Prisma__OrderClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
   client<T extends Prisma.ClientDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.ClientDefaultArgs<ExtArgs>>): Prisma.Prisma__ClientClient<runtime.Types.Result.GetResult<Prisma.$ClientPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
-  table<T extends Prisma.Order$tableArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Order$tableArgs<ExtArgs>>): Prisma.Prisma__DiningTableClient<runtime.Types.Result.GetResult<Prisma.$DiningTablePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
-  branch<T extends Prisma.Order$branchArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Order$branchArgs<ExtArgs>>): Prisma.Prisma__BranchClient<runtime.Types.Result.GetResult<Prisma.$BranchPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  customer<T extends Prisma.Order$customerArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Order$customerArgs<ExtArgs>>): Prisma.Prisma__CustomerClient<runtime.Types.Result.GetResult<Prisma.$CustomerPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   items<T extends Prisma.Order$itemsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Order$itemsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$OrderItemPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
-  qrisTransaction<T extends Prisma.Order$qrisTransactionArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Order$qrisTransactionArgs<ExtArgs>>): Prisma.Prisma__QrisTransactionClient<runtime.Types.Result.GetResult<Prisma.$QrisTransactionPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1855,15 +2032,25 @@ export interface Prisma__OrderClient<T, Null = never, ExtArgs extends runtime.Ty
 export interface OrderFieldRefs {
   readonly id: Prisma.FieldRef<"Order", 'String'>
   readonly clientId: Prisma.FieldRef<"Order", 'String'>
-  readonly tableId: Prisma.FieldRef<"Order", 'String'>
-  readonly branchId: Prisma.FieldRef<"Order", 'String'>
+  readonly invoiceNumber: Prisma.FieldRef<"Order", 'String'>
+  readonly customerId: Prisma.FieldRef<"Order", 'String'>
   readonly customerName: Prisma.FieldRef<"Order", 'String'>
+  readonly customerPhone: Prisma.FieldRef<"Order", 'String'>
+  readonly customerAddress: Prisma.FieldRef<"Order", 'String'>
   readonly note: Prisma.FieldRef<"Order", 'String'>
   readonly status: Prisma.FieldRef<"Order", 'String'>
-  readonly orderType: Prisma.FieldRef<"Order", 'String'>
+  readonly paymentStatus: Prisma.FieldRef<"Order", 'String'>
   readonly paymentMethod: Prisma.FieldRef<"Order", 'String'>
+  readonly subtotal: Prisma.FieldRef<"Order", 'Int'>
+  readonly discount: Prisma.FieldRef<"Order", 'Int'>
+  readonly tax: Prisma.FieldRef<"Order", 'Int'>
   readonly total: Prisma.FieldRef<"Order", 'Int'>
-  readonly qrisTransactionId: Prisma.FieldRef<"Order", 'String'>
+  readonly paidAmount: Prisma.FieldRef<"Order", 'Int'>
+  readonly changeAmount: Prisma.FieldRef<"Order", 'Int'>
+  readonly createdBy: Prisma.FieldRef<"Order", 'String'>
+  readonly createdByName: Prisma.FieldRef<"Order", 'String'>
+  readonly cancelledAt: Prisma.FieldRef<"Order", 'DateTime'>
+  readonly cancelledBy: Prisma.FieldRef<"Order", 'String'>
   readonly createdAt: Prisma.FieldRef<"Order", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"Order", 'DateTime'>
 }
@@ -2267,41 +2454,22 @@ export type OrderDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.Interna
 }
 
 /**
- * Order.table
+ * Order.customer
  */
-export type Order$tableArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+export type Order$customerArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   /**
-   * Select specific fields to fetch from the DiningTable
+   * Select specific fields to fetch from the Customer
    */
-  select?: Prisma.DiningTableSelect<ExtArgs> | null
+  select?: Prisma.CustomerSelect<ExtArgs> | null
   /**
-   * Omit specific fields from the DiningTable
+   * Omit specific fields from the Customer
    */
-  omit?: Prisma.DiningTableOmit<ExtArgs> | null
+  omit?: Prisma.CustomerOmit<ExtArgs> | null
   /**
    * Choose, which related nodes to fetch as well
    */
-  include?: Prisma.DiningTableInclude<ExtArgs> | null
-  where?: Prisma.DiningTableWhereInput
-}
-
-/**
- * Order.branch
- */
-export type Order$branchArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  /**
-   * Select specific fields to fetch from the Branch
-   */
-  select?: Prisma.BranchSelect<ExtArgs> | null
-  /**
-   * Omit specific fields from the Branch
-   */
-  omit?: Prisma.BranchOmit<ExtArgs> | null
-  /**
-   * Choose, which related nodes to fetch as well
-   */
-  include?: Prisma.BranchInclude<ExtArgs> | null
-  where?: Prisma.BranchWhereInput
+  include?: Prisma.CustomerInclude<ExtArgs> | null
+  where?: Prisma.CustomerWhereInput
 }
 
 /**
@@ -2326,25 +2494,6 @@ export type Order$itemsArgs<ExtArgs extends runtime.Types.Extensions.InternalArg
   take?: number
   skip?: number
   distinct?: Prisma.OrderItemScalarFieldEnum | Prisma.OrderItemScalarFieldEnum[]
-}
-
-/**
- * Order.qrisTransaction
- */
-export type Order$qrisTransactionArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
-  /**
-   * Select specific fields to fetch from the QrisTransaction
-   */
-  select?: Prisma.QrisTransactionSelect<ExtArgs> | null
-  /**
-   * Omit specific fields from the QrisTransaction
-   */
-  omit?: Prisma.QrisTransactionOmit<ExtArgs> | null
-  /**
-   * Choose, which related nodes to fetch as well
-   */
-  include?: Prisma.QrisTransactionInclude<ExtArgs> | null
-  where?: Prisma.QrisTransactionWhereInput
 }
 
 /**

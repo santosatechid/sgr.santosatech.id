@@ -306,9 +306,27 @@ export type RoleUncheckedUpdateManyInput = {
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
 }
 
+export type RoleListRelationFilter = {
+  every?: Prisma.RoleWhereInput
+  some?: Prisma.RoleWhereInput
+  none?: Prisma.RoleWhereInput
+}
+
+export type RoleOrderByRelationAggregateInput = {
+  _count?: Prisma.SortOrder
+}
+
 export type RoleNullableScalarRelationFilter = {
   is?: Prisma.RoleWhereInput | null
   isNot?: Prisma.RoleWhereInput | null
+}
+
+export type StringNullableListFilter<$PrismaModel = never> = {
+  equals?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel> | null
+  has?: string | Prisma.StringFieldRefInput<$PrismaModel> | null
+  hasEvery?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  hasSome?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  isEmpty?: boolean
 }
 
 export type RoleClientIdNameCompoundUniqueInput = {
@@ -339,41 +357,6 @@ export type RoleMinOrderByAggregateInput = {
   description?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
-}
-
-export type RoleListRelationFilter = {
-  every?: Prisma.RoleWhereInput
-  some?: Prisma.RoleWhereInput
-  none?: Prisma.RoleWhereInput
-}
-
-export type RoleOrderByRelationAggregateInput = {
-  _count?: Prisma.SortOrder
-}
-
-export type RoleCreateNestedOneWithoutUserDataInput = {
-  create?: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
-  connectOrCreate?: Prisma.RoleCreateOrConnectWithoutUserDataInput
-  connect?: Prisma.RoleWhereUniqueInput
-}
-
-export type RoleUpdateOneWithoutUserDataNestedInput = {
-  create?: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
-  connectOrCreate?: Prisma.RoleCreateOrConnectWithoutUserDataInput
-  upsert?: Prisma.RoleUpsertWithoutUserDataInput
-  disconnect?: Prisma.RoleWhereInput | boolean
-  delete?: Prisma.RoleWhereInput | boolean
-  connect?: Prisma.RoleWhereUniqueInput
-  update?: Prisma.XOR<Prisma.XOR<Prisma.RoleUpdateToOneWithWhereWithoutUserDataInput, Prisma.RoleUpdateWithoutUserDataInput>, Prisma.RoleUncheckedUpdateWithoutUserDataInput>
-}
-
-export type RoleCreatepermissionsInput = {
-  set: string[]
-}
-
-export type RoleUpdatepermissionsInput = {
-  set?: string[]
-  push?: string | string[]
 }
 
 export type RoleCreateNestedManyWithoutClientInput = {
@@ -418,56 +401,29 @@ export type RoleUncheckedUpdateManyWithoutClientNestedInput = {
   deleteMany?: Prisma.RoleScalarWhereInput | Prisma.RoleScalarWhereInput[]
 }
 
-export type RoleCreateWithoutUserDataInput = {
-  id?: string
-  name: string
-  description: string
-  permissions?: Prisma.RoleCreatepermissionsInput | string[]
-  isActive?: boolean
-  client?: Prisma.ClientCreateNestedOneWithoutRolesInput
+export type RoleCreateNestedOneWithoutUserDataInput = {
+  create?: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
+  connectOrCreate?: Prisma.RoleCreateOrConnectWithoutUserDataInput
+  connect?: Prisma.RoleWhereUniqueInput
 }
 
-export type RoleUncheckedCreateWithoutUserDataInput = {
-  id?: string
-  name: string
-  description: string
-  clientId?: string | null
-  permissions?: Prisma.RoleCreatepermissionsInput | string[]
-  isActive?: boolean
+export type RoleUpdateOneWithoutUserDataNestedInput = {
+  create?: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
+  connectOrCreate?: Prisma.RoleCreateOrConnectWithoutUserDataInput
+  upsert?: Prisma.RoleUpsertWithoutUserDataInput
+  disconnect?: Prisma.RoleWhereInput | boolean
+  delete?: Prisma.RoleWhereInput | boolean
+  connect?: Prisma.RoleWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.RoleUpdateToOneWithWhereWithoutUserDataInput, Prisma.RoleUpdateWithoutUserDataInput>, Prisma.RoleUncheckedUpdateWithoutUserDataInput>
 }
 
-export type RoleCreateOrConnectWithoutUserDataInput = {
-  where: Prisma.RoleWhereUniqueInput
-  create: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
+export type RoleCreatepermissionsInput = {
+  set: string[]
 }
 
-export type RoleUpsertWithoutUserDataInput = {
-  update: Prisma.XOR<Prisma.RoleUpdateWithoutUserDataInput, Prisma.RoleUncheckedUpdateWithoutUserDataInput>
-  create: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
-  where?: Prisma.RoleWhereInput
-}
-
-export type RoleUpdateToOneWithWhereWithoutUserDataInput = {
-  where?: Prisma.RoleWhereInput
-  data: Prisma.XOR<Prisma.RoleUpdateWithoutUserDataInput, Prisma.RoleUncheckedUpdateWithoutUserDataInput>
-}
-
-export type RoleUpdateWithoutUserDataInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.StringFieldUpdateOperationsInput | string
-  permissions?: Prisma.RoleUpdatepermissionsInput | string[]
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
-  client?: Prisma.ClientUpdateOneWithoutRolesNestedInput
-}
-
-export type RoleUncheckedUpdateWithoutUserDataInput = {
-  id?: Prisma.StringFieldUpdateOperationsInput | string
-  name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.StringFieldUpdateOperationsInput | string
-  clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  permissions?: Prisma.RoleUpdatepermissionsInput | string[]
-  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+export type RoleUpdatepermissionsInput = {
+  set?: string[]
+  push?: string | string[]
 }
 
 export type RoleCreateWithoutClientInput = {
@@ -524,6 +480,58 @@ export type RoleScalarWhereInput = {
   clientId?: Prisma.StringNullableFilter<"Role"> | string | null
   permissions?: Prisma.StringNullableListFilter<"Role">
   isActive?: Prisma.BoolFilter<"Role"> | boolean
+}
+
+export type RoleCreateWithoutUserDataInput = {
+  id?: string
+  name: string
+  description: string
+  permissions?: Prisma.RoleCreatepermissionsInput | string[]
+  isActive?: boolean
+  client?: Prisma.ClientCreateNestedOneWithoutRolesInput
+}
+
+export type RoleUncheckedCreateWithoutUserDataInput = {
+  id?: string
+  name: string
+  description: string
+  clientId?: string | null
+  permissions?: Prisma.RoleCreatepermissionsInput | string[]
+  isActive?: boolean
+}
+
+export type RoleCreateOrConnectWithoutUserDataInput = {
+  where: Prisma.RoleWhereUniqueInput
+  create: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
+}
+
+export type RoleUpsertWithoutUserDataInput = {
+  update: Prisma.XOR<Prisma.RoleUpdateWithoutUserDataInput, Prisma.RoleUncheckedUpdateWithoutUserDataInput>
+  create: Prisma.XOR<Prisma.RoleCreateWithoutUserDataInput, Prisma.RoleUncheckedCreateWithoutUserDataInput>
+  where?: Prisma.RoleWhereInput
+}
+
+export type RoleUpdateToOneWithWhereWithoutUserDataInput = {
+  where?: Prisma.RoleWhereInput
+  data: Prisma.XOR<Prisma.RoleUpdateWithoutUserDataInput, Prisma.RoleUncheckedUpdateWithoutUserDataInput>
+}
+
+export type RoleUpdateWithoutUserDataInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  description?: Prisma.StringFieldUpdateOperationsInput | string
+  permissions?: Prisma.RoleUpdatepermissionsInput | string[]
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  client?: Prisma.ClientUpdateOneWithoutRolesNestedInput
+}
+
+export type RoleUncheckedUpdateWithoutUserDataInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  description?: Prisma.StringFieldUpdateOperationsInput | string
+  clientId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  permissions?: Prisma.RoleUpdatepermissionsInput | string[]
+  isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
 }
 
 export type RoleCreateManyClientInput = {

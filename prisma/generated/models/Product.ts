@@ -27,21 +27,37 @@ export type AggregateProduct = {
 }
 
 export type ProductAvgAggregateOutputType = {
+  purchasePrice: number | null
   price: number | null
+  projectPrice: number | null
+  stock: number | null
+  minStock: number | null
 }
 
 export type ProductSumAggregateOutputType = {
+  purchasePrice: number | null
   price: number | null
+  projectPrice: number | null
+  stock: number | null
+  minStock: number | null
 }
 
 export type ProductMinAggregateOutputType = {
   id: string | null
   clientId: string | null
+  code: string | null
   name: string | null
-  description: string | null
-  category: string | null
+  roofType: string | null
+  brand: string | null
+  thickness: string | null
+  color: string | null
+  size: string | null
+  unit: string | null
+  purchasePrice: number | null
   price: number | null
-  imageUrl: string | null
+  projectPrice: number | null
+  stock: number | null
+  minStock: number | null
   isActive: boolean | null
   createdAt: Date | null
   updatedAt: Date | null
@@ -50,11 +66,19 @@ export type ProductMinAggregateOutputType = {
 export type ProductMaxAggregateOutputType = {
   id: string | null
   clientId: string | null
+  code: string | null
   name: string | null
-  description: string | null
-  category: string | null
+  roofType: string | null
+  brand: string | null
+  thickness: string | null
+  color: string | null
+  size: string | null
+  unit: string | null
+  purchasePrice: number | null
   price: number | null
-  imageUrl: string | null
+  projectPrice: number | null
+  stock: number | null
+  minStock: number | null
   isActive: boolean | null
   createdAt: Date | null
   updatedAt: Date | null
@@ -63,11 +87,19 @@ export type ProductMaxAggregateOutputType = {
 export type ProductCountAggregateOutputType = {
   id: number
   clientId: number
+  code: number
   name: number
-  description: number
-  category: number
+  roofType: number
+  brand: number
+  thickness: number
+  color: number
+  size: number
+  unit: number
+  purchasePrice: number
   price: number
-  imageUrl: number
+  projectPrice: number
+  stock: number
+  minStock: number
   isActive: number
   createdAt: number
   updatedAt: number
@@ -76,21 +108,37 @@ export type ProductCountAggregateOutputType = {
 
 
 export type ProductAvgAggregateInputType = {
+  purchasePrice?: true
   price?: true
+  projectPrice?: true
+  stock?: true
+  minStock?: true
 }
 
 export type ProductSumAggregateInputType = {
+  purchasePrice?: true
   price?: true
+  projectPrice?: true
+  stock?: true
+  minStock?: true
 }
 
 export type ProductMinAggregateInputType = {
   id?: true
   clientId?: true
+  code?: true
   name?: true
-  description?: true
-  category?: true
+  roofType?: true
+  brand?: true
+  thickness?: true
+  color?: true
+  size?: true
+  unit?: true
+  purchasePrice?: true
   price?: true
-  imageUrl?: true
+  projectPrice?: true
+  stock?: true
+  minStock?: true
   isActive?: true
   createdAt?: true
   updatedAt?: true
@@ -99,11 +147,19 @@ export type ProductMinAggregateInputType = {
 export type ProductMaxAggregateInputType = {
   id?: true
   clientId?: true
+  code?: true
   name?: true
-  description?: true
-  category?: true
+  roofType?: true
+  brand?: true
+  thickness?: true
+  color?: true
+  size?: true
+  unit?: true
+  purchasePrice?: true
   price?: true
-  imageUrl?: true
+  projectPrice?: true
+  stock?: true
+  minStock?: true
   isActive?: true
   createdAt?: true
   updatedAt?: true
@@ -112,11 +168,19 @@ export type ProductMaxAggregateInputType = {
 export type ProductCountAggregateInputType = {
   id?: true
   clientId?: true
+  code?: true
   name?: true
-  description?: true
-  category?: true
+  roofType?: true
+  brand?: true
+  thickness?: true
+  color?: true
+  size?: true
+  unit?: true
+  purchasePrice?: true
   price?: true
-  imageUrl?: true
+  projectPrice?: true
+  stock?: true
+  minStock?: true
   isActive?: true
   createdAt?: true
   updatedAt?: true
@@ -212,11 +276,19 @@ export type ProductGroupByArgs<ExtArgs extends runtime.Types.Extensions.Internal
 export type ProductGroupByOutputType = {
   id: string
   clientId: string
+  code: string
   name: string
-  description: string | null
-  category: string | null
+  roofType: string | null
+  brand: string | null
+  thickness: string | null
+  color: string | null
+  size: string | null
+  unit: string
+  purchasePrice: number
   price: number
-  imageUrl: string | null
+  projectPrice: number
+  stock: number
+  minStock: number
   isActive: boolean
   createdAt: Date
   updatedAt: Date
@@ -248,11 +320,19 @@ export type ProductWhereInput = {
   NOT?: Prisma.ProductWhereInput | Prisma.ProductWhereInput[]
   id?: Prisma.StringFilter<"Product"> | string
   clientId?: Prisma.StringFilter<"Product"> | string
+  code?: Prisma.StringFilter<"Product"> | string
   name?: Prisma.StringFilter<"Product"> | string
-  description?: Prisma.StringNullableFilter<"Product"> | string | null
-  category?: Prisma.StringNullableFilter<"Product"> | string | null
+  roofType?: Prisma.StringNullableFilter<"Product"> | string | null
+  brand?: Prisma.StringNullableFilter<"Product"> | string | null
+  thickness?: Prisma.StringNullableFilter<"Product"> | string | null
+  color?: Prisma.StringNullableFilter<"Product"> | string | null
+  size?: Prisma.StringNullableFilter<"Product"> | string | null
+  unit?: Prisma.StringFilter<"Product"> | string
+  purchasePrice?: Prisma.IntFilter<"Product"> | number
   price?: Prisma.IntFilter<"Product"> | number
-  imageUrl?: Prisma.StringNullableFilter<"Product"> | string | null
+  projectPrice?: Prisma.IntFilter<"Product"> | number
+  stock?: Prisma.IntFilter<"Product"> | number
+  minStock?: Prisma.IntFilter<"Product"> | number
   isActive?: Prisma.BoolFilter<"Product"> | boolean
   createdAt?: Prisma.DateTimeFilter<"Product"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Product"> | Date | string
@@ -263,11 +343,19 @@ export type ProductWhereInput = {
 export type ProductOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
+  code?: Prisma.SortOrder
   name?: Prisma.SortOrder
-  description?: Prisma.SortOrderInput | Prisma.SortOrder
-  category?: Prisma.SortOrderInput | Prisma.SortOrder
+  roofType?: Prisma.SortOrderInput | Prisma.SortOrder
+  brand?: Prisma.SortOrderInput | Prisma.SortOrder
+  thickness?: Prisma.SortOrderInput | Prisma.SortOrder
+  color?: Prisma.SortOrderInput | Prisma.SortOrder
+  size?: Prisma.SortOrderInput | Prisma.SortOrder
+  unit?: Prisma.SortOrder
+  purchasePrice?: Prisma.SortOrder
   price?: Prisma.SortOrder
-  imageUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  projectPrice?: Prisma.SortOrder
+  stock?: Prisma.SortOrder
+  minStock?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -277,30 +365,47 @@ export type ProductOrderByWithRelationInput = {
 
 export type ProductWhereUniqueInput = Prisma.AtLeast<{
   id?: string
+  clientId_code?: Prisma.ProductClientIdCodeCompoundUniqueInput
   AND?: Prisma.ProductWhereInput | Prisma.ProductWhereInput[]
   OR?: Prisma.ProductWhereInput[]
   NOT?: Prisma.ProductWhereInput | Prisma.ProductWhereInput[]
   clientId?: Prisma.StringFilter<"Product"> | string
+  code?: Prisma.StringFilter<"Product"> | string
   name?: Prisma.StringFilter<"Product"> | string
-  description?: Prisma.StringNullableFilter<"Product"> | string | null
-  category?: Prisma.StringNullableFilter<"Product"> | string | null
+  roofType?: Prisma.StringNullableFilter<"Product"> | string | null
+  brand?: Prisma.StringNullableFilter<"Product"> | string | null
+  thickness?: Prisma.StringNullableFilter<"Product"> | string | null
+  color?: Prisma.StringNullableFilter<"Product"> | string | null
+  size?: Prisma.StringNullableFilter<"Product"> | string | null
+  unit?: Prisma.StringFilter<"Product"> | string
+  purchasePrice?: Prisma.IntFilter<"Product"> | number
   price?: Prisma.IntFilter<"Product"> | number
-  imageUrl?: Prisma.StringNullableFilter<"Product"> | string | null
+  projectPrice?: Prisma.IntFilter<"Product"> | number
+  stock?: Prisma.IntFilter<"Product"> | number
+  minStock?: Prisma.IntFilter<"Product"> | number
   isActive?: Prisma.BoolFilter<"Product"> | boolean
   createdAt?: Prisma.DateTimeFilter<"Product"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Product"> | Date | string
   client?: Prisma.XOR<Prisma.ClientScalarRelationFilter, Prisma.ClientWhereInput>
   orderItems?: Prisma.OrderItemListRelationFilter
-}, "id">
+}, "id" | "clientId_code">
 
 export type ProductOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
+  code?: Prisma.SortOrder
   name?: Prisma.SortOrder
-  description?: Prisma.SortOrderInput | Prisma.SortOrder
-  category?: Prisma.SortOrderInput | Prisma.SortOrder
+  roofType?: Prisma.SortOrderInput | Prisma.SortOrder
+  brand?: Prisma.SortOrderInput | Prisma.SortOrder
+  thickness?: Prisma.SortOrderInput | Prisma.SortOrder
+  color?: Prisma.SortOrderInput | Prisma.SortOrder
+  size?: Prisma.SortOrderInput | Prisma.SortOrder
+  unit?: Prisma.SortOrder
+  purchasePrice?: Prisma.SortOrder
   price?: Prisma.SortOrder
-  imageUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  projectPrice?: Prisma.SortOrder
+  stock?: Prisma.SortOrder
+  minStock?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -317,11 +422,19 @@ export type ProductScalarWhereWithAggregatesInput = {
   NOT?: Prisma.ProductScalarWhereWithAggregatesInput | Prisma.ProductScalarWhereWithAggregatesInput[]
   id?: Prisma.StringWithAggregatesFilter<"Product"> | string
   clientId?: Prisma.StringWithAggregatesFilter<"Product"> | string
+  code?: Prisma.StringWithAggregatesFilter<"Product"> | string
   name?: Prisma.StringWithAggregatesFilter<"Product"> | string
-  description?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
-  category?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
+  roofType?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
+  brand?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
+  thickness?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
+  color?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
+  size?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
+  unit?: Prisma.StringWithAggregatesFilter<"Product"> | string
+  purchasePrice?: Prisma.IntWithAggregatesFilter<"Product"> | number
   price?: Prisma.IntWithAggregatesFilter<"Product"> | number
-  imageUrl?: Prisma.StringNullableWithAggregatesFilter<"Product"> | string | null
+  projectPrice?: Prisma.IntWithAggregatesFilter<"Product"> | number
+  stock?: Prisma.IntWithAggregatesFilter<"Product"> | number
+  minStock?: Prisma.IntWithAggregatesFilter<"Product"> | number
   isActive?: Prisma.BoolWithAggregatesFilter<"Product"> | boolean
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Product"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Product"> | Date | string
@@ -329,11 +442,19 @@ export type ProductScalarWhereWithAggregatesInput = {
 
 export type ProductCreateInput = {
   id?: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -344,11 +465,19 @@ export type ProductCreateInput = {
 export type ProductUncheckedCreateInput = {
   id?: string
   clientId: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -357,11 +486,19 @@ export type ProductUncheckedCreateInput = {
 
 export type ProductUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -372,11 +509,19 @@ export type ProductUpdateInput = {
 export type ProductUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -386,11 +531,19 @@ export type ProductUncheckedUpdateInput = {
 export type ProductCreateManyInput = {
   id?: string
   clientId: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -398,11 +551,19 @@ export type ProductCreateManyInput = {
 
 export type ProductUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -411,11 +572,19 @@ export type ProductUpdateManyMutationInput = {
 export type ProductUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -431,31 +600,56 @@ export type ProductOrderByRelationAggregateInput = {
   _count?: Prisma.SortOrder
 }
 
+export type ProductClientIdCodeCompoundUniqueInput = {
+  clientId: string
+  code: string
+}
+
 export type ProductCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
+  code?: Prisma.SortOrder
   name?: Prisma.SortOrder
-  description?: Prisma.SortOrder
-  category?: Prisma.SortOrder
+  roofType?: Prisma.SortOrder
+  brand?: Prisma.SortOrder
+  thickness?: Prisma.SortOrder
+  color?: Prisma.SortOrder
+  size?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
+  purchasePrice?: Prisma.SortOrder
   price?: Prisma.SortOrder
-  imageUrl?: Prisma.SortOrder
+  projectPrice?: Prisma.SortOrder
+  stock?: Prisma.SortOrder
+  minStock?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
 
 export type ProductAvgOrderByAggregateInput = {
+  purchasePrice?: Prisma.SortOrder
   price?: Prisma.SortOrder
+  projectPrice?: Prisma.SortOrder
+  stock?: Prisma.SortOrder
+  minStock?: Prisma.SortOrder
 }
 
 export type ProductMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
+  code?: Prisma.SortOrder
   name?: Prisma.SortOrder
-  description?: Prisma.SortOrder
-  category?: Prisma.SortOrder
+  roofType?: Prisma.SortOrder
+  brand?: Prisma.SortOrder
+  thickness?: Prisma.SortOrder
+  color?: Prisma.SortOrder
+  size?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
+  purchasePrice?: Prisma.SortOrder
   price?: Prisma.SortOrder
-  imageUrl?: Prisma.SortOrder
+  projectPrice?: Prisma.SortOrder
+  stock?: Prisma.SortOrder
+  minStock?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
@@ -464,18 +658,30 @@ export type ProductMaxOrderByAggregateInput = {
 export type ProductMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   clientId?: Prisma.SortOrder
+  code?: Prisma.SortOrder
   name?: Prisma.SortOrder
-  description?: Prisma.SortOrder
-  category?: Prisma.SortOrder
+  roofType?: Prisma.SortOrder
+  brand?: Prisma.SortOrder
+  thickness?: Prisma.SortOrder
+  color?: Prisma.SortOrder
+  size?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
+  purchasePrice?: Prisma.SortOrder
   price?: Prisma.SortOrder
-  imageUrl?: Prisma.SortOrder
+  projectPrice?: Prisma.SortOrder
+  stock?: Prisma.SortOrder
+  minStock?: Prisma.SortOrder
   isActive?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
 
 export type ProductSumOrderByAggregateInput = {
+  purchasePrice?: Prisma.SortOrder
   price?: Prisma.SortOrder
+  projectPrice?: Prisma.SortOrder
+  stock?: Prisma.SortOrder
+  minStock?: Prisma.SortOrder
 }
 
 export type ProductNullableScalarRelationFilter = {
@@ -543,11 +749,19 @@ export type ProductUpdateOneWithoutOrderItemsNestedInput = {
 
 export type ProductCreateWithoutClientInput = {
   id?: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -556,11 +770,19 @@ export type ProductCreateWithoutClientInput = {
 
 export type ProductUncheckedCreateWithoutClientInput = {
   id?: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -599,11 +821,19 @@ export type ProductScalarWhereInput = {
   NOT?: Prisma.ProductScalarWhereInput | Prisma.ProductScalarWhereInput[]
   id?: Prisma.StringFilter<"Product"> | string
   clientId?: Prisma.StringFilter<"Product"> | string
+  code?: Prisma.StringFilter<"Product"> | string
   name?: Prisma.StringFilter<"Product"> | string
-  description?: Prisma.StringNullableFilter<"Product"> | string | null
-  category?: Prisma.StringNullableFilter<"Product"> | string | null
+  roofType?: Prisma.StringNullableFilter<"Product"> | string | null
+  brand?: Prisma.StringNullableFilter<"Product"> | string | null
+  thickness?: Prisma.StringNullableFilter<"Product"> | string | null
+  color?: Prisma.StringNullableFilter<"Product"> | string | null
+  size?: Prisma.StringNullableFilter<"Product"> | string | null
+  unit?: Prisma.StringFilter<"Product"> | string
+  purchasePrice?: Prisma.IntFilter<"Product"> | number
   price?: Prisma.IntFilter<"Product"> | number
-  imageUrl?: Prisma.StringNullableFilter<"Product"> | string | null
+  projectPrice?: Prisma.IntFilter<"Product"> | number
+  stock?: Prisma.IntFilter<"Product"> | number
+  minStock?: Prisma.IntFilter<"Product"> | number
   isActive?: Prisma.BoolFilter<"Product"> | boolean
   createdAt?: Prisma.DateTimeFilter<"Product"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Product"> | Date | string
@@ -611,11 +841,19 @@ export type ProductScalarWhereInput = {
 
 export type ProductCreateWithoutOrderItemsInput = {
   id?: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -625,11 +863,19 @@ export type ProductCreateWithoutOrderItemsInput = {
 export type ProductUncheckedCreateWithoutOrderItemsInput = {
   id?: string
   clientId: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -653,11 +899,19 @@ export type ProductUpdateToOneWithWhereWithoutOrderItemsInput = {
 
 export type ProductUpdateWithoutOrderItemsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -667,11 +921,19 @@ export type ProductUpdateWithoutOrderItemsInput = {
 export type ProductUncheckedUpdateWithoutOrderItemsInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   clientId?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -679,11 +941,19 @@ export type ProductUncheckedUpdateWithoutOrderItemsInput = {
 
 export type ProductCreateManyClientInput = {
   id?: string
+  code: string
   name: string
-  description?: string | null
-  category?: string | null
-  price: number
-  imageUrl?: string | null
+  roofType?: string | null
+  brand?: string | null
+  thickness?: string | null
+  color?: string | null
+  size?: string | null
+  unit?: string
+  purchasePrice?: number
+  price?: number
+  projectPrice?: number
+  stock?: number
+  minStock?: number
   isActive?: boolean
   createdAt?: Date | string
   updatedAt?: Date | string
@@ -691,11 +961,19 @@ export type ProductCreateManyClientInput = {
 
 export type ProductUpdateWithoutClientInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -704,11 +982,19 @@ export type ProductUpdateWithoutClientInput = {
 
 export type ProductUncheckedUpdateWithoutClientInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -717,11 +1003,19 @@ export type ProductUncheckedUpdateWithoutClientInput = {
 
 export type ProductUncheckedUpdateManyWithoutClientInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  code?: Prisma.StringFieldUpdateOperationsInput | string
   name?: Prisma.StringFieldUpdateOperationsInput | string
-  description?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  category?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  roofType?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  brand?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  thickness?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  color?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  size?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
+  purchasePrice?: Prisma.IntFieldUpdateOperationsInput | number
   price?: Prisma.IntFieldUpdateOperationsInput | number
-  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  projectPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  stock?: Prisma.IntFieldUpdateOperationsInput | number
+  minStock?: Prisma.IntFieldUpdateOperationsInput | number
   isActive?: Prisma.BoolFieldUpdateOperationsInput | boolean
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -761,11 +1055,19 @@ export type ProductCountOutputTypeCountOrderItemsArgs<ExtArgs extends runtime.Ty
 export type ProductSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   clientId?: boolean
+  code?: boolean
   name?: boolean
-  description?: boolean
-  category?: boolean
+  roofType?: boolean
+  brand?: boolean
+  thickness?: boolean
+  color?: boolean
+  size?: boolean
+  unit?: boolean
+  purchasePrice?: boolean
   price?: boolean
-  imageUrl?: boolean
+  projectPrice?: boolean
+  stock?: boolean
+  minStock?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
@@ -777,11 +1079,19 @@ export type ProductSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs 
 export type ProductSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   clientId?: boolean
+  code?: boolean
   name?: boolean
-  description?: boolean
-  category?: boolean
+  roofType?: boolean
+  brand?: boolean
+  thickness?: boolean
+  color?: boolean
+  size?: boolean
+  unit?: boolean
+  purchasePrice?: boolean
   price?: boolean
-  imageUrl?: boolean
+  projectPrice?: boolean
+  stock?: boolean
+  minStock?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
@@ -791,11 +1101,19 @@ export type ProductSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Exten
 export type ProductSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   clientId?: boolean
+  code?: boolean
   name?: boolean
-  description?: boolean
-  category?: boolean
+  roofType?: boolean
+  brand?: boolean
+  thickness?: boolean
+  color?: boolean
+  size?: boolean
+  unit?: boolean
+  purchasePrice?: boolean
   price?: boolean
-  imageUrl?: boolean
+  projectPrice?: boolean
+  stock?: boolean
+  minStock?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
@@ -805,17 +1123,25 @@ export type ProductSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Exten
 export type ProductSelectScalar = {
   id?: boolean
   clientId?: boolean
+  code?: boolean
   name?: boolean
-  description?: boolean
-  category?: boolean
+  roofType?: boolean
+  brand?: boolean
+  thickness?: boolean
+  color?: boolean
+  size?: boolean
+  unit?: boolean
+  purchasePrice?: boolean
   price?: boolean
-  imageUrl?: boolean
+  projectPrice?: boolean
+  stock?: boolean
+  minStock?: boolean
   isActive?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type ProductOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "clientId" | "name" | "description" | "category" | "price" | "imageUrl" | "isActive" | "createdAt" | "updatedAt", ExtArgs["result"]["product"]>
+export type ProductOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "clientId" | "code" | "name" | "roofType" | "brand" | "thickness" | "color" | "size" | "unit" | "purchasePrice" | "price" | "projectPrice" | "stock" | "minStock" | "isActive" | "createdAt" | "updatedAt", ExtArgs["result"]["product"]>
 export type ProductInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   client?: boolean | Prisma.ClientDefaultArgs<ExtArgs>
   orderItems?: boolean | Prisma.Product$orderItemsArgs<ExtArgs>
@@ -837,11 +1163,19 @@ export type $ProductPayload<ExtArgs extends runtime.Types.Extensions.InternalArg
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
     clientId: string
+    code: string
     name: string
-    description: string | null
-    category: string | null
+    roofType: string | null
+    brand: string | null
+    thickness: string | null
+    color: string | null
+    size: string | null
+    unit: string
+    purchasePrice: number
     price: number
-    imageUrl: string | null
+    projectPrice: number
+    stock: number
+    minStock: number
     isActive: boolean
     createdAt: Date
     updatedAt: Date
@@ -1272,11 +1606,19 @@ export interface Prisma__ProductClient<T, Null = never, ExtArgs extends runtime.
 export interface ProductFieldRefs {
   readonly id: Prisma.FieldRef<"Product", 'String'>
   readonly clientId: Prisma.FieldRef<"Product", 'String'>
+  readonly code: Prisma.FieldRef<"Product", 'String'>
   readonly name: Prisma.FieldRef<"Product", 'String'>
-  readonly description: Prisma.FieldRef<"Product", 'String'>
-  readonly category: Prisma.FieldRef<"Product", 'String'>
+  readonly roofType: Prisma.FieldRef<"Product", 'String'>
+  readonly brand: Prisma.FieldRef<"Product", 'String'>
+  readonly thickness: Prisma.FieldRef<"Product", 'String'>
+  readonly color: Prisma.FieldRef<"Product", 'String'>
+  readonly size: Prisma.FieldRef<"Product", 'String'>
+  readonly unit: Prisma.FieldRef<"Product", 'String'>
+  readonly purchasePrice: Prisma.FieldRef<"Product", 'Int'>
   readonly price: Prisma.FieldRef<"Product", 'Int'>
-  readonly imageUrl: Prisma.FieldRef<"Product", 'String'>
+  readonly projectPrice: Prisma.FieldRef<"Product", 'Int'>
+  readonly stock: Prisma.FieldRef<"Product", 'Int'>
+  readonly minStock: Prisma.FieldRef<"Product", 'Int'>
   readonly isActive: Prisma.FieldRef<"Product", 'Boolean'>
   readonly createdAt: Prisma.FieldRef<"Product", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"Product", 'DateTime'>

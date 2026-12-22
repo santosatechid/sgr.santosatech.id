@@ -1,4 +1,3 @@
-import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
@@ -24,13 +23,14 @@ export function EntryScreen({
     <div className="landing-theme bg-background flex min-h-[100dvh] flex-col md:flex-row">
       <section className="flex flex-1 items-center justify-center px-6 py-10 sm:px-8 sm:py-14">
         <div className="w-full max-w-md">
-          <Link
-            href="/"
-            className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/80 animate-element inline-flex items-center gap-1.5 rounded-lg text-sm font-medium underline-offset-4 hover:underline focus-visible:ring-[3px] focus-visible:outline-none"
-          >
-            <ArrowLeft className="size-4" />
-            Kembali ke beranda
-          </Link>
+          <div className="animate-element mb-8 flex items-center gap-3">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/logo-sgr.png"
+              alt="PT Sarana Group Roof"
+              className="h-14 w-auto"
+            />
+          </div>
 
           {children}
         </div>

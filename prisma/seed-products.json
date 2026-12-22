@@ -1,0 +1,992 @@
+[
+ {
+  "code": "RD-7-P",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Putih",
+  "size": "7 meter",
+  "price": 100000,
+  "stock": 0,
+  "status": "In stock",
+  "notes": null
+ },
+ {
+  "code": "RD-6-P",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Putih",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": "In stock",
+  "notes": null
+ },
+ {
+  "code": "RD-5-P",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Putih",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": "In stock",
+  "notes": null
+ },
+ {
+  "code": "RD-4-P",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Putih",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": "In stock",
+  "notes": null
+ },
+ {
+  "code": "RD-7-H",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Hitam",
+  "size": "7 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RD-6-H",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Hitam",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RD-5-H",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Hitam",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RD-4-H",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Hitam",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RD-7-B",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Biru",
+  "size": "7 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RD-6-B",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Biru",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RD-5-B",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Biru",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RD-4-B",
+  "name": "Atap SR Double Layer 10mm Lebar 860 cm Biru",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RS-6-P",
+  "name": "Atap SR Single Layer 1,20mm Lebar 1m Putih",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RS-5-P",
+  "name": "Atap SR Single Layer 1,20mm Lebar 1m Putih",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RS-4-P",
+  "name": "Atap SR Single Layer 1,20mm Lebar 1m Putih",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RS-6-B",
+  "name": "Atap SR Single Layer 1,20mm Lebar 1m Biru",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RS-5-B",
+  "name": "Atap SR Single Layer 1,20mm Lebar 1m Biru",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "RS-4-B",
+  "name": "Atap SR Single Layer 1,20mm Lebar 1m Biru",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-019",
+  "name": "Baja Ringan PIT Tebal 1mm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-020",
+  "name": "Baja Ringan PIT Tebal 0,75mm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-021",
+  "name": "Baja Ringan PIT Tebal 0,6mm Pink",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-022",
+  "name": "Baja Ringan Premium Tebal 0,7mm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-023",
+  "name": "Baja Ringan Sarana Wj Tebal 0,65mm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-024",
+  "name": "Reng Wj Tebal 0,45mm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-025",
+  "name": "Reng Wj Tebal 0,4mm biru",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-026",
+  "name": "Reng Wj Tebal 0,35mm hitam",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-027",
+  "name": "Reng Wj Tebal 0,30mm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-028",
+  "name": "Reng Bugma Tebal 0,30mm orange",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-029",
+  "name": "Spandek Polos Tebal 1mm",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-030",
+  "name": "Spandek Polos Tebal 1mm",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-031",
+  "name": "Spandek Polos Tebal 1mm",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-032",
+  "name": "Spandek Polos Tebal 0,4mm",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-033",
+  "name": "Spandek Polos Tebal 0,4mm",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-034",
+  "name": "Spandek Polos Tebal 0,4mm",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-035",
+  "name": "Spandek Polos Tebal 0,35mm",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-036",
+  "name": "Spandek Polos Tebal 0,35mm",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-037",
+  "name": "Spandek Polos Tebal 0,35mm",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-038",
+  "name": "Spandek Polos Tebal 0,3mm",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-039",
+  "name": "Spandek Polos Tebal 0,3mm",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-040",
+  "name": "Spandek Polos Tebal 0,3mm",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-041",
+  "name": "Spandek Pasir Merah",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-042",
+  "name": "Spandek Pasir Merah",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-043",
+  "name": "Spandek Pasir Merah",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-044",
+  "name": "Spandek Pasir Hitam",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-045",
+  "name": "Spandek Pasir Hitam",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-046",
+  "name": "Spandek Pasir Hitam",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-047",
+  "name": "Gypsum APlus",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-048",
+  "name": "Gypsum Jayaboard",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-049",
+  "name": "Gypsum Yoshino",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-050",
+  "name": "GRC 4mm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-051",
+  "name": "Hollo Plafon 0,3 2x4",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-052",
+  "name": "Hollo Plafon 0,3 4x4",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-053",
+  "name": "Hollo Galvanis 1mm 2x4",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-054",
+  "name": "Hollo Galvanis 1mm 4x4",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-055",
+  "name": "Hollo Galvanis 1mm 4x6",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-056",
+  "name": "Hollo Galvanis 1mm 4x8",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-057",
+  "name": "Nok Double",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-058",
+  "name": "Nok Single",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-059",
+  "name": "Nok C Pasir",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-060",
+  "name": "Nol Talang Jurai Polos",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-061",
+  "name": "Nok Talang Jurai Pasir Merah",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-062",
+  "name": "Nok Talang Jurai Pasir Hitam",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-063",
+  "name": "Plat Sheet Lebar 120cm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-064",
+  "name": "Plat Sheet Lebar 90cm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-065",
+  "name": "Plat Sheet Lebar 60cm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-066",
+  "name": "Alumunium Foil Bubble 25m",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-067",
+  "name": "Alumunium Foil Double 50m",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-068",
+  "name": "Alumunium Foil Single 50m",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-069",
+  "name": "Bondek Lebar 1m Tebal 0,75",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-070",
+  "name": "Bondek Lebar 1m Tebal 0,75",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-071",
+  "name": "Bondek Lebar 1m Tebal 0,75",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-072",
+  "name": "Bondek Lebar 1m Tebal 0,70",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-073",
+  "name": "Bondek Lebar 1m Tebal 0,70",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-074",
+  "name": "Bondek Lebar 1m Tebal 0,70",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-075",
+  "name": "Bondek Lebar 1m Tebal 0,65",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-076",
+  "name": "Bondek Lebar 1m Tebal 0,65",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-077",
+  "name": "Bondek Lebar 1m Tebal 0,65",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-078",
+  "name": "Bondek Lebar 1m Tebal 0,60",
+  "size": "6 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-079",
+  "name": "Bondek Lebar 1m Tebal 0,60",
+  "size": "5 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-080",
+  "name": "Bondek Lebar 1m Tebal 0,60",
+  "size": "4 meter",
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-081",
+  "name": "Wiremesh M6",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-082",
+  "name": "Wiremesh M7",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-083",
+  "name": "Wiremesh M8",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-084",
+  "name": "Wiremesh M10",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-085",
+  "name": "Kain Kasa",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-086",
+  "name": "Sealent",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-087",
+  "name": "Compound A Plus",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-088",
+  "name": "Baut 6 x 1",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-089",
+  "name": "Baut 10 x 16",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-090",
+  "name": "Baut 10 x 19",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-091",
+  "name": "Baut Roofing 7cm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-092",
+  "name": "Baut Roofing 6cm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-093",
+  "name": "Baut Roofing 5cm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-094",
+  "name": "Paku Beton 5cm",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-095",
+  "name": "Roofseal Atap",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-096",
+  "name": "List plank Sheira Coklat 3m",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-097",
+  "name": "List plank Polos 4m",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-098",
+  "name": "List plank Motif 3m",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-099",
+  "name": "Besi 13 Polos BC",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-100",
+  "name": "Besi 13 Ulir BC",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-101",
+  "name": "Besi 13 Polos Full",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-102",
+  "name": "Besi 13 Ulir Full",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-103",
+  "name": "Besi 10 Polos BC",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-104",
+  "name": "Besi 10 Ulir BC",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-105",
+  "name": "Besi 10 Polos Full",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-106",
+  "name": "Besi 10 Ulir Full",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-107",
+  "name": "Besi 8 Polos BC",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-108",
+  "name": "Besi 8 Polos Full",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-109",
+  "name": "Besi 6 Polos BC",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ },
+ {
+  "code": "SGR-110",
+  "name": "Besi 6 Polos Full",
+  "size": null,
+  "price": 0,
+  "stock": 0,
+  "status": null,
+  "notes": null
+ }
+]

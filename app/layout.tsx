@@ -6,7 +6,6 @@ import { type Metadata, type Viewport } from "next";
 import localFont from "next/font/local";
 
 import { ReactQueryProvider } from "@/app/providers";
-import { ReceiptPrinterProvider } from "@/hooks/printer/useReceiptPrinter";
 import { type ReactNode } from "react";
 
 const inter = localFont({
@@ -25,17 +24,17 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: process.env.NEXT_PUBLIC_CLIENT_NAME || "SaaS Starter",
-  description: `Aplikasi portal utama ${process.env.NEXT_PUBLIC_CLIENT_NAME || "SaaS Starter"}`,
+  title: "PT Sarana Group Roof — POS Penjualan Atap",
+  description: "Aplikasi internal POS penjualan atap PT Sarana Group Roof",
   manifest: "/manifest.json",
   icons: {
-    icon: process.env.CLIENT_FAVICON || "/favicon.ico",
-    apple: process.env.CLIENT_APPLE_ICON || "/apple-touch-icon.png",
+    icon: "/icon-sgr.png",
+    apple: "/icon-sgr.png",
   },
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: process.env.NEXT_PUBLIC_CLIENT_NAME || "SaaS Starter",
+    title: "SGR POS",
   },
 };
 
@@ -47,9 +46,7 @@ export default function RootLayout({
       <body className={inter.className} suppressHydrationWarning>
         <Toaster />
         <ReactQueryProvider>
-          <ReceiptPrinterProvider>
-            <TooltipProvider>{children}</TooltipProvider>
-          </ReceiptPrinterProvider>
+          <TooltipProvider>{children}</TooltipProvider>
         </ReactQueryProvider>
       </body>
     </html>

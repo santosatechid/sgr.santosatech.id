@@ -38,6 +38,11 @@ export type Account = Prisma.AccountModel
  */
 export type Verification = Prisma.VerificationModel
 /**
+ * Model Client
+ * Satu-satunya baris Client = Profil Perusahaan (PT Sarana Group Roof).
+ */
+export type Client = Prisma.ClientModel
+/**
  * Model UserData
  * 
  */
@@ -48,60 +53,15 @@ export type UserData = Prisma.UserDataModel
  */
 export type Role = Prisma.RoleModel
 /**
- * Model Branch
- * 
- */
-export type Branch = Prisma.BranchModel
-/**
- * Model Notification
- * 
- */
-export type Notification = Prisma.NotificationModel
-/**
- * Model Announcement
- * 
- */
-export type Announcement = Prisma.AnnouncementModel
-/**
- * Model Plan
- * 
- */
-export type Plan = Prisma.PlanModel
-/**
- * Model Membership
- * 
- */
-export type Membership = Prisma.MembershipModel
-/**
- * Model Client
- * 
- */
-export type Client = Prisma.ClientModel
-/**
- * Model QrisAccount
- * 
- */
-export type QrisAccount = Prisma.QrisAccountModel
-/**
- * Model QrisTransaction
- * 
- */
-export type QrisTransaction = Prisma.QrisTransactionModel
-/**
- * Model WebhookDelivery
- * 
- */
-export type WebhookDelivery = Prisma.WebhookDeliveryModel
-/**
  * Model Product
  * 
  */
 export type Product = Prisma.ProductModel
 /**
- * Model DiningTable
+ * Model Customer
  * 
  */
-export type DiningTable = Prisma.DiningTableModel
+export type Customer = Prisma.CustomerModel
 /**
  * Model Order
  * 

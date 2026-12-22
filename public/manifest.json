@@ -1,23 +1,17 @@
 {
-  "name": "Sera App",
-  "short_name": "Sera App",
-  "description": "Aplikasi portal utama Sera App",
-  "start_url": "/",
+  "name": "PT Sarana Group Roof — POS",
+  "short_name": "SGR POS",
+  "description": "Aplikasi internal POS penjualan atap PT Sarana Group Roof",
+  "start_url": "/dashboard",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#ffffff",
-  "orientation": "portrait-primary",
+  "theme_color": "#1d4ed8",
+  "orientation": "any",
   "icons": [
     {
-      "src": "./Logo.svg",
-      "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "maskable any"
-    },
-    {
-      "src": "./Logo.svg",
+      "src": "./icon-sgr.png",
       "sizes": "512x512",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "maskable any"
     }
   ]

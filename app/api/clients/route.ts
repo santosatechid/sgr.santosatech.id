@@ -1,135 +1,100 @@
 import { type NextRequest, NextResponse } from "next/server";
 
-import { auth } from "@/services/auth/auth";
-import { createClientForUser } from "@/services/clients";
-import { handlePrismaError } from "@/services/errorHandler";
+import { ROLE_ADMIN } from "@/lib/roles";
+import { resolveClient } from "@/services/clients";
+import { AppError, apiErrorResponse } from "@/services/errors";
 import { prisma } from "@/services/prisma";
-import { QrisError } from "@/services/qris/qris";
 
 export async function GET(request: NextRequest) {
-  const session = await auth.api.getSession({ headers: request.headers });
-  if (!session?.user) {
-    return NextResponse.json(
-      { success: false, message: "Sesi tidak ditemukan" },
-      { status: 401 },
-    );
-  }
-
-  const user = await prisma.user.findUnique({
-    where: { id: session.user.id },
-    select: { clientId: true },
-  });
-
-  if (!user?.clientId) return NextResponse.json(null);
+  const t = await resolveClient(request);
+  if (!t.ok) return t.response;
 
   const client = await prisma.client.findUnique({
-    where: { id: user.clientId },
+    where: { id: t.clientId },
     include: {
-      _count: { select: { users: true, roles: true, branches: true } },
+      _count: { select: { users: true, roles: true, products: true, customers: true, orders: true } },
     },
   });
-
   return NextResponse.json(client);
 }
 
-export async function POST(request: NextRequest) {
-  const session = await auth.api.getSession({ headers: request.headers });
-  if (!session?.user) {
-    return NextResponse.json(
-      { success: false, message: "Sesi tidak ditemukan" },
-      { status: 401 },
-    );
-  }
-
-  try {
-    const { name, email, phone, address, logoUrl, branch, qris } =
-      await request.json();
-
-    if (!name || typeof name !== "string" || name.trim().length < 2) {
-      return NextResponse.json(
-        { success: false, message: "Nama client minimal 2 karakter" },
-        { status: 400 },
-      );
-    }
-
-    const client = await createClientForUser(session.user.id, {
-      name: name.trim(),
-      email,
-      phone,
-      address,
-      logoUrl,
-      branch,
-      qris,
-    });
-
-    return NextResponse.json(client, { status: 201 });
-  } catch (error) {
-    if (error instanceof QrisError) {
-      return NextResponse.json(
-        { success: false, message: error.message },
-        { status: error.status },
-      );
-    }
-    if (error instanceof Error && error.message.includes("sudah memiliki")) {
-      return NextResponse.json(
-        { success: false, message: error.message },
-        { status: 409 },
-      );
-    }
-    return handlePrismaError(error);
-  }
+function optionalText(value: unknown, label: string, max: number) {
+  if (value === undefined || value === null || value === "") return null;
+  if (typeof value !== "string") throw new AppError(`${label} tidak valid`, 400);
+  const text = value.trim();
+  if (text.length > max) throw new AppError(`${label} maksimal ${max} karakter`, 400);
+  return text || null;
 }
 
 export async function PUT(request: NextRequest) {
-  try {
-    const session = await auth.api.getSession({ headers: request.headers });
-    if (!session?.user) {
-      return NextResponse.json(
-        { success: false, message: "Sesi tidak ditemukan" },
-        { status: 401 },
-      );
-    }
-    const user = await prisma.user.findUnique({
-      where: { id: session.user.id },
-      select: { clientId: true },
-    });
-    if (!user?.clientId) {
-      return NextResponse.json(
-        { success: false, message: "Client tidak ditemukan" },
-        { status: 404 },
-      );
-    }
+  const t = await resolveClient(request, { roles: [ROLE_ADMIN] });
+  if (!t.ok) return t.response;
 
+  try {
     const body = await request.json();
-    const name = typeof body.name === "string" ? body.name.trim() : undefined;
-    if (name !== undefined && name.length < 2) {
-      return NextResponse.json(
-        { success: false, message: "Nama client minimal 2 karakter" },
-        { status: 400 },
-      );
+    const name =
+      typeof body.name === "string" ? body.name.trim() : "";
+    if (body.name !== undefined && name.length < 2) {
+      throw new AppError("Nama perusahaan minimal 2 karakter", 400);
+    }
+    const taxPercent =
+      body.taxPercent === undefined ? undefined : Number(body.taxPercent);
+    if (
+      taxPercent !== undefined &&
+      (!Number.isInteger(taxPercent) || taxPercent < 0 || taxPercent > 100)
+    ) {
+      throw new AppError("Persentase PPN harus bilangan bulat 0 - 100", 400);
     }
 
     const client = await prisma.client.update({
-      where: { id: user.clientId },
+      where: { id: t.clientId },
       data: {
-        ...(name !== undefined ? { name } : {}),
-        ...(typeof body.email === "string"
-          ? { email: body.email.trim() || null }
+        ...(body.name !== undefined ? { name } : {}),
+        ...(body.email !== undefined
+          ? { email: optionalText(body.email, "Email", 160) }
           : {}),
-        ...(typeof body.phone === "string"
-          ? { phone: body.phone.trim() || null }
+        ...(body.phone !== undefined
+          ? { phone: optionalText(body.phone, "Telepon", 40) }
           : {}),
-        ...(typeof body.address === "string"
-          ? { address: body.address.trim() || null }
+        ...(body.address !== undefined
+          ? { address: optionalText(body.address, "Alamat", 500) }
           : {}),
-        ...(typeof body.logoUrl === "string"
-          ? { logoUrl: body.logoUrl.trim() || null }
+        ...(body.npwp !== undefined
+          ? { npwp: optionalText(body.npwp, "NPWP", 40) }
           : {}),
+        ...(body.logoUrl !== undefined
+          ? { logoUrl: optionalText(body.logoUrl, "Logo", 500) }
+          : {}),
+        ...(body.bankName !== undefined
+          ? { bankName: optionalText(body.bankName, "Nama bank", 80) }
+          : {}),
+        ...(body.bankAccountName !== undefined
+          ? {
+              bankAccountName: optionalText(
+                body.bankAccountName,
+                "Nama pemilik rekening",
+                120,
+              ),
+            }
+          : {}),
+        ...(body.bankAccountNumber !== undefined
+          ? {
+              bankAccountNumber: optionalText(
+                body.bankAccountNumber,
+                "Nomor rekening",
+                40,
+              ),
+            }
+          : {}),
+        ...(body.taxEnabled !== undefined
+          ? { taxEnabled: body.taxEnabled === true }
+          : {}),
+        ...(taxPercent !== undefined ? { taxPercent } : {}),
       },
     });
 
     return NextResponse.json(client);
   } catch (error) {
-    return handlePrismaError(error);
+    return apiErrorResponse(error);
   }
 }

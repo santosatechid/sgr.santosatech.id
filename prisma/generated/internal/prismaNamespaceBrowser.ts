@@ -55,19 +55,11 @@ export const ModelName = {
   Session: 'Session',
   Account: 'Account',
   Verification: 'Verification',
+  Client: 'Client',
   UserData: 'UserData',
   Role: 'Role',
-  Branch: 'Branch',
-  Notification: 'Notification',
-  Announcement: 'Announcement',
-  Plan: 'Plan',
-  Membership: 'Membership',
-  Client: 'Client',
-  QrisAccount: 'QrisAccount',
-  QrisTransaction: 'QrisTransaction',
-  WebhookDelivery: 'WebhookDelivery',
   Product: 'Product',
-  DiningTable: 'DiningTable',
+  Customer: 'Customer',
   Order: 'Order',
   OrderItem: 'OrderItem'
 } as const
@@ -100,9 +92,7 @@ export const UserScalarFieldEnum = {
   banReason: 'banReason',
   banned: 'banned',
   role: 'role',
-  clientId: 'clientId',
-  otpVerifiedAt: 'otpVerifiedAt',
-  otpSentAt: 'otpSentAt'
+  clientId: 'clientId'
 } as const
 
 export type UserScalarFieldEnum = (typeof UserScalarFieldEnum)[keyof typeof UserScalarFieldEnum]
@@ -155,35 +145,37 @@ export const VerificationScalarFieldEnum = {
 export type VerificationScalarFieldEnum = (typeof VerificationScalarFieldEnum)[keyof typeof VerificationScalarFieldEnum]
 
 
+export const ClientScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  email: 'email',
+  phone: 'phone',
+  address: 'address',
+  npwp: 'npwp',
+  logoUrl: 'logoUrl',
+  taxEnabled: 'taxEnabled',
+  taxPercent: 'taxPercent',
+  bankName: 'bankName',
+  bankAccountName: 'bankAccountName',
+  bankAccountNumber: 'bankAccountNumber',
+  isActive: 'isActive',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ClientScalarFieldEnum = (typeof ClientScalarFieldEnum)[keyof typeof ClientScalarFieldEnum]
+
+
 export const UserDataScalarFieldEnum = {
   id: 'id',
   userId: 'userId',
-  academicYearId: 'academicYearId',
-  address: 'address',
-  avatarUrl: 'avatarUrl',
-  birthDate: 'birthDate',
-  birthPlace: 'birthPlace',
-  classId: 'classId',
-  employeeId: 'employeeId',
-  endDate: 'endDate',
-  enrollmentDate: 'enrollmentDate',
-  gender: 'gender',
-  graduationDate: 'graduationDate',
-  branchId: 'branchId',
-  nik: 'nik',
-  nisn: 'nisn',
-  parentPhone: 'parentPhone',
-  position: 'position',
-  relation: 'relation',
-  roleId: 'roleId',
-  startDate: 'startDate',
-  status: 'status',
-  studentIds: 'studentIds',
-  email: 'email',
-  name: 'name',
-  isActive: 'isActive',
   clientId: 'clientId',
-  tahfidzGroupId: 'tahfidzGroupId',
+  name: 'name',
+  email: 'email',
+  phone: 'phone',
+  roleId: 'roleId',
+  isActive: 'isActive',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const
@@ -203,167 +195,22 @@ export const RoleScalarFieldEnum = {
 export type RoleScalarFieldEnum = (typeof RoleScalarFieldEnum)[keyof typeof RoleScalarFieldEnum]
 
 
-export const BranchScalarFieldEnum = {
-  id: 'id',
-  name: 'name',
-  description: 'description',
-  isActive: 'isActive',
-  address: 'address',
-  phone: 'phone',
-  adminName: 'adminName',
-  signatureUrl: 'signatureUrl',
-  clientId: 'clientId',
-  createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
-} as const
-
-export type BranchScalarFieldEnum = (typeof BranchScalarFieldEnum)[keyof typeof BranchScalarFieldEnum]
-
-
-export const NotificationScalarFieldEnum = {
-  id: 'id',
-  userId: 'userId',
-  title: 'title',
-  message: 'message',
-  type: 'type',
-  category: 'category',
-  isRead: 'isRead',
-  link: 'link',
-  data: 'data',
-  createdAt: 'createdAt',
-  readAt: 'readAt'
-} as const
-
-export type NotificationScalarFieldEnum = (typeof NotificationScalarFieldEnum)[keyof typeof NotificationScalarFieldEnum]
-
-
-export const AnnouncementScalarFieldEnum = {
-  id: 'id',
-  title: 'title',
-  content: 'content',
-  imageUrl: 'imageUrl',
-  linkUrl: 'linkUrl',
-  startDate: 'startDate',
-  endDate: 'endDate',
-  userId: 'userId',
-  clientId: 'clientId',
-  isActive: 'isActive',
-  isPublished: 'isPublished',
-  createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
-} as const
-
-export type AnnouncementScalarFieldEnum = (typeof AnnouncementScalarFieldEnum)[keyof typeof AnnouncementScalarFieldEnum]
-
-
-export const PlanScalarFieldEnum = {
-  id: 'id',
-  slug: 'slug',
-  name: 'name',
-  description: 'description',
-  price: 'price',
-  interval: 'interval',
-  features: 'features',
-  isPopular: 'isPopular',
-  isActive: 'isActive',
-  createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
-} as const
-
-export type PlanScalarFieldEnum = (typeof PlanScalarFieldEnum)[keyof typeof PlanScalarFieldEnum]
-
-
-export const MembershipScalarFieldEnum = {
-  id: 'id',
-  userId: 'userId',
-  planId: 'planId',
-  status: 'status',
-  startDate: 'startDate',
-  endDate: 'endDate',
-  createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
-} as const
-
-export type MembershipScalarFieldEnum = (typeof MembershipScalarFieldEnum)[keyof typeof MembershipScalarFieldEnum]
-
-
-export const ClientScalarFieldEnum = {
-  id: 'id',
-  name: 'name',
-  slug: 'slug',
-  email: 'email',
-  phone: 'phone',
-  address: 'address',
-  logoUrl: 'logoUrl',
-  isActive: 'isActive',
-  createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
-} as const
-
-export type ClientScalarFieldEnum = (typeof ClientScalarFieldEnum)[keyof typeof ClientScalarFieldEnum]
-
-
-export const QrisAccountScalarFieldEnum = {
-  id: 'id',
-  clientId: 'clientId',
-  label: 'label',
-  staticPayload: 'staticPayload',
-  merchantName: 'merchantName',
-  merchantCity: 'merchantCity',
-  merchantNmid: 'merchantNmid',
-  webhookUrl: 'webhookUrl',
-  webhookSecret: 'webhookSecret',
-  isActive: 'isActive',
-  createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
-} as const
-
-export type QrisAccountScalarFieldEnum = (typeof QrisAccountScalarFieldEnum)[keyof typeof QrisAccountScalarFieldEnum]
-
-
-export const QrisTransactionScalarFieldEnum = {
-  id: 'id',
-  clientId: 'clientId',
-  accountId: 'accountId',
-  orderId: 'orderId',
-  amount: 'amount',
-  dynamicPayload: 'dynamicPayload',
-  status: 'status',
-  expiresAt: 'expiresAt',
-  paidAt: 'paidAt',
-  confirmedBy: 'confirmedBy',
-  createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
-} as const
-
-export type QrisTransactionScalarFieldEnum = (typeof QrisTransactionScalarFieldEnum)[keyof typeof QrisTransactionScalarFieldEnum]
-
-
-export const WebhookDeliveryScalarFieldEnum = {
-  id: 'id',
-  transactionId: 'transactionId',
-  event: 'event',
-  url: 'url',
-  payload: 'payload',
-  statusCode: 'statusCode',
-  attempts: 'attempts',
-  ok: 'ok',
-  error: 'error',
-  createdAt: 'createdAt',
-  deliveredAt: 'deliveredAt'
-} as const
-
-export type WebhookDeliveryScalarFieldEnum = (typeof WebhookDeliveryScalarFieldEnum)[keyof typeof WebhookDeliveryScalarFieldEnum]
-
-
 export const ProductScalarFieldEnum = {
   id: 'id',
   clientId: 'clientId',
+  code: 'code',
   name: 'name',
-  description: 'description',
-  category: 'category',
+  roofType: 'roofType',
+  brand: 'brand',
+  thickness: 'thickness',
+  color: 'color',
+  size: 'size',
+  unit: 'unit',
+  purchasePrice: 'purchasePrice',
   price: 'price',
-  imageUrl: 'imageUrl',
+  projectPrice: 'projectPrice',
+  stock: 'stock',
+  minStock: 'minStock',
   isActive: 'isActive',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
@@ -372,34 +219,43 @@ export const ProductScalarFieldEnum = {
 export type ProductScalarFieldEnum = (typeof ProductScalarFieldEnum)[keyof typeof ProductScalarFieldEnum]
 
 
-export const DiningTableScalarFieldEnum = {
+export const CustomerScalarFieldEnum = {
   id: 'id',
   clientId: 'clientId',
-  code: 'code',
-  label: 'label',
-  token: 'token',
-  qrisAccountId: 'qrisAccountId',
-  branchId: 'branchId',
+  name: 'name',
+  phone: 'phone',
+  address: 'address',
+  priceType: 'priceType',
   isActive: 'isActive',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const
 
-export type DiningTableScalarFieldEnum = (typeof DiningTableScalarFieldEnum)[keyof typeof DiningTableScalarFieldEnum]
+export type CustomerScalarFieldEnum = (typeof CustomerScalarFieldEnum)[keyof typeof CustomerScalarFieldEnum]
 
 
 export const OrderScalarFieldEnum = {
   id: 'id',
   clientId: 'clientId',
-  tableId: 'tableId',
-  branchId: 'branchId',
+  invoiceNumber: 'invoiceNumber',
+  customerId: 'customerId',
   customerName: 'customerName',
+  customerPhone: 'customerPhone',
+  customerAddress: 'customerAddress',
   note: 'note',
   status: 'status',
-  orderType: 'orderType',
+  paymentStatus: 'paymentStatus',
   paymentMethod: 'paymentMethod',
+  subtotal: 'subtotal',
+  discount: 'discount',
+  tax: 'tax',
   total: 'total',
-  qrisTransactionId: 'qrisTransactionId',
+  paidAmount: 'paidAmount',
+  changeAmount: 'changeAmount',
+  createdBy: 'createdBy',
+  createdByName: 'createdByName',
+  cancelledAt: 'cancelledAt',
+  cancelledBy: 'cancelledBy',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const
@@ -411,10 +267,14 @@ export const OrderItemScalarFieldEnum = {
   id: 'id',
   orderId: 'orderId',
   productId: 'productId',
+  productCode: 'productCode',
   productName: 'productName',
-  unitPrice: 'unitPrice',
+  unit: 'unit',
   qty: 'qty',
-  note: 'note'
+  lengthM: 'lengthM',
+  unitPrice: 'unitPrice',
+  discount: 'discount',
+  lineTotal: 'lineTotal'
 } as const
 
 export type OrderItemScalarFieldEnum = (typeof OrderItemScalarFieldEnum)[keyof typeof OrderItemScalarFieldEnum]
@@ -426,21 +286,6 @@ export const SortOrder = {
 } as const
 
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
-
-
-export const NullableJsonNullValueInput = {
-  DbNull: DbNull,
-  JsonNull: JsonNull
-} as const
-
-export type NullableJsonNullValueInput = (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput]
-
-
-export const JsonNullValueInput = {
-  JsonNull: JsonNull
-} as const
-
-export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
 
 
 export const QueryMode = {
@@ -457,13 +302,4 @@ export const NullsOrder = {
 } as const
 
 export type NullsOrder = (typeof NullsOrder)[keyof typeof NullsOrder]
-
-
-export const JsonNullValueFilter = {
-  DbNull: DbNull,
-  JsonNull: JsonNull,
-  AnyNull: AnyNull
-} as const
-
-export type JsonNullValueFilter = (typeof JsonNullValueFilter)[keyof typeof JsonNullValueFilter]
 

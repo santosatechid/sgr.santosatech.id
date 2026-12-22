@@ -27,85 +27,121 @@ export type AggregateOrderItem = {
 }
 
 export type OrderItemAvgAggregateOutputType = {
-  unitPrice: number | null
   qty: number | null
+  lengthM: number | null
+  unitPrice: number | null
+  discount: number | null
+  lineTotal: number | null
 }
 
 export type OrderItemSumAggregateOutputType = {
-  unitPrice: number | null
   qty: number | null
+  lengthM: number | null
+  unitPrice: number | null
+  discount: number | null
+  lineTotal: number | null
 }
 
 export type OrderItemMinAggregateOutputType = {
   id: string | null
   orderId: string | null
   productId: string | null
+  productCode: string | null
   productName: string | null
-  unitPrice: number | null
+  unit: string | null
   qty: number | null
-  note: string | null
+  lengthM: number | null
+  unitPrice: number | null
+  discount: number | null
+  lineTotal: number | null
 }
 
 export type OrderItemMaxAggregateOutputType = {
   id: string | null
   orderId: string | null
   productId: string | null
+  productCode: string | null
   productName: string | null
-  unitPrice: number | null
+  unit: string | null
   qty: number | null
-  note: string | null
+  lengthM: number | null
+  unitPrice: number | null
+  discount: number | null
+  lineTotal: number | null
 }
 
 export type OrderItemCountAggregateOutputType = {
   id: number
   orderId: number
   productId: number
+  productCode: number
   productName: number
-  unitPrice: number
+  unit: number
   qty: number
-  note: number
+  lengthM: number
+  unitPrice: number
+  discount: number
+  lineTotal: number
   _all: number
 }
 
 
 export type OrderItemAvgAggregateInputType = {
-  unitPrice?: true
   qty?: true
+  lengthM?: true
+  unitPrice?: true
+  discount?: true
+  lineTotal?: true
 }
 
 export type OrderItemSumAggregateInputType = {
-  unitPrice?: true
   qty?: true
+  lengthM?: true
+  unitPrice?: true
+  discount?: true
+  lineTotal?: true
 }
 
 export type OrderItemMinAggregateInputType = {
   id?: true
   orderId?: true
   productId?: true
+  productCode?: true
   productName?: true
-  unitPrice?: true
+  unit?: true
   qty?: true
-  note?: true
+  lengthM?: true
+  unitPrice?: true
+  discount?: true
+  lineTotal?: true
 }
 
 export type OrderItemMaxAggregateInputType = {
   id?: true
   orderId?: true
   productId?: true
+  productCode?: true
   productName?: true
-  unitPrice?: true
+  unit?: true
   qty?: true
-  note?: true
+  lengthM?: true
+  unitPrice?: true
+  discount?: true
+  lineTotal?: true
 }
 
 export type OrderItemCountAggregateInputType = {
   id?: true
   orderId?: true
   productId?: true
+  productCode?: true
   productName?: true
-  unitPrice?: true
+  unit?: true
   qty?: true
-  note?: true
+  lengthM?: true
+  unitPrice?: true
+  discount?: true
+  lineTotal?: true
   _all?: true
 }
 
@@ -199,10 +235,14 @@ export type OrderItemGroupByOutputType = {
   id: string
   orderId: string
   productId: string | null
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note: string | null
+  lengthM: number | null
+  unitPrice: number
+  discount: number
+  lineTotal: number
   _count: OrderItemCountAggregateOutputType | null
   _avg: OrderItemAvgAggregateOutputType | null
   _sum: OrderItemSumAggregateOutputType | null
@@ -232,10 +272,14 @@ export type OrderItemWhereInput = {
   id?: Prisma.StringFilter<"OrderItem"> | string
   orderId?: Prisma.StringFilter<"OrderItem"> | string
   productId?: Prisma.StringNullableFilter<"OrderItem"> | string | null
+  productCode?: Prisma.StringFilter<"OrderItem"> | string
   productName?: Prisma.StringFilter<"OrderItem"> | string
-  unitPrice?: Prisma.IntFilter<"OrderItem"> | number
+  unit?: Prisma.StringFilter<"OrderItem"> | string
   qty?: Prisma.IntFilter<"OrderItem"> | number
-  note?: Prisma.StringNullableFilter<"OrderItem"> | string | null
+  lengthM?: Prisma.FloatNullableFilter<"OrderItem"> | number | null
+  unitPrice?: Prisma.IntFilter<"OrderItem"> | number
+  discount?: Prisma.IntFilter<"OrderItem"> | number
+  lineTotal?: Prisma.IntFilter<"OrderItem"> | number
   order?: Prisma.XOR<Prisma.OrderScalarRelationFilter, Prisma.OrderWhereInput>
   product?: Prisma.XOR<Prisma.ProductNullableScalarRelationFilter, Prisma.ProductWhereInput> | null
 }
@@ -244,10 +288,14 @@ export type OrderItemOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   orderId?: Prisma.SortOrder
   productId?: Prisma.SortOrderInput | Prisma.SortOrder
+  productCode?: Prisma.SortOrder
   productName?: Prisma.SortOrder
-  unitPrice?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
   qty?: Prisma.SortOrder
-  note?: Prisma.SortOrderInput | Prisma.SortOrder
+  lengthM?: Prisma.SortOrderInput | Prisma.SortOrder
+  unitPrice?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  lineTotal?: Prisma.SortOrder
   order?: Prisma.OrderOrderByWithRelationInput
   product?: Prisma.ProductOrderByWithRelationInput
 }
@@ -259,10 +307,14 @@ export type OrderItemWhereUniqueInput = Prisma.AtLeast<{
   NOT?: Prisma.OrderItemWhereInput | Prisma.OrderItemWhereInput[]
   orderId?: Prisma.StringFilter<"OrderItem"> | string
   productId?: Prisma.StringNullableFilter<"OrderItem"> | string | null
+  productCode?: Prisma.StringFilter<"OrderItem"> | string
   productName?: Prisma.StringFilter<"OrderItem"> | string
-  unitPrice?: Prisma.IntFilter<"OrderItem"> | number
+  unit?: Prisma.StringFilter<"OrderItem"> | string
   qty?: Prisma.IntFilter<"OrderItem"> | number
-  note?: Prisma.StringNullableFilter<"OrderItem"> | string | null
+  lengthM?: Prisma.FloatNullableFilter<"OrderItem"> | number | null
+  unitPrice?: Prisma.IntFilter<"OrderItem"> | number
+  discount?: Prisma.IntFilter<"OrderItem"> | number
+  lineTotal?: Prisma.IntFilter<"OrderItem"> | number
   order?: Prisma.XOR<Prisma.OrderScalarRelationFilter, Prisma.OrderWhereInput>
   product?: Prisma.XOR<Prisma.ProductNullableScalarRelationFilter, Prisma.ProductWhereInput> | null
 }, "id">
@@ -271,10 +323,14 @@ export type OrderItemOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   orderId?: Prisma.SortOrder
   productId?: Prisma.SortOrderInput | Prisma.SortOrder
+  productCode?: Prisma.SortOrder
   productName?: Prisma.SortOrder
-  unitPrice?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
   qty?: Prisma.SortOrder
-  note?: Prisma.SortOrderInput | Prisma.SortOrder
+  lengthM?: Prisma.SortOrderInput | Prisma.SortOrder
+  unitPrice?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  lineTotal?: Prisma.SortOrder
   _count?: Prisma.OrderItemCountOrderByAggregateInput
   _avg?: Prisma.OrderItemAvgOrderByAggregateInput
   _max?: Prisma.OrderItemMaxOrderByAggregateInput
@@ -289,18 +345,26 @@ export type OrderItemScalarWhereWithAggregatesInput = {
   id?: Prisma.StringWithAggregatesFilter<"OrderItem"> | string
   orderId?: Prisma.StringWithAggregatesFilter<"OrderItem"> | string
   productId?: Prisma.StringNullableWithAggregatesFilter<"OrderItem"> | string | null
+  productCode?: Prisma.StringWithAggregatesFilter<"OrderItem"> | string
   productName?: Prisma.StringWithAggregatesFilter<"OrderItem"> | string
-  unitPrice?: Prisma.IntWithAggregatesFilter<"OrderItem"> | number
+  unit?: Prisma.StringWithAggregatesFilter<"OrderItem"> | string
   qty?: Prisma.IntWithAggregatesFilter<"OrderItem"> | number
-  note?: Prisma.StringNullableWithAggregatesFilter<"OrderItem"> | string | null
+  lengthM?: Prisma.FloatNullableWithAggregatesFilter<"OrderItem"> | number | null
+  unitPrice?: Prisma.IntWithAggregatesFilter<"OrderItem"> | number
+  discount?: Prisma.IntWithAggregatesFilter<"OrderItem"> | number
+  lineTotal?: Prisma.IntWithAggregatesFilter<"OrderItem"> | number
 }
 
 export type OrderItemCreateInput = {
   id?: string
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
   order: Prisma.OrderCreateNestedOneWithoutItemsInput
   product?: Prisma.ProductCreateNestedOneWithoutOrderItemsInput
 }
@@ -309,18 +373,26 @@ export type OrderItemUncheckedCreateInput = {
   id?: string
   orderId: string
   productId?: string | null
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
 }
 
 export type OrderItemUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
   order?: Prisma.OrderUpdateOneRequiredWithoutItemsNestedInput
   product?: Prisma.ProductUpdateOneWithoutOrderItemsNestedInput
 }
@@ -329,38 +401,54 @@ export type OrderItemUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   orderId?: Prisma.StringFieldUpdateOperationsInput | string
   productId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
 }
 
 export type OrderItemCreateManyInput = {
   id?: string
   orderId: string
   productId?: string | null
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
 }
 
 export type OrderItemUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
 }
 
 export type OrderItemUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   orderId?: Prisma.StringFieldUpdateOperationsInput | string
   productId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
 }
 
 export type OrderItemListRelationFilter = {
@@ -377,40 +465,58 @@ export type OrderItemCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   orderId?: Prisma.SortOrder
   productId?: Prisma.SortOrder
+  productCode?: Prisma.SortOrder
   productName?: Prisma.SortOrder
-  unitPrice?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
   qty?: Prisma.SortOrder
-  note?: Prisma.SortOrder
+  lengthM?: Prisma.SortOrder
+  unitPrice?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  lineTotal?: Prisma.SortOrder
 }
 
 export type OrderItemAvgOrderByAggregateInput = {
-  unitPrice?: Prisma.SortOrder
   qty?: Prisma.SortOrder
+  lengthM?: Prisma.SortOrder
+  unitPrice?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  lineTotal?: Prisma.SortOrder
 }
 
 export type OrderItemMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   orderId?: Prisma.SortOrder
   productId?: Prisma.SortOrder
+  productCode?: Prisma.SortOrder
   productName?: Prisma.SortOrder
-  unitPrice?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
   qty?: Prisma.SortOrder
-  note?: Prisma.SortOrder
+  lengthM?: Prisma.SortOrder
+  unitPrice?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  lineTotal?: Prisma.SortOrder
 }
 
 export type OrderItemMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   orderId?: Prisma.SortOrder
   productId?: Prisma.SortOrder
+  productCode?: Prisma.SortOrder
   productName?: Prisma.SortOrder
-  unitPrice?: Prisma.SortOrder
+  unit?: Prisma.SortOrder
   qty?: Prisma.SortOrder
-  note?: Prisma.SortOrder
+  lengthM?: Prisma.SortOrder
+  unitPrice?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  lineTotal?: Prisma.SortOrder
 }
 
 export type OrderItemSumOrderByAggregateInput = {
-  unitPrice?: Prisma.SortOrder
   qty?: Prisma.SortOrder
+  lengthM?: Prisma.SortOrder
+  unitPrice?: Prisma.SortOrder
+  discount?: Prisma.SortOrder
+  lineTotal?: Prisma.SortOrder
 }
 
 export type OrderItemCreateNestedManyWithoutProductInput = {
@@ -497,22 +603,38 @@ export type OrderItemUncheckedUpdateManyWithoutOrderNestedInput = {
   deleteMany?: Prisma.OrderItemScalarWhereInput | Prisma.OrderItemScalarWhereInput[]
 }
 
+export type NullableFloatFieldUpdateOperationsInput = {
+  set?: number | null
+  increment?: number
+  decrement?: number
+  multiply?: number
+  divide?: number
+}
+
 export type OrderItemCreateWithoutProductInput = {
   id?: string
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
   order: Prisma.OrderCreateNestedOneWithoutItemsInput
 }
 
 export type OrderItemUncheckedCreateWithoutProductInput = {
   id?: string
   orderId: string
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
 }
 
 export type OrderItemCreateOrConnectWithoutProductInput = {
@@ -548,28 +670,40 @@ export type OrderItemScalarWhereInput = {
   id?: Prisma.StringFilter<"OrderItem"> | string
   orderId?: Prisma.StringFilter<"OrderItem"> | string
   productId?: Prisma.StringNullableFilter<"OrderItem"> | string | null
+  productCode?: Prisma.StringFilter<"OrderItem"> | string
   productName?: Prisma.StringFilter<"OrderItem"> | string
-  unitPrice?: Prisma.IntFilter<"OrderItem"> | number
+  unit?: Prisma.StringFilter<"OrderItem"> | string
   qty?: Prisma.IntFilter<"OrderItem"> | number
-  note?: Prisma.StringNullableFilter<"OrderItem"> | string | null
+  lengthM?: Prisma.FloatNullableFilter<"OrderItem"> | number | null
+  unitPrice?: Prisma.IntFilter<"OrderItem"> | number
+  discount?: Prisma.IntFilter<"OrderItem"> | number
+  lineTotal?: Prisma.IntFilter<"OrderItem"> | number
 }
 
 export type OrderItemCreateWithoutOrderInput = {
   id?: string
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
   product?: Prisma.ProductCreateNestedOneWithoutOrderItemsInput
 }
 
 export type OrderItemUncheckedCreateWithoutOrderInput = {
   id?: string
   productId?: string | null
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
 }
 
 export type OrderItemCreateOrConnectWithoutOrderInput = {
@@ -601,73 +735,105 @@ export type OrderItemUpdateManyWithWhereWithoutOrderInput = {
 export type OrderItemCreateManyProductInput = {
   id?: string
   orderId: string
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
 }
 
 export type OrderItemUpdateWithoutProductInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
   order?: Prisma.OrderUpdateOneRequiredWithoutItemsNestedInput
 }
 
 export type OrderItemUncheckedUpdateWithoutProductInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   orderId?: Prisma.StringFieldUpdateOperationsInput | string
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
 }
 
 export type OrderItemUncheckedUpdateManyWithoutProductInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   orderId?: Prisma.StringFieldUpdateOperationsInput | string
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
 }
 
 export type OrderItemCreateManyOrderInput = {
   id?: string
   productId?: string | null
+  productCode: string
   productName: string
-  unitPrice: number
+  unit: string
   qty: number
-  note?: string | null
+  lengthM?: number | null
+  unitPrice: number
+  discount?: number
+  lineTotal: number
 }
 
 export type OrderItemUpdateWithoutOrderInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
   product?: Prisma.ProductUpdateOneWithoutOrderItemsNestedInput
 }
 
 export type OrderItemUncheckedUpdateWithoutOrderInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   productId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
 }
 
 export type OrderItemUncheckedUpdateManyWithoutOrderInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   productId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  productCode?: Prisma.StringFieldUpdateOperationsInput | string
   productName?: Prisma.StringFieldUpdateOperationsInput | string
-  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  unit?: Prisma.StringFieldUpdateOperationsInput | string
   qty?: Prisma.IntFieldUpdateOperationsInput | number
-  note?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lengthM?: Prisma.NullableFloatFieldUpdateOperationsInput | number | null
+  unitPrice?: Prisma.IntFieldUpdateOperationsInput | number
+  discount?: Prisma.IntFieldUpdateOperationsInput | number
+  lineTotal?: Prisma.IntFieldUpdateOperationsInput | number
 }
 
 
@@ -676,10 +842,14 @@ export type OrderItemSelect<ExtArgs extends runtime.Types.Extensions.InternalArg
   id?: boolean
   orderId?: boolean
   productId?: boolean
+  productCode?: boolean
   productName?: boolean
-  unitPrice?: boolean
+  unit?: boolean
   qty?: boolean
-  note?: boolean
+  lengthM?: boolean
+  unitPrice?: boolean
+  discount?: boolean
+  lineTotal?: boolean
   order?: boolean | Prisma.OrderDefaultArgs<ExtArgs>
   product?: boolean | Prisma.OrderItem$productArgs<ExtArgs>
 }, ExtArgs["result"]["orderItem"]>
@@ -688,10 +858,14 @@ export type OrderItemSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Ext
   id?: boolean
   orderId?: boolean
   productId?: boolean
+  productCode?: boolean
   productName?: boolean
-  unitPrice?: boolean
+  unit?: boolean
   qty?: boolean
-  note?: boolean
+  lengthM?: boolean
+  unitPrice?: boolean
+  discount?: boolean
+  lineTotal?: boolean
   order?: boolean | Prisma.OrderDefaultArgs<ExtArgs>
   product?: boolean | Prisma.OrderItem$productArgs<ExtArgs>
 }, ExtArgs["result"]["orderItem"]>
@@ -700,10 +874,14 @@ export type OrderItemSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Ext
   id?: boolean
   orderId?: boolean
   productId?: boolean
+  productCode?: boolean
   productName?: boolean
-  unitPrice?: boolean
+  unit?: boolean
   qty?: boolean
-  note?: boolean
+  lengthM?: boolean
+  unitPrice?: boolean
+  discount?: boolean
+  lineTotal?: boolean
   order?: boolean | Prisma.OrderDefaultArgs<ExtArgs>
   product?: boolean | Prisma.OrderItem$productArgs<ExtArgs>
 }, ExtArgs["result"]["orderItem"]>
@@ -712,13 +890,17 @@ export type OrderItemSelectScalar = {
   id?: boolean
   orderId?: boolean
   productId?: boolean
+  productCode?: boolean
   productName?: boolean
-  unitPrice?: boolean
+  unit?: boolean
   qty?: boolean
-  note?: boolean
+  lengthM?: boolean
+  unitPrice?: boolean
+  discount?: boolean
+  lineTotal?: boolean
 }
 
-export type OrderItemOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "orderId" | "productId" | "productName" | "unitPrice" | "qty" | "note", ExtArgs["result"]["orderItem"]>
+export type OrderItemOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "orderId" | "productId" | "productCode" | "productName" | "unit" | "qty" | "lengthM" | "unitPrice" | "discount" | "lineTotal", ExtArgs["result"]["orderItem"]>
 export type OrderItemInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   order?: boolean | Prisma.OrderDefaultArgs<ExtArgs>
   product?: boolean | Prisma.OrderItem$productArgs<ExtArgs>
@@ -742,10 +924,14 @@ export type $OrderItemPayload<ExtArgs extends runtime.Types.Extensions.InternalA
     id: string
     orderId: string
     productId: string | null
+    productCode: string
     productName: string
-    unitPrice: number
+    unit: string
     qty: number
-    note: string | null
+    lengthM: number | null
+    unitPrice: number
+    discount: number
+    lineTotal: number
   }, ExtArgs["result"]["orderItem"]>
   composites: {}
 }
@@ -1174,10 +1360,14 @@ export interface OrderItemFieldRefs {
   readonly id: Prisma.FieldRef<"OrderItem", 'String'>
   readonly orderId: Prisma.FieldRef<"OrderItem", 'String'>
   readonly productId: Prisma.FieldRef<"OrderItem", 'String'>
+  readonly productCode: Prisma.FieldRef<"OrderItem", 'String'>
   readonly productName: Prisma.FieldRef<"OrderItem", 'String'>
-  readonly unitPrice: Prisma.FieldRef<"OrderItem", 'Int'>
+  readonly unit: Prisma.FieldRef<"OrderItem", 'String'>
   readonly qty: Prisma.FieldRef<"OrderItem", 'Int'>
-  readonly note: Prisma.FieldRef<"OrderItem", 'String'>
+  readonly lengthM: Prisma.FieldRef<"OrderItem", 'Float'>
+  readonly unitPrice: Prisma.FieldRef<"OrderItem", 'Int'>
+  readonly discount: Prisma.FieldRef<"OrderItem", 'Int'>
+  readonly lineTotal: Prisma.FieldRef<"OrderItem", 'Int'>
 }
     
 

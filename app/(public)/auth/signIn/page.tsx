@@ -8,14 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { GoogleMark } from "@/components/entry/GoogleMark";
 import {
-  EntryDivider,
   EntryField,
-  EntryFooter,
   EntryForm,
   EntryHeading,
-  EntryLink,
   EntryScreen,
 } from "@/components/entry/Entry";
 import { signIn } from "@/services/auth/authClients";
@@ -69,39 +65,12 @@ export default function SignIn() {
     }
   };
 
-  const handleGoogleSignIn = async () => {
-    try {
-      setLoading(true);
-      await signIn.social(
-        {
-          provider: "google",
-          callbackURL: "/verify-email",
-        },
-        {
-          onRequest: () => setLoading(true),
-          onResponse: () => setLoading(false),
-          onError: (ctx) => {
-            setLoading(false);
-            toast.error(ctx.error.message || "Gagal masuk dengan akun Google.");
-          },
-        },
-      );
-    } catch (err: unknown) {
-      setLoading(false);
-      const message =
-        err instanceof Error
-          ? err.message
-          : "Terjadi kesalahan saat autentikasi Google";
-      toast.error(message);
-    }
-  };
-
   return (
     <EntryScreen>
       <EntryForm>
         <EntryHeading
-          title="Masuk ke akun Anda"
-          description="Gunakan email dan kata sandi akun client yang diberikan admin client Anda."
+          title="Masuk ke PT Sarana Group Roof"
+          description="Gunakan email dan kata sandi akun yang diberikan Admin perusahaan."
         />
 
         <form onSubmit={handleEmailSignIn} className="flex flex-col gap-6">
@@ -113,7 +82,7 @@ export default function SignIn() {
             <Input
               id="email"
               type="email"
-              placeholder="nama@email.com"
+              placeholder="nama@saranagroup.co.id"
               required
               autoComplete="email"
               value={email}
@@ -130,7 +99,7 @@ export default function SignIn() {
                 type="button"
                 onClick={() =>
                   toast.info(
-                    "Silakan hubungi admin client untuk mereset kata sandi Anda.",
+                    "Hubungi Admin PT Sarana Group Roof untuk mereset kata sandi Anda.",
                   )
                 }
                 className="text-interactive focus-visible:ring-ring/80 rounded-lg text-xs font-medium underline-offset-4 hover:underline focus-visible:ring-[3px] focus-visible:outline-none"
@@ -180,25 +149,6 @@ export default function SignIn() {
             )}
           </Button>
         </form>
-
-        <EntryDivider label="atau lanjut dengan" />
-
-        <Button
-          type="button"
-          variant="outline"
-          size="lg"
-          disabled={loading}
-          onClick={handleGoogleSignIn}
-          className="animate-element animate-delay-800 w-full"
-        >
-          <GoogleMark />
-          Masuk dengan Google
-        </Button>
-
-        <EntryFooter>
-          Belum punya akun?{" "}
-          <EntryLink href="/auth/signUp">Buat akun</EntryLink>
-        </EntryFooter>
       </EntryForm>
     </EntryScreen>
   );

@@ -159,10 +159,10 @@
   --card-foreground: #0a2540;
   --popover: #ffffff;
   --popover-foreground: #0a2540;
-  --primary: #533afd;
+  --primary: #1d4ed8;
   --primary-foreground: #ffffff;
-  --primary-hover: #4328d9;
-  --primary-active: #3620b0;
+  --primary-hover: #1740b0;
+  --primary-active: #12348f;
   --secondary: #f1f5f9;
   --secondary-foreground: #0a2540;
   --muted: #f1f5f9;
@@ -173,24 +173,24 @@
      panel tint — under the house 1.2:1 floor. Same hue, one step deeper. */
   --border: #d4dcea;
   --input: #d4dcea;
-  --ring: #533afd;
+  --ring: #1d4ed8;
 
   --brand-tint: #f1f5f9;
-  --brand-accent: #533afd;
+  --brand-accent: #1d4ed8;
   --margin: oklch(0.577 0.245 27.325);
 
   /* Interaction (link / checkbox / fokus) */
-  --interactive: #533afd;
-  --interactive-fill: #533afd;
-  --interactive-border: #dcd5fe;
-  --interactive-surface: #f4f1ff;
+  --interactive: #1d4ed8;
+  --interactive-fill: #1d4ed8;
+  --interactive-border: #bfd3fb;
+  --interactive-surface: #eef3fd;
 
   /* Inverse surfaces */
   --navy: #0a2540;
   --navy-foreground: #ffffff;
   --navy-muted: #94a3b8;
   --navy-border: oklch(1 0 0 / 10%);
-  --navy-accent: #b4a7fe;
+  --navy-accent: #93b4f8;
   --navy-info: #67e8f9;
   --navy-success: #6ee7b7;
 
@@ -257,14 +257,14 @@
   /* Sidebar */
   --sidebar: #f8fafd;
   --sidebar-foreground: #0a2540;
-  --sidebar-primary: #533afd;
+  --sidebar-primary: #1d4ed8;
   --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: #f1eeff;
   --sidebar-accent-foreground: #0a2540;
-  --sidebar-active: #533afd;
+  --sidebar-active: #1d4ed8;
   --sidebar-active-foreground: #ffffff;
   --sidebar-border: #d4dcea;
-  --sidebar-ring: #533afd;
+  --sidebar-ring: #1d4ed8;
 }
 
 .dark {
@@ -279,10 +279,10 @@
      opposite — so `text-primary` on the dark canvas is the single accepted
      sub-AA pairing. Flipping `--primary` light, as shadcn's default does, would
      put a light label on a light fill. */
-  --primary: #533afd;
+  --primary: #1d4ed8;
   --primary-foreground: #fafafa;
-  --primary-hover: #4328d9;
-  --primary-active: #3620b0;
+  --primary-hover: #1740b0;
+  --primary-active: #12348f;
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
@@ -291,16 +291,16 @@
   --accent-foreground: oklch(0.985 0 0);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  /* #533afd is only 3.2:1 on the dark canvas, so the ring brightens. */
-  --ring: #b4a7fe;
+  /* #1d4ed8 is only 3.2:1 on the dark canvas, so the ring brightens. */
+  --ring: #93b4f8;
 
   --brand-tint: oklch(0.269 0 0);
-  --brand-accent: #b4a7fe;
+  --brand-accent: #93b4f8;
   --margin: oklch(0.704 0.191 22.216);
 
-  /* A link must be legible on the canvas, where #533afd is only 3.2:1. */
-  --interactive: #b4a7fe;
-  --interactive-fill: #b4a7fe;
+  /* A link must be legible on the canvas, where #1d4ed8 is only 3.2:1. */
+  --interactive: #93b4f8;
+  --interactive-fill: #93b4f8;
   --interactive-border: #4c3fa8;
   --interactive-surface: #1b1145;
 
@@ -308,7 +308,7 @@
   --navy-foreground: oklch(0.985 0 0);
   --navy-muted: oklch(0.708 0 0);
   --navy-border: oklch(1 0 0 / 10%);
-  --navy-accent: #b4a7fe;
+  --navy-accent: #93b4f8;
   --navy-info: #67e8f9;
   --navy-success: #6ee7b7;
 
@@ -370,14 +370,14 @@
 
   --sidebar: oklch(0.205 0 0);
   --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: #533afd;
+  --sidebar-primary: #1d4ed8;
   --sidebar-primary-foreground: #fafafa;
   --sidebar-accent: oklch(0.269 0 0);
   --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-active: #533afd;
+  --sidebar-active: #1d4ed8;
   --sidebar-active-foreground: #fafafa;
   --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: #b4a7fe;
+  --sidebar-ring: #93b4f8;
 }
 
 @layer base {
@@ -513,25 +513,25 @@
   --card-foreground: #16181d;
   --popover: #ffffff;
   --popover-foreground: #16181d;
-  --primary: #c81e28;
+  --primary: #1d4ed8;
   --primary-foreground: #ffffff;
-  --primary-hover: #a8161f;
-  --primary-active: #a8161f;
+  --primary-hover: #1740b0;
+  --primary-active: #1740b0;
   --secondary: #f2f3f5;
   --secondary-foreground: #5d6370;
   --muted: #f5f6f8;
   --muted-foreground: #5d6370;
-  --accent: #fdecec;
-  --accent-foreground: #c81e28;
+  --accent: #eef3fd;
+  --accent-foreground: #1d4ed8;
   --border: #e3e5e9;
   --input: #d9dbe0;
-  --ring: #c81e28;
-  --interactive: #c81e28;
-  --interactive-fill: #c81e28;
-  --interactive-border: #c81e28;
-  --interactive-surface: #fdecec;
-  --brand-tint: #fdecec;
-  --brand-accent: #c81e28;
+  --ring: #1d4ed8;
+  --interactive: #1d4ed8;
+  --interactive-fill: #1d4ed8;
+  --interactive-border: #1d4ed8;
+  --interactive-surface: #eef3fd;
+  --brand-tint: #eef3fd;
+  --brand-accent: #1d4ed8;
   --destructive: #c81e28;
   --destructive-solid: #a8161f;
   --destructive-surface: #fdecec;
@@ -552,3 +552,13 @@
   --shadow-lg: 0 26px 25px rgba(22, 24, 29, 0.2);
 }
 
+
+@media print {
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    padding-bottom: 0 !important;
+  }
+}
